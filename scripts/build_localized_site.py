@@ -187,7 +187,7 @@ TOKENS = {
     "CSV": "CSVTOKEN",
     "PDF": "PDFTOKEN",
     "hello@myshiftplanner.app": "EMAILTOKEN",
-    "NURSESHIFT20OFF": "OFFER20TOKEN",
+    "NURSESHIFT20": "OFFER20TOKEN",
     "WORKSHIFT20OFF": "WORKOFFER20TOKEN",
 }
 
@@ -273,7 +273,7 @@ MANUAL_TRANSLATIONS = {
         "Check hours and pay as a second step": "Revisa también las horas y los ingresos",
         "See night shifts across the month": "Consulta los turnos nocturnos de todo el mes",
         "WORKSHIFT20OFF": "WORKSHIFT20OFF",
-        "NURSESHIFT20OFF": "NURSESHIFT20OFF",
+        "NURSESHIFT20": "NURSESHIFT20",
     },
     "fr": {
         "Choose your planner": "Choisissez votre planning",
@@ -360,7 +360,7 @@ MANUAL_TRANSLATIONS = {
         "StoreKit and the App Store for purchases and subscriptions.": "StoreKit et l'App Store pour les achats et les abonnements.",
         "The 7-day free trial still applies before the discounted yearly subscription begins.": "L'essai gratuit de 7 jours reste valable avant le début de l'abonnement annuel à tarif réduit.",
         "WORKSHIFT20OFF": "WORKSHIFT20OFF",
-        "NURSESHIFT20OFF": "NURSESHIFT20OFF",
+        "NURSESHIFT20": "NURSESHIFT20",
     },
     "de": {
         "Choose your planner": "Wählen Sie Ihren Dienstplan",
@@ -436,7 +436,7 @@ MANUAL_TRANSLATIONS = {
         "Keep shifts, units and estimated pay together": "Schichten, Bereiche und Verdienstprognose zusammenführen",
         "Personal Data means information that relates to an identified or identifiable individual.": "Personenbezogene Daten sind Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen.",
         "WORKSHIFT20OFF": "WORKSHIFT20OFF",
-        "NURSESHIFT20OFF": "NURSESHIFT20OFF",
+        "NURSESHIFT20": "NURSESHIFT20",
     },
     "pt-br": {
         "Choose your planner": "Escolha seu planner",
@@ -509,7 +509,7 @@ MANUAL_TRANSLATIONS = {
         "Track the complete month": "Acompanhe o mês inteiro",
         "Keep shifts, units and estimated pay together": "Mantenha turnos, setores e ganhos estimados juntos",
         "WORKSHIFT20OFF": "WORKSHIFT20OFF",
-        "NURSESHIFT20OFF": "NURSESHIFT20OFF",
+        "NURSESHIFT20": "NURSESHIFT20",
     },
     "ja": {
         "Choose your planner": "プランナーを選ぶ",
@@ -617,7 +617,7 @@ MANUAL_TRANSLATIONS = {
         "Treat pay as an estimate": "収入は目安として確認",
         "Keep shifts, units and estimated pay together": "シフト・配属先・収入見込みをまとめて管理",
         "WORKSHIFT20OFF": "WORKSHIFT20OFF",
-        "NURSESHIFT20OFF": "NURSESHIFT20OFF",
+        "NURSESHIFT20": "NURSESHIFT20",
     },
 }
 
@@ -664,7 +664,7 @@ def restore(text: str, locale: str) -> str:
         "CSVTOKEN": "CSV",
         "PDFTOKEN": "PDF",
         "EMAILTOKEN": "hello@myshiftplanner.app",
-        "OFFER20TOKEN": "NURSESHIFT20OFF",
+        "OFFER20TOKEN": "NURSESHIFT20",
         "WORKOFFER20TOKEN": "WORKSHIFT20OFF",
     }
     aliases = {
@@ -674,11 +674,11 @@ def restore(text: str, locale: str) -> str:
         "MNSPブランドトークン": config["nurse_app"],
         "MWSPブランドトークン": config["work_app"],
         "MSPブランドトークン": "My Shift Planner",
-        "OFERTA20TOKEN": "NURSESHIFT20OFF",
-        "OFFRE20JETON": "NURSESHIFT20OFF",
-        "ANGEBOT20TOKEN": "NURSESHIFT20OFF",
-        "OFERTA20TOKEN": "NURSESHIFT20OFF",
-        "オファー20トークン": "NURSESHIFT20OFF",
+        "OFERTA20TOKEN": "NURSESHIFT20",
+        "OFFRE20JETON": "NURSESHIFT20",
+        "ANGEBOT20TOKEN": "NURSESHIFT20",
+        "OFERTA20TOKEN": "NURSESHIFT20",
+        "オファー20トークン": "NURSESHIFT20",
         "TURNO DE TRABAJO20OFF": "WORKSHIFT20OFF",
         "ARBEITSSCHICHT20AUS": "WORKSHIFT20OFF",
         "TURNO20OFF": "WORKSHIFT20OFF",
