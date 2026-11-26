@@ -2835,7 +2835,7 @@ a.deal-badge:hover {
   flex: none;
   padding: 6px 12px;
   border-radius: 999px;
-  background: var(--text-strong);
+  background: #000;
   color: #fff;
   font-size: 0.72rem;
   font-weight: 800;
@@ -2849,6 +2849,20 @@ a.deal-badge:hover {
 
 .landing-head .deal-badge {
   margin-bottom: 22px;
+}
+
+.deal-badge-note {
+  margin: -12px 0 20px;
+  padding-left: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-soft);
+}
+
+.landing-head .deal-badge-note {
+  margin: -14px 0 22px;
+  padding-left: 0;
 }
 
 .deal-badge-text strong {
@@ -2869,7 +2883,8 @@ a.deal-badge:hover {
 }
 
 @media print {
-  .deal-badge {
+  .deal-badge,
+  .deal-badge-note {
     display: none !important;
   }
 }
