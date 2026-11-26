@@ -2866,6 +2866,10 @@ a.deal-badge:hover {
   padding-left: 0;
 }
 
+.deal-nowrap {
+  white-space: nowrap;
+}
+
 .deal-badge-text strong {
   font-weight: 800;
 }
