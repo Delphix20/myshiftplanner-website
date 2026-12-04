@@ -218,7 +218,8 @@
         <section class="hero">
           <div class="section-inner hero-grid">
             <div class="hero-copy">
-              <!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <a class="deal-badge" data-deal-ends href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Black Week: 50 % de descuento en Premium hasta el 30 de noviembre. Abrir en el App Store" data-app-store-placement="black_week_badge">
                 <span class="deal-badge-tag">Black Week</span>
                 <span class="deal-badge-text"><strong>50&nbsp;% de descuento en Premium</strong> hasta el 30 de noviembre</span>
@@ -226,6 +227,7 @@
               </a>
               <div class="deal-badge-note" data-deal-ends>Sin código. El descuento se aplica automáticamente en la app.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1 class="hero-sequence hero-sequence-title">Organiza tu trabajo<br>aunque cambie.</h1>
               <p class="lead hero-sequence hero-sequence-subtitle">Una aplicación clara de planificación de turnos para horarios de trabajo más amplios. Realice un seguimiento de los días laborales, los patrones rotativos, los múltiples lugares de trabajo, el salario estimado y los turnos que se mueven en la vida real.</p>
 

@@ -57,13 +57,15 @@
         <section class="landing-section">
           <div class="section-inner">
             <div class="landing-head">
-              <!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <div class="deal-badge" data-deal-ends>
                 <span class="deal-badge-tag">ブラックウィーク</span>
                 <span class="deal-badge-text"><strong class="deal-nowrap">Premiumが50%オフ</strong><span class="deal-nowrap">（両アプリ・11月30日まで）</span></span>
               </div>
               <div class="deal-badge-note" data-deal-ends>コードは不要です。割引はアプリ内で自動的に適用されます。</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1>プランナーを選ぶ</h1>
               <p>あなたの役割に合ったシフトプランナーをお選びください。<br>あなたのスケジュールと働き方。</p>
             </div>

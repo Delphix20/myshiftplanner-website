@@ -73,7 +73,8 @@
         <section class="hero">
           <div class="section-inner hero-grid">
             <div class="hero-copy">
-              <!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <a class="deal-badge" data-deal-ends href="https://apps.apple.com/app/my-nurse-shift-planner/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Black Week : −50 % sur Premium jusqu’au 30 novembre. Ouvrir l’App Store" data-app-store-placement="black_week_badge">
                 <span class="deal-badge-tag">Black Week</span>
                 <span class="deal-badge-text"><strong>−50&nbsp;% sur Premium</strong> jusqu’au 30&nbsp;novembre</span>
@@ -81,6 +82,7 @@
               </a>
               <div class="deal-badge-note" data-deal-ends>Aucun code nécessaire. La réduction s’applique automatiquement dans l’app.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1 class="hero-sequence hero-sequence-title">Pensé pour votre quotidien<br>entre deux gardes.</h1>
               <p class="lead hero-sequence hero-sequence-subtitle">Une application simple de planification des horaires de travail conçue pour les infirmières et le personnel de santé. Un planning quotidien clair, une planification de rotation flexible, une visibilité sur les salaires et une expérience privée conçue pour rester pratique.</p>
 

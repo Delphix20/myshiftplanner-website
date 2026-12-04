@@ -57,13 +57,15 @@
         <section class="landing-section">
           <div class="section-inner">
             <div class="landing-head">
-              <!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <div class="deal-badge" data-deal-ends>
                 <span class="deal-badge-tag">Black Week</span>
                 <span class="deal-badge-text"><strong>Beide Apps: 50&nbsp;% Rabatt auf Premium</strong> bis 30.&nbsp;November</span>
               </div>
               <div class="deal-badge-note" data-deal-ends>Kein Code nötig. Der Rabatt wird in der App automatisch angewendet.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1>Wählen Sie Ihren Dienstplan</h1>
               <p>Wählen Sie den Schichtplaner, der zu Ihrer Rolle passt,<br>Ihr Zeitplan und Ihre Arbeitsweise.</p>
             </div>

@@ -218,7 +218,8 @@
         <section class="hero">
           <div class="section-inner hero-grid">
             <div class="hero-copy">
-              <!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <a class="deal-badge" data-deal-ends href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="ブラックウィーク：Premiumが50%オフ（11月30日まで）。App Storeで開く" data-app-store-placement="black_week_badge">
                 <span class="deal-badge-tag">ブラックウィーク</span>
                 <span class="deal-badge-text"><strong class="deal-nowrap">Premiumが50%オフ</strong><span class="deal-nowrap">（11月30日まで）</span></span>
@@ -226,6 +227,7 @@
               </a>
               <div class="deal-badge-note" data-deal-ends>コードは不要です。割引はアプリ内で自動的に適用されます。</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1 class="hero-sequence hero-sequence-title">変化する勤務を<br>ひと目でわかりやすく。</h1>
               <p class="lead hero-sequence hero-sequence-subtitle">幅広い勤務スケジュールに対応する明確なシフト計画アプリ。勤務日、ローテーションパターン、複数の職場、収入見込み、現実の生活で変動するシフトを追跡します。</p>
 

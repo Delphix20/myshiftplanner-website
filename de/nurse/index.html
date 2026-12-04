@@ -73,7 +73,8 @@
         <section class="hero">
           <div class="section-inner hero-grid">
             <div class="hero-copy">
-<!-- Black Week 2026 deal badge: remove after 1 Dec 2026 (it also hides itself then) -->
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
               <a class="deal-badge" data-deal-ends href="https://apps.apple.com/app/apple-store/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Black Week: 50 % Rabatt auf Premium bis 30. November. Im App Store öffnen" data-app-store-placement="black_week_badge">
                 <span class="deal-badge-tag">Black Week</span>
                 <span class="deal-badge-text"><strong>50&nbsp;% Rabatt auf Premium</strong> bis 30.&nbsp;November</span>
@@ -81,6 +82,7 @@
               </a>
               <div class="deal-badge-note" data-deal-ends>Kein Code nötig. Der Rabatt wird in der App automatisch angewendet.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
               <h1 class="hero-sequence hero-sequence-title">Für Ihren Alltag gemacht<br>zwischen den Schichten.</h1>
               <p class="lead hero-sequence hero-sequence-subtitle">Eine einfache Schichtplanungs-App für Pflegekräfte und Gesundheitspersonal. Klare Tagesplanung, flexible Rotationsplanung, Gehaltstransparenz und ein privates Erlebnis, das so gestaltet ist, dass es praktisch bleibt.</p>
 
