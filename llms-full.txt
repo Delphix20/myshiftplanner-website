@@ -94,6 +94,7 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 ## Free resources
 
 - Guide hub: https://myshiftplanner.app/guides/
+- Best shift planner apps for nurses (2026): https://myshiftplanner.app/guides/best-shift-planner-apps-for-nurses/
 - Rotating shift schedule generator: https://myshiftplanner.app/guides/rotating-shift-schedule-generator/
 - 2-2-3 shift schedule guide: https://myshiftplanner.app/guides/2-2-3-shift-schedule/
 - 4-on/4-off shift pattern guide: https://myshiftplanner.app/guides/4-on-4-off-shift-pattern/
