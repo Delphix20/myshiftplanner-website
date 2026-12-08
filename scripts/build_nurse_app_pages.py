@@ -67,17 +67,18 @@ APPS = [
         "store": "https://apps.apple.com/us/app/id1104165041",
         "best_for": "A calendar with no account, offline use and automatic shift alarms",
         "price": "Free download; Pro lifetime $39.99",
-        "platforms": "iPhone, iPad, Android",
+        "platforms": "iPhone, iPad, Apple Watch, Android",
         "rating": "4.9 (6,063 ratings)",
-        "summary": "A shift calendar for nurses, doctors, paramedics, police, factory and retail workers and other shift workers. It needs no account and works offline, supports several shifts per day, custom colors and emojis, calendar sharing and wake-up alarms set per shift type.",
+        "summary": "A shift calendar for nurses, doctors, paramedics, police, factory and retail workers and other shift workers. It needs no account and works offline, supports several shifts per day, rotations up to 2 years ahead, calendar sharing and wake-up alarms set per shift type, and tracks earnings, shift differentials, hours and overtime.",
         "good": [
             "No account and no internet needed",
             "Several shifts per day, custom colors and emojis, dark mode",
             "Smart alarms per shift type and calendar sharing",
+            "Tracks earnings, shift differentials, hours per shift type and overtime",
         ],
         "consider": [
             "Built for all shift workers rather than nursing specifically",
-            "Pay estimates are not part of its listing's feature list",
+            "PDF export and calendar export need the one-time Pro upgrade",
         ],
     },
     {
@@ -145,7 +146,7 @@ FAQ_BEST = [
     (
         "Which nurse shift app estimates my pay?",
         "My Nurse Shift Planner estimates your gross pay from your hourly rate, night and weekend differentials, holiday pay, overtime and bonuses, across up to 10 workplaces. "
-        "Nursie also offers pay estimates with custom overtime rules. Both give planning estimates, not payroll records.",
+        "Nursie offers pay estimates with custom overtime rules, and Supershift tracks earnings, shift differentials and overtime. All give planning estimates, not payroll records.",
     ),
     (
         "Can I use a nurse shift planner without creating an account?",
@@ -167,13 +168,13 @@ FAQ_BEST = [
 FAQ_NURSEGRID = [
     (
         "What is the best alternative to NurseGrid?",
-        "It depends on what you are missing. To track hours and estimated pay, My Nurse Shift Planner (iPhone and iPad) and Nursie (also Android) estimate pay from your rates. "
+        "It depends on what you are missing. To track hours and estimated pay, My Nurse Shift Planner (iPhone and iPad), Nursie and Supershift (both also Android) work from your rates. "
         "For a calendar with no account and shift alarms, Supershift is a strong choice. To see a group of colleagues' duties, MyDuty is built for that.",
     ),
     (
         "Is there a NurseGrid alternative that tracks pay?",
         "Yes. My Nurse Shift Planner estimates your gross pay from your hourly rate, night and weekend differentials, holiday pay, overtime and bonuses, across up to 10 workplaces. "
-        "Nursie also offers pay estimates with custom overtime rules. Both are planning estimates, not payroll records.",
+        "Nursie offers pay estimates with custom overtime rules, and Supershift tracks earnings, shift differentials and overtime. All are planning estimates, not payroll records.",
     ),
     (
         "Is there a NurseGrid alternative without an account?",
@@ -211,7 +212,7 @@ PAGES = [
         "intro_sections": "",
         "how_to_choose": [
             ("Your unit already uses an app for swaps", "use that app, most often NurseGrid, for swaps and coworker schedules."),
-            ("You want to know your hours and pay", "choose an app that estimates pay, such as My Nurse Shift Planner or Nursie."),
+            ("You want to know your hours and pay", "choose an app that tracks pay, such as My Nurse Shift Planner, Nursie or Supershift."),
             ("You work for several hospitals or agencies", "look for work profiles, such as the 10 profiles in My Nurse Shift Planner or several worksites in NurseGrid."),
             ("You don't want an account", "My Nurse Shift Planner and Supershift work without one."),
             ("You use Android", "NurseGrid, Supershift, MyDuty, Nursie or Spoke."),
@@ -229,7 +230,7 @@ PAGES = [
         "h1": "NurseGrid alternatives for nurses in 2026",
         "lead": (
             "The best NurseGrid alternative depends on what you need that NurseGrid doesn't give you. "
-            "To track your hours and estimated pay, try My Nurse Shift Planner (iPhone and iPad) or Nursie (also on Android). "
+            "To track your hours and estimated pay, try My Nurse Shift Planner (iPhone and iPad), Nursie or Supershift (both also on Android). "
             "For a calendar with no account and automatic shift alarms, try Supershift. To see a group of colleagues' duties, try MyDuty. "
             "If your unit swaps shifts in NurseGrid, you can keep it for swaps and use a personal planner next to it."
         ),
@@ -257,7 +258,7 @@ PAGES = [
             "</ul>"
         ),
         "how_to_choose": [
-            ("Hours and estimated pay", "My Nurse Shift Planner (iPhone, iPad) or Nursie (also Android)."),
+            ("Hours and estimated pay", "My Nurse Shift Planner (iPhone, iPad), Nursie or Supershift (both also Android)."),
             ("No account and offline use", "My Nurse Shift Planner or Supershift."),
             ("Seeing colleagues' duties", "MyDuty or Nursie's group sharing."),
             ("Several hospitals or agencies", "My Nurse Shift Planner, with up to 10 work profiles."),
