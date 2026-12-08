@@ -1087,5 +1087,1127 @@
       "alt=\"App Store でダウンロード\"",
       "alt=\"App Store からダウンロード\""
     ]
+  ],
+  "de/work/index.html": [
+    [
+      "og:description\" content=\"Ein privater Arbeitsschichtkalender, Stunden-Übersicht und Gehaltskalkulator für wechselnde Zeitpläne und mehrere Arbeitsplätze.",
+      "og:description\" content=\"Privater Schichtplan, Arbeitszeiterfassung und Lohnrechner für wechselnde Schichten und mehrere Jobs, auf iPhone und iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Work Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Kalender und App-Symbol von Mein Schichtplan"
+    ],
+    [
+      "<span>Schichtkalender und Gehaltstracker für Arbeitspläne</span>",
+      "<span>Schichtplan, Arbeitszeit und Lohn</span>"
+    ],
+    [
+      ">Über<",
+      ">Über uns<"
+    ],
+    [
+      "Für Arbeitszeiten<br>die sich ändern.",
+      "Für Arbeit,<br>die sich ändert."
+    ],
+    [
+      "Eine übersichtliche Schichtplanungs-App für umfassendere Arbeitspläne. Verfolgen Sie Arbeitstage, Rotationsmuster, mehrere Arbeitsplätze, geschätzte Löhne und die Schichten, die sich im wirklichen Leben bewegen.",
+      "Mein Schichtplan ist eine Schichtplan-App für iPhone und iPad. Planen Sie wechselnde Schichten, übernehmen Sie Ihren Schichtrhythmus, erfassen Sie Arbeitszeit und Überstunden und schätzen Sie Ihren Lohn für einen oder mehrere Jobs in einem privaten Kalender."
+    ],
+    [
+      "Schicht-<br>hinweise",
+      "Schicht-<br>erinnerungen"
+    ],
+    [
+      "Die App ist für Arbeiten konzipiert, die nicht feststehen: wechselnde Tage, Abende, Nächte, Überstunden, mehrere Arbeitsplätze und die Notwendigkeit, einen ganzen Monat ohne verstreute Notizen klar zu verstehen.",
+      "Die App ist für Arbeit gemacht, die sich ständig ändert: wechselnde Tage, Spät- und Nachtschichten, Überstunden, mehrere Jobs und der Wunsch, den ganzen Monat ohne verstreute Notizen zu überblicken."
+    ],
+    [
+      "Halten Sie wiederkehrende Arbeitsmuster sichtbar, ohne jeden Monat von Hand neu erstellen zu müssen.",
+      "Ihr Schichtrhythmus bleibt sichtbar, ohne dass Sie jeden Monat neu eintragen müssen."
+    ],
+    [
+      "Sehen Sie auf einen Blick, was als Nächstes kommt, wenn sich die Zeitpläne von Woche zu Woche ändern.",
+      "Sie sehen auf einen Blick, was als Nächstes kommt, auch wenn sich der Plan jede Woche ändert."
+    ],
+    [
+      "<h3>Sichtbarkeit von Überstunden</h3>",
+      "<h3>Überstunden im Blick</h3>"
+    ],
+    [
+      "Verfolgen Sie zusätzliche Arbeit klarer und verstehen Sie deren Auswirkungen auf das monatliche Gehalt.",
+      "Sie sehen Zusatzschichten und ihre Wirkung auf Ihren Monatslohn."
+    ],
+    [
+      "<h3>Abend- und Nachtarbeit</h3>",
+      "<h3>Spät- und Nachtschichten</h3>"
+    ],
+    [
+      "Sorgen Sie dafür, dass spätere Schichten leicht zu erkennen sind, damit der Monat auch unter Druck lesbar bleibt.",
+      "Spät- und Nachtschichten sind klar markiert, damit der Monat auch in stressigen Wochen lesbar bleibt."
+    ],
+    [
+      "<h3>Mehrere Arbeitsplätze</h3>",
+      "<h3>Mehrere Jobs</h3>"
+    ],
+    [
+      "Verwenden Sie separate Arbeitsprofile und behalten Sie dennoch eine klare Planeransicht bei.",
+      "Getrennte Arbeitsprofile für jeden Job, trotzdem ein übersichtlicher Kalender."
+    ],
+    [
+      "Einfach, elegant und praktisch. Mein Schichtplan konzentriert sich auf die Tools, die Menschen tatsächlich benötigen, um Schichten zu planen, Stunden einzuhalten und organisiert zu bleiben.",
+      "Einfach, übersichtlich und praktisch: Mein Schichtplan bietet genau das, was Sie zum Planen von Schichten und Erfassen von Stunden brauchen."
+    ],
+    [
+      "Sehen Sie sich einen ganzen Monat übersichtlich an, wobei Schichtsymbole, Details zum ausgewählten Tag und anstehende Arbeiten immer sichtbar sind.",
+      "Der ganze Monat auf einen Blick, mit Schichtsymbolen, Tagesdetails und den nächsten Schichten."
+    ],
+    [
+      "Legen Sie eine Schicht einmal fest und verteilen Sie sie schneller auf mehrere Daten, wenn Sie einen Monat aufbauen.",
+      "Eine Schicht einmal festlegen und in einem Schritt auf mehrere Tage verteilen."
+    ],
+    [
+      "Wenden Sie wiederkehrende Arbeitsmuster schneller an und sorgen Sie für eine bessere Organisation zukünftiger Monate mit weniger manueller Bearbeitung.",
+      "Wiederkehrende Schichtmuster schnell übernehmen und die nächsten Monate mit wenig Aufwand füllen."
+    ],
+    [
+      "Planen Sie Tag, Abend, Nacht, Überstunden, Standby, Bereitschaftsdienst, geteilt, doppelt, Schulung, Besprechung, Urlaub und mehr.",
+      "Früh-, Spät- und Nachtschicht, Überstunden, Bereitschaft, Rufbereitschaft, geteilte Dienste, Doppelschichten, Schulungen, Besprechungen, Urlaub und mehr."
+    ],
+    [
+      "<strong>Tägliche Schichtdetails</strong>",
+      "<strong>Tagesdetails</strong>"
+    ],
+    [
+      "Öffnen Sie es an jedem Tag, um geplante Schichten, Zeitpläne, Notizen, Arbeitsplatzdetails und zugehörige Tags einzusehen.",
+      "Tippen Sie auf einen Tag, um Schichten, Uhrzeiten, Notizen, Arbeitsort und Markierungen zu sehen."
+    ],
+    [
+      "Überprüfen Sie die monatlichen Gehaltsschätzungen anhand vom Benutzer festgelegter Stundensätze, Zuschläge, Überstundenregeln und Prämien.",
+      "Schätzen Sie Ihren Monatslohn aus Ihrem Stundenlohn, Zuschlägen, Überstundenregeln und Prämien."
+    ],
+    [
+      "Verwalten Sie mehrere Arbeitsplätze oder Verträge in einem Planer und weisen Sie Schichten dem richtigen Profil zu.",
+      "Mehrere Jobs oder Verträge in einem Kalender, jede Schicht im richtigen Profil."
+    ],
+    [
+      "<strong>Benachrichtigungen vor Schichten</strong>",
+      "<strong>Erinnerungen vor Schichten</strong>"
+    ],
+    [
+      "Lassen Sie sich vor anstehenden Arbeiten vor Ort erinnern, damit Sie wichtige Änderungen nicht übersehen.",
+      "Erinnerungen vor jeder Schicht, damit Sie keinen Arbeitstag verpassen."
+    ],
+    [
+      "Exportieren Sie monatliche und jährliche Aufzeichnungen in sauberen Formaten, die einfacher zu speichern, zu überprüfen oder zu teilen sind.",
+      "Monats- und Jahresübersichten als übersichtliche Dateien exportieren, speichern oder teilen."
+    ],
+    [
+      "Verwenden Sie standardmäßig schnellen lokalen Speicher mit optionaler privater iCloud-Synchronisierung, wenn diese aktiviert ist.",
+      "Ihre Daten bleiben standardmäßig auf dem Gerät; die iCloud-Synchronisierung ist optional."
+    ],
+    [
+      "Verfügbar für Arbeitgeber, Teams und Schulungsprogramme.",
+      "Für Arbeitgeber, Teams und Ausbildungsbetriebe."
+    ],
+    [
+      "Rabattcodes sind für Arbeitsplätze, Betriebsteams, Personalgruppen, Schulungsprogramme und Organisationen verfügbar, die daran interessiert sind, die App mit ihren Mitarbeitern zu teilen.",
+      "Rabattcodes gibt es für Arbeitgeber, Teams, Personaldienstleister und Ausbildungsbetriebe, die die App ihren Mitarbeitenden empfehlen möchten."
+    ],
+    [
+      "Arbeitsplatzrabatt anfordern",
+      "Arbeitgeberrabatt anfragen"
+    ],
+    [
+      "<h3>Arbeitsplatzrabatt</h3>",
+      "<h3>Rabatt für Arbeitgeber</h3>"
+    ],
+    [
+      "wurde unabhängig von einem App-Entwicklungsteam erstellt, das sich auf praktische, datenschutzfreundliche mobile Apps konzentriert. Das Ziel ist einfach: Planungstools zu entwickeln, die sauber und nützlich bleiben und denen man bei der täglichen Arbeit leicht vertrauen kann.",
+      "wird unabhängig entwickelt, von einem Team, das praktische und datenschutzfreundliche Apps baut. Das Ziel ist einfach: übersichtliche Planungswerkzeuge, auf die man sich im Arbeitsalltag verlassen kann."
+    ],
+    [
+      "<span class=\"app-store-stat-label\">gebaut für</span>",
+      "<span class=\"app-store-stat-label\">gemacht für</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-number\">Verschiebung</span>",
+      "<span class=\"app-store-stat-number\">Schicht­arbeit</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">Arbeit</span>",
+      "<span class=\"app-store-stat-label\"></span>"
+    ],
+    [
+      "Entwickelt für umfassendere Arbeitspläne über mehrere Arbeitsplätze, Teams und wechselnde Schichtmuster hinweg.",
+      "Für wechselnde Schichtpläne in mehreren Jobs, Teams und Schichtmodellen."
+    ],
+    [
+      "Die App wurde für Arbeitnehmer entwickelt, die eine klarere Monatsansicht, eine bessere Schichtorganisation und eine praktischere Möglichkeit zur Nachverfolgung von Stunden und Bezahlung benötigen.",
+      "Für alle, die ihren Monat klarer sehen, Schichten besser organisieren und Stunden und Lohn einfacher im Blick behalten wollen."
+    ],
+    [
+      "Für Partnerschaften am Arbeitsplatz, Supportfragen, Produktfeedback oder allgemeine Anfragen nutzen Sie die unten stehenden Kontaktmöglichkeiten.",
+      "Für Kooperationen mit Arbeitgebern, Supportfragen, Feedback oder allgemeine Fragen erreichen Sie uns hier."
+    ],
+    [
+      "<strong>Nehmen Sie Kontakt auf</strong>",
+      "<strong>Kontakt aufnehmen</strong>"
+    ],
+    [
+      "Für Partnerschaften am Arbeitsplatz, Support, Produktfragen oder weitere Informationen.",
+      "Für Kooperationen, Support, Fragen zur App und weitere Informationen."
+    ],
+    [
+      "Sehen Sie sich die App Store-Seite an",
+      "Zur App-Store-Seite"
+    ],
+    [
+      "Überprüfen Sie die App-Liste, Screenshots und Abonnementdetails.",
+      "Screenshots, Beschreibung und Abo-Details im App Store."
+    ],
+    [
+      "Öffnen Sie App Store",
+      "App Store öffnen"
+    ],
+    [
+      "Kehren Sie zur Hauptseite von My Shift Planner zurück, um zwischen beiden Apps zu wählen.",
+      "Zurück zur Startseite von My Shift Planner, um zwischen beiden Apps zu wählen."
+    ],
+    [
+      "Vergleichen Sie gängige Rotationen, organisieren Sie mehrere Arbeitsplätze und schätzen Sie den Bruttolohn, bevor Sie Ihren Planer erstellen.",
+      "Schichtmodelle vergleichen, mehrere Jobs organisieren und den Bruttolohn schätzen, bevor Sie Ihren Plan anlegen."
+    ],
+    [
+      ">Rotationsleitfaden<",
+      ">Schichtmodelle<"
+    ],
+    [
+      "<h3>Vergleichen Sie Schichtpläne</h3>",
+      "<h3>Schichtmodelle vergleichen</h3>"
+    ],
+    [
+      "Überprüfen Sie feste Zeitpläne, 2-2-3-Muster, 4 Tage Arbeit/4 Tage frei-Rotationen und rotierende Tage und Nächte.",
+      "Feste Schichten, 2-2-3, 4 Tage Arbeit/4 Tage frei und wechselnde Tag- und Nachtschichten."
+    ],
+    [
+      "<h3>Verwalten Sie mehrere Arbeitsplätze</h3>",
+      "<h3>Mehrere Jobs organisieren</h3>"
+    ],
+    [
+      "Trennen Sie Rollen, Tarife, Standorte und Zeitpläne und behalten Sie gleichzeitig einen nützlichen Kalender bei.",
+      "Rollen, Stundenlöhne, Einsatzorte und Zeiten getrennt halten, in einem übersichtlichen Kalender."
+    ],
+    [
+      "Lesen Sie den Leitfaden",
+      "Zum Ratgeber"
+    ],
+    [
+      "Kombinieren Sie reguläre Stunden, Überstunden, Zuschläge und Prämien in einer schnellen Browserberechnung.",
+      "Reguläre Stunden, Überstunden, Zuschläge und Prämien schnell im Browser berechnen."
+    ],
+    [
+      "Wählen Sie „Planer“.",
+      "Planer wählen"
+    ],
+    [
+      "alt=\"Laden Sie es im App Store herunter\"",
+      "alt=\"Laden im App Store\""
+    ]
+  ],
+  "fr/work/index.html": [
+    [
+      "og:description\" content=\"Un calendrier des horaires de travail privé, un suivi des heures et un estimateur de paie pour les horaires changeants et plusieurs lieux de travail.",
+      "og:description\" content=\"Planning de travail privé, suivi des heures et estimation de la paie pour les horaires qui changent et plusieurs emplois, sur iPhone et iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Work Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendrier et icône de l'app Mon Planning de Travail"
+    ],
+    [
+      "<span>Calendrier des équipes et suivi des salaires pour les horaires de travail</span>",
+      "<span>Planning, heures et paie pour le travail posté</span>"
+    ],
+    [
+      ">Caractéristiques<",
+      ">Fonctions<"
+    ],
+    [
+      ">Contacter<",
+      ">Contact<"
+    ],
+    [
+      "Une application claire de planification des horaires de travail pour des horaires de travail plus larges. Suivez les journées de travail, les schémas de rotation, les lieux de travail multiples, la rémunération estimée et les équipes qui évoluent dans la vie réelle.",
+      "Mon Planning de Travail est une application de planning pour iPhone et iPad. Planifiez des horaires qui changent, appliquez votre roulement, suivez vos heures et heures supplémentaires et estimez votre paie sur un ou plusieurs emplois, dans un calendrier privé."
+    ],
+    [
+      "Notifications<br>de garde",
+      "Rappels<br>de poste"
+    ],
+    [
+      "L'application est conçue pour un travail qui ne reste pas fixe : jours, soirées, nuits changeants, heures supplémentaires, lieux de travail multiples et nécessité de comprendre clairement un mois entier sans notes éparses.",
+      "L'application est pensée pour un travail qui ne reste jamais fixe : jours, soirs et nuits qui changent, heures supplémentaires, plusieurs emplois et le besoin de voir tout le mois sans notes éparpillées."
+    ],
+    [
+      "Gardez les schémas de travail récurrents visibles sans reconstruire chaque mois à la main.",
+      "Votre roulement reste visible, sans ressaisir chaque mois à la main."
+    ],
+    [
+      "Voyez ce qui va suivre en un coup d'œil lorsque les horaires changent de semaine en semaine.",
+      "Voyez d'un coup d'œil ce qui arrive, même quand le planning change chaque semaine."
+    ],
+    [
+      "<h3>Visibilité des heures supplémentaires</h3>",
+      "<h3>Heures sup. visibles</h3>"
+    ],
+    [
+      "Suivez plus clairement le travail supplémentaire et comprenez son impact sur le salaire mensuel.",
+      "Voyez vos heures en plus et leur effet sur votre paie du mois."
+    ],
+    [
+      "Gardez les horaires de travail ultérieurs faciles à repérer afin que le mois reste lisible sous pression.",
+      "Les postes du soir et de nuit sont bien visibles, pour que le mois reste lisible même dans les semaines chargées."
+    ],
+    [
+      "<h3>Plusieurs lieux de travail</h3>",
+      "<h3>Plusieurs emplois</h3>"
+    ],
+    [
+      "Utilisez des profils de travail distincts tout en conservant une vue claire du planificateur.",
+      "Un profil par emploi, et un seul calendrier clair."
+    ],
+    [
+      "Simple, raffiné et pratique. Mon Planning de Travail se concentre sur les outils dont les gens ont réellement besoin pour planifier leurs horaires de travail, suivre les horaires et rester organisés.",
+      "Simple, soigné et pratique : Mon Planning de Travail réunit ce qu'il faut pour planifier ses horaires et suivre ses heures."
+    ],
+    [
+      "Passez en revue clairement un mois entier avec les symboles d'équipe, les détails du jour sélectionné et le travail à venir toujours visible.",
+      "Tout le mois d'un coup d'œil, avec les symboles de poste, le détail du jour et les prochains postes."
+    ],
+    [
+      "Définissez un horaire de travail une fois et répartissez-le sur plusieurs dates plus rapidement lors de la construction d'un mois.",
+      "Définissez un poste une fois et placez-le sur plusieurs jours en une seule fois."
+    ],
+    [
+      "Appliquez des modèles de travail récurrents plus rapidement et organisez les mois à venir avec moins de modifications manuelles.",
+      "Appliquez votre roulement en quelques secondes et remplissez les mois suivants sans effort."
+    ],
+    [
+      "Types de horaires de travail",
+      "Types de postes"
+    ],
+    [
+      "Planifiez le jour, le soir, la nuit, les heures supplémentaires, la veille, la garde, le fractionné, le double, la formation, la réunion, les congés et bien plus encore.",
+      "Matin, soir, nuit, heures supplémentaires, veille, astreinte, postes coupés, doubles postes, formations, réunions, congés et plus encore."
+    ],
+    [
+      "Ouvrez n'importe quel jour pour consulter les horaires de travail programmés, les horaires, les notes, les détails du lieu de travail et les balises associées.",
+      "Touchez un jour pour voir ses postes, horaires, notes, lieu de travail et étiquettes."
+    ],
+    [
+      "Examinez les estimations de salaire mensuelles en utilisant le taux horaire, les majorations, les règles d'heures supplémentaires et les primes définis par l'utilisateur.",
+      "Estimez votre paie du mois à partir de votre taux horaire, des majorations, de vos règles d'heures supplémentaires et des primes."
+    ],
+    [
+      "Gérez plusieurs lieux de travail ou contrats dans un seul planificateur et attribuez des équipes au bon profil.",
+      "Plusieurs emplois ou contrats dans un seul calendrier, chaque poste dans le bon profil."
+    ],
+    [
+      "<strong>Notifications avant les horaires</strong>",
+      "<strong>Rappels avant les postes</strong>"
+    ],
+    [
+      "Recevez des rappels locaux avant le travail à venir afin qu'il soit plus difficile de manquer les horaires de travail importants.",
+      "Des rappels avant chaque poste pour ne manquer aucune journée de travail."
+    ],
+    [
+      "Exportez des enregistrements mensuels et annuels dans des formats clairs, plus faciles à enregistrer, à consulter ou à partager.",
+      "Exportez vos récapitulatifs mensuels et annuels pour les garder, les consulter ou les partager."
+    ],
+    [
+      "Utilisez le stockage local rapide par défaut avec la synchronisation privée iCloud en option lorsqu'elle est activée.",
+      "Vos données restent sur l'appareil par défaut ; la synchronisation iCloud est facultative."
+    ],
+    [
+      "<h3>Remise sur le lieu de travail</h3>",
+      "<h3>Remise pour les employeurs</h3>"
+    ],
+    [
+      "Disponible pour les employeurs, les équipes et les programmes de formation.",
+      "Pour les employeurs, les équipes et les organismes de formation."
+    ],
+    [
+      "Des codes de réduction sont disponibles pour les lieux de travail, les équipes opérationnelles, les groupes de recrutement, les programmes de formation et les organisations souhaitant partager l'application avec leur personnel.",
+      "Des codes de réduction sont proposés aux employeurs, équipes, agences d'intérim et organismes de formation qui veulent recommander l'application à leur personnel."
+    ],
+    [
+      "Demander une remise sur le lieu de travail",
+      "Demander une remise employeur"
+    ],
+    [
+      "a été créé indépendamment par une équipe de développement d'applications axée sur des applications mobiles pratiques et respectueuses de la vie privée. L’objectif est simple : créer des outils de planification qui restent clairs, utiles et faciles à utiliser dans le cadre du travail quotidien réel.",
+      "est développée de façon indépendante, par une équipe qui crée des applications pratiques et respectueuses de la vie privée. L'objectif est simple : des outils de planning clairs, sur lesquels on peut compter au quotidien."
+    ],
+    [
+      "<span class=\"app-store-stat-label\">construit pour</span>",
+      "<span class=\"app-store-stat-label\">pensé pour le</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-number\">changement</span>",
+      "<span class=\"app-store-stat-number\">travail posté</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">travail</span>",
+      "<span class=\"app-store-stat-label\"></span>"
+    ],
+    [
+      "Conçu pour des horaires de travail plus larges sur plusieurs lieux de travail, équipes et changements de modèles de travail.",
+      "Pour les plannings qui changent, sur plusieurs emplois, équipes et roulements."
+    ],
+    [
+      "L'application est conçue pour les travailleurs qui ont besoin d'une vue mensuelle plus claire, d'une meilleure organisation des équipes et d'un moyen plus pratique de suivre les heures et la paie.",
+      "Pour celles et ceux qui veulent voir leur mois plus clairement, mieux organiser leurs postes et suivre plus simplement leurs heures et leur paie."
+    ],
+    [
+      "Pour les partenariats sur le lieu de travail, les questions d'assistance, les commentaires sur les produits ou les demandes de renseignements générales, utilisez les options de contact ci-dessous.",
+      "Pour un partenariat avec un employeur, une question d'assistance, un avis ou une question générale, contactez-nous ci-dessous."
+    ],
+    [
+      "Pour les partenariats sur le lieu de travail, l'assistance, les questions sur les produits ou plus d'informations.",
+      "Pour les partenariats, l'assistance, les questions sur l'application ou plus d'informations."
+    ],
+    [
+      "Afficher la page App Store",
+      "Voir la page App Store"
+    ],
+    [
+      "Consultez la liste des applications, les captures d'écran et les détails de l'abonnement.",
+      "Captures d'écran, description et détails de l'abonnement sur l'App Store."
+    ],
+    [
+      "Ouvrir App Store",
+      "Ouvrir l'App Store"
+    ],
+    [
+      "<strong>Comparez les planificateurs</strong>",
+      "<strong>Comparer les applications</strong>"
+    ],
+    [
+      "Revenez à la page principale de My Shift Planner pour choisir entre les deux applications.",
+      "Revenez à l'accueil de My Shift Planner pour choisir entre les deux applications."
+    ],
+    [
+      "Retour à la sélection du planificateur",
+      "Retour au choix de l'application"
+    ],
+    [
+      "Ressources gratuites pour les horaires variables",
+      "Guides gratuits pour les horaires variables"
+    ],
+    [
+      "Comparez les rotations courantes, organisez plusieurs lieux de travail et estimez le salaire brut avant de créer votre planificateur.",
+      "Comparez les roulements courants, organisez plusieurs emplois et estimez votre salaire brut avant de créer votre planning."
+    ],
+    [
+      ">Guide des rotations<",
+      ">Roulements<"
+    ],
+    [
+      "<h3>Comparez les modèles de travail</h3>",
+      "<h3>Comparer les roulements</h3>"
+    ],
+    [
+      "Passez en revue les horaires fixes, les modèles 2-2-3, les rotations 4-on/4-off et la rotation des jours et des nuits.",
+      "Postes fixes, 2-2-3, 4 jours travaillés/4 jours de repos et alternance jour/nuit."
+    ],
+    [
+      "Comparez les modèles",
+      "Comparer"
+    ],
+    [
+      "<h3>Gérer plusieurs lieux de travail</h3>",
+      "<h3>Gérer plusieurs emplois</h3>"
+    ],
+    [
+      "Séparez les rôles, les tarifs, les emplacements et les horaires tout en conservant un calendrier utile.",
+      "Rôles, taux horaires, lieux et horaires séparés, dans un seul calendrier clair."
+    ],
+    [
+      "Estimez le revenu brut d'un poste",
+      "Estimez le salaire brut d'un poste"
+    ],
+    [
+      "Combinez les heures régulières, les heures supplémentaires, les majorations et les primes dans un calcul rapide par navigateur.",
+      "Heures normales, heures supplémentaires, majorations et primes, calculées en quelques secondes dans le navigateur."
+    ],
+    [
+      ">Choisir le planificateur<",
+      ">Choisir l'application<"
+    ],
+    [
+      "alt=\"Télécharger sur l'App Store\"",
+      "alt=\"Télécharger dans l'App Store\""
+    ]
+  ],
+  "es/work/index.html": [
+    [
+      "og:description\" content=\"Un calendario de turnos de trabajo privado, un registro de horas y un estimador de salarios para horarios cambiantes y múltiples lugares de trabajo.",
+      "og:description\" content=\"Calendario de turnos privado, control de horas y estimación del sueldo para horarios que cambian y varios trabajos, en iPhone y iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Work Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendario e icono de la app Mis Turnos de Trabajo"
+    ],
+    [
+      "<span>Calendario de turnos y registro de pagos para horarios de trabajo.</span>",
+      "<span>Turnos, horas y sueldo en un calendario</span>"
+    ],
+    [
+      ">Características<",
+      ">Funciones<"
+    ],
+    [
+      "Una aplicación clara de planificación de turnos para horarios de trabajo más amplios. Realice un seguimiento de los días laborales, los patrones rotativos, los múltiples lugares de trabajo, el salario estimado y los turnos que se mueven en la vida real.",
+      "Mis Turnos de Trabajo es una app de turnos para iPhone y iPad. Planifica turnos que cambian, aplica tu rotación, controla tus horas y horas extra y calcula tu sueldo en uno o varios trabajos, en un calendario privado."
+    ],
+    [
+      "Avisos<br>de turno",
+      "Recordatorios<br>de turno"
+    ],
+    [
+      "La aplicación está diseñada para trabajos que no permanecen fijos: cambios de días, tardes, noches, horas extras, múltiples lugares de trabajo y la necesidad de comprender un mes completo con claridad y sin notas dispersas.",
+      "La app está pensada para trabajos que nunca son fijos: días, tardes y noches que cambian, horas extra, varios trabajos y la necesidad de ver el mes entero sin notas sueltas."
+    ],
+    [
+      "Mantenga visibles los patrones de trabajo recurrentes sin reconstruir cada mes a mano.",
+      "Tu rotación queda a la vista, sin volver a apuntar cada mes a mano."
+    ],
+    [
+      "Vea lo que viene a continuación de un vistazo cuando los horarios cambian de semana a semana.",
+      "Ve de un vistazo lo que viene, aunque el horario cambie cada semana."
+    ],
+    [
+      "<h3>Visibilidad de horas extras</h3>",
+      "<h3>Horas extra a la vista</h3>"
+    ],
+    [
+      "Realice un seguimiento del trabajo adicional con mayor claridad y comprenda su impacto en el pago mensual.",
+      "Ve tus horas extra y cómo cambian tu sueldo del mes."
+    ],
+    [
+      "Mantenga los turnos posteriores fáciles de detectar para que el mes siga siendo legible bajo presión.",
+      "Los turnos de tarde y noche se distinguen al instante, así el mes se entiende incluso en semanas de mucho trabajo."
+    ],
+    [
+      "<h3>Múltiples lugares de trabajo</h3>",
+      "<h3>Varios trabajos</h3>"
+    ],
+    [
+      "Utilice perfiles de trabajo separados y al mismo tiempo mantenga una vista clara del planificador.",
+      "Un perfil para cada trabajo y un solo calendario claro."
+    ],
+    [
+      "Sencillo, pulido y práctico. Mis Turnos de Trabajo se centra en las herramientas que las personas realmente necesitan para planificar turnos, seguir horarios y mantenerse organizados.",
+      "Sencilla, cuidada y práctica: Mis Turnos de Trabajo tiene justo lo que necesitas para planificar turnos y controlar tus horas."
+    ],
+    [
+      "Revise todo un mes claramente con símbolos de turno, detalles del día seleccionado y trabajos próximos siempre visibles.",
+      "Todo el mes de un vistazo, con símbolos de turno, el detalle del día y tus próximos turnos."
+    ],
+    [
+      "Añade varios días rápidamente",
+      "Añadir varios días a la vez"
+    ],
+    [
+      "Establezca un turno una vez y colóquelo en varias fechas más rápido al desarrollar un mes.",
+      "Define un turno una vez y colócalo en varios días de una sola vez."
+    ],
+    [
+      "Aplique patrones de trabajo recurrentes más rápido y mantenga los meses futuros más organizados con menos edición manual.",
+      "Aplica tu rotación en segundos y rellena los próximos meses sin esfuerzo."
+    ],
+    [
+      "Planifique día, tarde, noche, horas extras, en espera, de guardia, divididas, dobles, capacitación, reuniones, licencias y más.",
+      "Mañana, tarde, noche, horas extra, disponibilidad, guardias, turnos partidos, dobles, formación, reuniones, permisos y más."
+    ],
+    [
+      "Detalle diario del turno",
+      "Detalle de cada día"
+    ],
+    [
+      "Abierto cualquier día para revisar turnos programados, horarios, notas, detalles del lugar de trabajo y etiquetas relacionadas.",
+      "Toca un día para ver sus turnos, horarios, notas, lugar de trabajo y etiquetas."
+    ],
+    [
+      "Revise las estimaciones de pago mensual utilizando la tarifa por hora, los pluses, las reglas de horas extras y las bonificaciones establecidas por el usuario.",
+      "Estima tu sueldo del mes a partir de tu tarifa por hora, pluses, reglas de horas extra y bonificaciones."
+    ],
+    [
+      "Administre múltiples lugares de trabajo o contratos en un planificador y asigne turnos al perfil correcto.",
+      "Varios trabajos o contratos en un solo calendario, cada turno en su perfil."
+    ],
+    [
+      "Notificaciones antes de los turnos",
+      "Recordatorios antes de cada turno"
+    ],
+    [
+      "Reciba recordatorios locales antes del próximo trabajo para que sea más difícil pasar por alto los turnos importantes.",
+      "Recordatorios antes de cada turno para que no se te pase ningún día de trabajo."
+    ],
+    [
+      "Exporte registros mensuales y anuales en formatos limpios que sean más fáciles de guardar, revisar o compartir.",
+      "Exporta tus resúmenes mensuales y anuales para guardarlos, revisarlos o compartirlos."
+    ],
+    [
+      "Utilice almacenamiento local rápido de forma predeterminada con sincronización privada iCloud cuando esté habilitada.",
+      "Tus datos se quedan en el dispositivo; la sincronización con iCloud es opcional."
+    ],
+    [
+      "<h3>Descuento en el lugar de trabajo</h3>",
+      "<h3>Descuento para empresas</h3>"
+    ],
+    [
+      "Disponible para empleadores, equipos y programas de capacitación.",
+      "Para empresas, equipos y centros de formación."
+    ],
+    [
+      "Los códigos de descuento están disponibles para lugares de trabajo, equipos de operaciones, grupos de personal, programas de capacitación y organizaciones interesadas en compartir la aplicación con su personal.",
+      "Ofrecemos códigos de descuento a empresas, equipos, agencias de empleo y centros de formación que quieran recomendar la app a su personal."
+    ],
+    [
+      "Solicitar descuento laboral",
+      "Solicitar descuento para empresas"
+    ],
+    [
+      "fue creado de forma independiente por un equipo de desarrollo de aplicaciones centrado en aplicaciones móviles prácticas y respetuosas con la privacidad. El objetivo es simple: crear herramientas de planificación que sean limpias, útiles y fáciles de confiar en el trabajo diario real.",
+      "se desarrolla de forma independiente, por un equipo que crea apps prácticas y respetuosas con la privacidad. El objetivo es sencillo: herramientas de planificación claras en las que puedas confiar en el día a día."
+    ],
+    [
+      "<span class=\"app-store-stat-label\">construido para</span>",
+      "<span class=\"app-store-stat-label\">hecho para el</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-number\">turno</span>",
+      "<span class=\"app-store-stat-number\">trabajo a turnos</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">trabajo</span>",
+      "<span class=\"app-store-stat-label\"></span>"
+    ],
+    [
+      "Diseñado para horarios de trabajo más amplios en múltiples lugares de trabajo, equipos y patrones de turnos cambiantes.",
+      "Para horarios que cambian, en varios trabajos, equipos y rotaciones."
+    ],
+    [
+      "La aplicación está diseñada para trabajadores que necesitan una vista mensual más clara, una mejor organización de turnos y una forma más práctica de realizar un seguimiento de las horas y los pagos.",
+      "Para quien quiere ver su mes más claro, organizar mejor sus turnos y controlar sus horas y su sueldo de forma sencilla."
+    ],
+    [
+      "Para asociaciones en el lugar de trabajo, preguntas de soporte, comentarios sobre productos o consultas generales, utilice las opciones de contacto a continuación.",
+      "Para colaboraciones con empresas, dudas de soporte, sugerencias o preguntas generales, escríbenos aquí."
+    ],
+    [
+      "Para asociaciones en el lugar de trabajo, soporte, preguntas sobre productos o más información.",
+      "Para colaboraciones, soporte, preguntas sobre la app o más información."
+    ],
+    [
+      "Ver la página App Store",
+      "Ver la página de la App Store"
+    ],
+    [
+      "Revise la lista de aplicaciones, las capturas de pantalla y los detalles de la suscripción.",
+      "Capturas de pantalla, descripción y detalles de la suscripción en la App Store."
+    ],
+    [
+      "Abrir App Store",
+      "Abrir la App Store"
+    ],
+    [
+      "<strong>Comparar planificadores</strong>",
+      "<strong>Comparar las apps</strong>"
+    ],
+    [
+      "Regrese a la página principal de My Shift Planner para elegir entre ambas aplicaciones.",
+      "Vuelve a la página principal de My Shift Planner para elegir entre las dos apps."
+    ],
+    [
+      "Volver a la selección de planificadores",
+      "Volver a elegir app"
+    ],
+    [
+      "Recursos gratuitos para horarios de trabajo variables",
+      "Guías gratuitas para horarios que cambian"
+    ],
+    [
+      "Compare rotaciones comunes, organice varios lugares de trabajo y calcule el salario bruto antes de crear su agenda.",
+      "Compara rotaciones habituales, organiza varios trabajos y calcula tu sueldo bruto antes de crear tu calendario."
+    ],
+    [
+      ">Guía de rotación<",
+      ">Rotaciones<"
+    ],
+    [
+      "<h3>Comparar patrones de turnos</h3>",
+      "<h3>Comparar rotaciones</h3>"
+    ],
+    [
+      "Revise horarios fijos, patrones 2-2-3, rotaciones de 4 días de trabajo y 4 de descanso y días y noches rotativos.",
+      "Turnos fijos, 2-2-3, 4 días de trabajo y 4 de descanso y rotaciones de día y noche."
+    ],
+    [
+      "<h3>Administrar múltiples lugares de trabajo</h3>",
+      "<h3>Organizar varios trabajos</h3>"
+    ],
+    [
+      "Separe roles, tarifas, ubicaciones y horarios mientras mantiene un calendario útil.",
+      "Funciones, tarifas, centros y horarios por separado, en un solo calendario claro."
+    ],
+    [
+      ">herramienta gratuita<",
+      ">Herramienta gratuita<"
+    ],
+    [
+      "Estima los ingresos brutos por turno",
+      "Calcula el sueldo bruto por turno"
+    ],
+    [
+      "Combine horas regulares, horas extras, pluses y bonificaciones en un cálculo rápido del navegador.",
+      "Horas normales, horas extra, pluses y bonificaciones, calculados en segundos en el navegador."
+    ]
+  ],
+  "pt-br/work/index.html": [
+    [
+      "og:description\" content=\"Um calendário de turnos de trabalho privado, controle de horas e estimador de pagamentos para mudanças de horários e vários locais de trabalho.",
+      "og:description\" content=\"Escala de turnos privada, controle de horas e estimativa de salário para quem tem horários que mudam e mais de um emprego, no iPhone e iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Work Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendário e ícone do app Meus Turnos de Trabalho"
+    ],
+    [
+      "<span>Calendário de turnos e controle de pagamento para horários de trabalho</span>",
+      "<span>Escala, horas e salário em um calendário</span>"
+    ],
+    [
+      ">Recursos<",
+      ">Funções<"
+    ],
+    [
+      "Um aplicativo claro de planejamento de turnos para horários de trabalho mais amplos. Acompanhe dias de trabalho, padrões de rotação, vários locais de trabalho, salários estimados e os turnos que ocorrem na vida real.",
+      "Meus Turnos de Trabalho é um app de escala de trabalho para iPhone e iPad. Planeje turnos que mudam, aplique sua escala, controle suas horas e horas extras e estime seu salário em um ou mais empregos, em um calendário privado."
+    ],
+    [
+      "Avisos de<br>turno",
+      "Lembretes de<br>turno"
+    ],
+    [
+      "O aplicativo foi projetado para trabalhos que não permanecem fixos: mudança de dia, tarde, noite, horas extras, vários locais de trabalho e a necessidade de entender claramente um mês inteiro, sem notas dispersas.",
+      "O app foi pensado para quem não tem horário fixo: dias, tardes e noites que mudam, horas extras, mais de um emprego e a necessidade de ver o mês inteiro sem anotações espalhadas."
+    ],
+    [
+      "Mantenha os padrões de trabalho recorrentes visíveis sem reconstruí-los manualmente todos os meses.",
+      "Sua escala fica sempre à vista, sem precisar lançar tudo de novo a cada mês."
+    ],
+    [
+      "Veja rapidamente o que está por vir quando as programações mudam de semana para semana.",
+      "Veja de relance o que vem pela frente, mesmo quando a escala muda toda semana."
+    ],
+    [
+      "<h3>Visibilidade de horas extras</h3>",
+      "<h3>Horas extras à vista</h3>"
+    ],
+    [
+      "Acompanhe o trabalho extra com mais clareza e entenda seu impacto no pagamento mensal.",
+      "Veja suas horas extras e quanto elas somam no salário do mês."
+    ],
+    [
+      "Mantenha os turnos posteriores fáceis de detectar para que o mês permaneça legível sob pressão.",
+      "Turnos da tarde e da noite ficam bem marcados, e o mês continua fácil de ler nas semanas corridas."
+    ],
+    [
+      "<h3>Vários locais de trabalho</h3>",
+      "<h3>Mais de um emprego</h3>"
+    ],
+    [
+      "Use perfis de trabalho separados e, ao mesmo tempo, mantenha uma visualização clara do planejador.",
+      "Um perfil para cada emprego e um só calendário claro."
+    ],
+    [
+      "Simples, polido e prático. Meus Turnos de Trabalho concentra-se nas ferramentas que as pessoas realmente precisam para planejar turnos, acompanhar horários e se manter organizadas.",
+      "Simples, caprichado e prático: o Meus Turnos de Trabalho tem exatamente o que você precisa para planejar turnos e controlar suas horas."
+    ],
+    [
+      "Revise um mês inteiro claramente com símbolos de turno, detalhes do dia selecionado e trabalhos futuros sempre visíveis.",
+      "O mês inteiro de relance, com símbolos de turno, detalhes do dia e os próximos turnos."
+    ],
+    [
+      "Defina um turno uma vez e coloque-o em várias datas com mais rapidez ao construir um mês.",
+      "Defina um turno uma vez e lance-o em vários dias de uma só vez."
+    ],
+    [
+      "Aplique padrões de trabalho recorrentes com mais rapidez e mantenha os meses futuros mais organizados com menos edição manual.",
+      "Aplique sua escala em segundos e preencha os próximos meses sem esforço."
+    ],
+    [
+      "Planeje dia, noite, noite, horas extras, espera, plantão, divisão, dupla, treinamento, reunião, licença e muito mais.",
+      "Manhã, tarde, noite, horas extras, sobreaviso, plantão, turno dividido, dobra, treinamento, reunião, licença e mais."
+    ],
+    [
+      "Detalhes do turno diário",
+      "Detalhes de cada dia"
+    ],
+    [
+      "Abra qualquer dia para revisar turnos programados, horários, notas, detalhes do local de trabalho e tags relacionadas.",
+      "Toque em um dia para ver turnos, horários, notas, local de trabalho e etiquetas."
+    ],
+    [
+      "Revise as estimativas de pagamento mensal usando taxas horárias definidas pelo usuário, adicionais, regras de horas extras e bônus.",
+      "Estime seu salário do mês a partir do valor da hora, adicionais, regras de horas extras e bônus."
+    ],
+    [
+      "Gerencie vários locais de trabalho ou contratos em um planejador e atribua turnos ao perfil correto.",
+      "Mais de um emprego ou contrato em um só calendário, cada turno no perfil certo."
+    ],
+    [
+      "Notificações antes dos turnos",
+      "Lembretes antes dos turnos"
+    ],
+    [
+      "Receba lembretes locais antes do próximo trabalho, para que seja mais difícil perder turnos importantes.",
+      "Lembretes antes de cada turno para você não perder nenhum dia de trabalho."
+    ],
+    [
+      "Exporte registros mensais e anuais em formatos limpos que são mais fáceis de salvar, revisar ou compartilhar.",
+      "Exporte seus resumos mensais e anuais para guardar, conferir ou compartilhar."
+    ],
+    [
+      "Use armazenamento local rápido por padrão com sincronização iCloud privada opcional quando habilitada.",
+      "Seus dados ficam no aparelho; a sincronização com o iCloud é opcional."
+    ],
+    [
+      "<h3>Desconto no local de trabalho</h3>",
+      "<h3>Desconto para empresas</h3>"
+    ],
+    [
+      "Disponível para empregadores, equipes e programas de treinamento.",
+      "Para empresas, equipes e centros de treinamento."
+    ],
+    [
+      "Os códigos de desconto estão disponíveis para locais de trabalho, equipes de operações, grupos de pessoal, programas de treinamento e organizações interessadas em compartilhar o aplicativo com seus funcionários.",
+      "Oferecemos códigos de desconto para empresas, equipes, agências e centros de treinamento que queiram indicar o app aos seus funcionários."
+    ],
+    [
+      "Solicitar desconto no local de trabalho",
+      "Pedir desconto para empresas"
+    ],
+    [
+      "foi criado de forma independente por uma equipe de desenvolvimento de aplicativos focada em aplicativos móveis práticos e que respeitam a privacidade. O objetivo é simples: criar ferramentas de planejamento que permaneçam limpas, úteis e fáceis de confiar no trabalho diário real.",
+      "é desenvolvido de forma independente, por uma equipe que cria apps práticos e que respeitam a privacidade. O objetivo é simples: ferramentas de planejamento claras, em que você pode confiar no dia a dia."
+    ],
+    [
+      "<span class=\"app-store-stat-label\">construído para</span>",
+      "<span class=\"app-store-stat-label\">feito para quem</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-number\">mudança</span>",
+      "<span class=\"app-store-stat-number\">trabalha em turnos</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">trabalho</span>",
+      "<span class=\"app-store-stat-label\"></span>"
+    ],
+    [
+      "Projetado para horários de trabalho mais amplos em vários locais de trabalho, equipes e padrões de turnos em constante mudança.",
+      "Para escalas que mudam, em mais de um emprego, equipe e rodízio."
+    ],
+    [
+      "O aplicativo foi desenvolvido para trabalhadores que precisam de uma visão mensal mais clara, melhor organização de turnos e uma forma mais prática de controlar horas e pagamentos.",
+      "Para quem quer ver o mês com mais clareza, organizar melhor os turnos e controlar horas e salário de um jeito simples."
+    ],
+    [
+      "Para parcerias no local de trabalho, perguntas de suporte, feedback sobre produtos ou dúvidas gerais, use as opções de contato abaixo.",
+      "Para parcerias com empresas, dúvidas de suporte, sugestões ou perguntas gerais, fale com a gente aqui."
+    ],
+    [
+      "Para parcerias no local de trabalho, suporte, dúvidas sobre produtos ou mais informações.",
+      "Para parcerias, suporte, dúvidas sobre o app ou mais informações."
+    ],
+    [
+      "Veja a página App Store",
+      "Ver a página na App Store"
+    ],
+    [
+      "Revise a lista de aplicativos, capturas de tela e detalhes da assinatura.",
+      "Capturas de tela, descrição e detalhes da assinatura na App Store."
+    ],
+    [
+      "Abra App Store",
+      "Abrir a App Store"
+    ],
+    [
+      "<strong>Comparar planejadores</strong>",
+      "<strong>Comparar os apps</strong>"
+    ],
+    [
+      "Retorne à página principal do My Shift Planner para escolher entre os dois aplicativos.",
+      "Volte à página inicial do My Shift Planner para escolher entre os dois apps."
+    ],
+    [
+      "Voltar à seleção do planejador",
+      "Voltar para escolher o app"
+    ],
+    [
+      "Recursos gratuitos para escalas de trabalho variáveis",
+      "Guias gratuitos para escalas que mudam"
+    ],
+    [
+      "Compare rotações comuns, organize vários locais de trabalho e estime o salário bruto antes de criar seu planejador.",
+      "Compare as escalas mais comuns, organize mais de um emprego e estime o salário bruto antes de montar seu calendário."
+    ],
+    [
+      ">Guia de rotação<",
+      ">Escalas<"
+    ],
+    [
+      "<h3>Compare padrões de turno</h3>",
+      "<h3>Comparar escalas</h3>"
+    ],
+    [
+      "Revise horários fixos, padrões 2-2-3, rotações 4-on/4-off e rotação de dias e noites.",
+      "Turnos fixos, 2-2-3, 4 dias de trabalho e 4 de folga e rodízio de dia e noite."
+    ],
+    [
+      "<h3>Gerencie vários locais de trabalho</h3>",
+      "<h3>Organizar mais de um emprego</h3>"
+    ],
+    [
+      "Separe funções, taxas, locais e horários, mantendo um calendário útil.",
+      "Funções, valores por hora, locais e horários separados, em um só calendário claro."
+    ],
+    [
+      "Estime os ganhos brutos por turno",
+      "Calcule o ganho bruto por turno"
+    ],
+    [
+      "Combine horas regulares, horas extras, adicionais e bônus em um cálculo rápido no navegador.",
+      "Horas normais, horas extras, adicionais e bônus, calculados em segundos no navegador."
+    ],
+    [
+      ">Calculadora aberta<",
+      ">Abrir calculadora<"
+    ],
+    [
+      "alt=\"Baixe no App Store\"",
+      "alt=\"Baixar na App Store\""
+    ]
+  ],
+  "ja/work/index.html": [
+    [
+      "og:description\" content=\"プライベートの勤務シフト カレンダー、勤務時間トラッカー、スケジュール変更や複数の職場に対応する給与見積りツール。",
+      "og:description\" content=\"シフト勤務の人のための勤務表・勤務時間の記録・給料計算アプリ（iPhone・iPad）。掛け持ちにも対応。"
+    ],
+    [
+      "og:image:alt\" content=\"My Work Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"シフト管理・勤務表カレンダーのカレンダーとアプリアイコン"
+    ],
+    [
+      "<span>勤務スケジュールのシフト カレンダーと給与トラッカー</span>",
+      "<span>シフト勤務の勤務表と給料計算</span>"
+    ],
+    [
+      ">特長<",
+      ">機能<"
+    ],
+    [
+      "変化する勤務を<br>ひと目でわかりやすく。",
+      "変わるシフトも、<br>ひと目でわかりやすく。"
+    ],
+    [
+      "幅広い勤務スケジュールに対応する明確なシフト計画アプリ。勤務日、ローテーションパターン、複数の職場、収入見込み、現実の生活で変動するシフトを追跡します。",
+      "シフト管理・勤務表カレンダーは、iPhone と iPad で使えるシフト勤務のための管理アプリです。変わるシフトを勤務表に入れ、ローテーションを適用し、勤務時間と残業を記録して、掛け持ちを含めた給料の見込みまで確認できます。"
+    ],
+    [
+      "シフト前<br>に通知",
+      "シフト前<br>リマインダー"
+    ],
+    [
+      "このアプリは、昼、夕方、夜、時間外勤務、複数の職場の変更、メモが散らばることなく 1 か月を明確に理解する必要があるなど、固定されていない仕事向けに設計されています。",
+      "日勤、夕勤、夜勤、残業、掛け持ち。決まった時間で働かない人のために、メモを散らかさずに1か月を見渡せるように作りました。"
+    ],
+    [
+      "毎月手作業で再構築することなく、繰り返しの作業パターンを可視化します。",
+      "毎月入力し直さなくても、ローテーションがいつでも見えます。"
+    ],
+    [
+      "スケジュールが週ごとに変わるときに、次に何が起こるかを一目で確認できます。",
+      "シフトが毎週変わっても、次の予定がひと目でわかります。"
+    ],
+    [
+      "<h3>残業時間の可視化</h3>",
+      "<h3>残業がひと目でわかる</h3>"
+    ],
+    [
+      "追加労働をより明確に追跡し、月給への影響を理解します。",
+      "残業や追加シフトと、それによる今月の給料の変化を確認できます。"
+    ],
+    [
+      "プレッシャーがかかっても月が読みやすいように、後のシフトを見つけやすくしておきます。",
+      "夕勤や夜勤がはっきり表示され、忙しい月でも勤務表が見やすいままです。"
+    ],
+    [
+      "<h3>複数の職場</h3>",
+      "<h3>掛け持ちにも対応</h3>"
+    ],
+    [
+      "1 つの明確なプランナー ビューを維持しながら、個別の作業プロファイルを使用します。",
+      "勤務先ごとにプロフィールを分けて、ひとつのカレンダーで確認できます。"
+    ],
+    [
+      "シンプルで洗練されており、実用的です。 シフト管理・勤務表カレンダー は、シフトを計画し、勤務時間を守り、組織を維持するために実際に必要なツールに焦点を当てています。",
+      "シンプルで使いやすく、実用的。シフトの計画と勤務時間の記録に必要な機能をそろえました。"
+    ],
+    [
+      "シフト記号、選択した日の詳細、今後の仕事が常に表示されるので、1 か月全体を明確に確認できます。",
+      "シフト記号、その日の詳細、次のシフトが表示され、1か月をひと目で確認できます。"
+    ],
+    [
+      "シフトを一度設定すれば、月を作成する際に複数の日付にまたがってより迅速にシフトを配置できます。",
+      "一度決めたシフトを、複数の日にまとめて入力できます。"
+    ],
+    [
+      "定期的な作業パターンをより迅速に適用し、手動での編集を減らして、今後の月をより整理して管理します。",
+      "ローテーションを数秒で適用して、先の月まで手間なく埋められます。"
+    ],
+    [
+      "日中、夕方、夜間、残業、スタンバイ、オンコール、スプリット、ダブル、トレーニング、会議、休暇などを計画します。",
+      "早番、遅番、夜勤、残業、待機、オンコール、分割勤務、連続勤務、研修、会議、休暇など。"
+    ],
+    [
+      "いつでも開いて、スケジュールされたシフト、タイミング、メモ、職場の詳細、関連タグを確認できます。",
+      "日付をタップすると、その日のシフト、時間、メモ、勤務先、タグを確認できます。"
+    ],
+    [
+      "ユーザーが設定した時給、手当、残業ルール、ボーナスを使用して月々の給与見積もりを確認します。",
+      "設定した時給、手当、残業のルール、ボーナスから、毎月の給料の見込みを計算します。"
+    ],
+    [
+      "複数の職場や契約を 1 つのプランナーで管理し、シフトを正しいプロファイルに割り当てます。",
+      "複数の勤務先や契約をひとつのカレンダーで管理し、シフトを正しい勤務先に振り分けます。"
+    ],
+    [
+      "今後の仕事の前にローカルのリマインダーを取得できるので、重要なシフトを見逃しにくくなります。",
+      "シフトの前にリマインダーが届くので、大事な勤務を忘れません。"
+    ],
+    [
+      "CSV および PDF のエクスポート",
+      "CSV・PDF の書き出し"
+    ],
+    [
+      "保存、確認、共有が簡単なクリーンな形式で月次および年次記録をエクスポートします。",
+      "月間・年間の記録を見やすい形式で書き出し、保存・確認・共有できます。"
+    ],
+    [
+      "デフォルトで高速ローカル ストレージを使用し、有効になっている場合はオプションのプライベート iCloud 同期を使用します。",
+      "データは端末に保存されます。iCloud 同期はオンにした場合のみ使われます。"
+    ],
+    [
+      "<h3>職場割引</h3>",
+      "<h3>法人割引</h3>"
+    ],
+    [
+      "雇用主、チーム、トレーニング プログラムが利用できます。",
+      "企業、チーム、研修機関向け。"
+    ],
+    [
+      "職場、運用チーム、人材派遣グループ、トレーニング プログラム、およびスタッフとのアプリの共有に関心のある組織は、割引コードをご利用いただけます。",
+      "スタッフにアプリを紹介したい企業、チーム、派遣会社、研修機関の方には、割引コードをご用意しています。"
+    ],
+    [
+      "職場の割引をリクエストする",
+      "法人割引を問い合わせる"
+    ],
+    [
+      "は、実用的でプライバシーに配慮したモバイル アプリに重点を置いたアプリ開発チームによって独立して作成されました。目標はシンプルです。実際の日常業務においてクリーンで便利で信頼しやすい計画ツールを構築することです。",
+      "は、実用的でプライバシーに配慮したアプリを作る独立したチームが開発しています。目指しているのは、毎日の仕事で安心して使える、すっきりした予定管理ツールです。"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">のために作られた</span>",
+      "<span class=\"app-store-stat-label\"></span>"
+    ],
+    [
+      "<span class=\"app-store-stat-number\">シフト</span>",
+      "<span class=\"app-store-stat-number\">シフト勤務</span>"
+    ],
+    [
+      "<span class=\"app-store-stat-label\">仕事</span>",
+      "<span class=\"app-store-stat-label\">のために</span>"
+    ],
+    [
+      "複数の職場、チーム、およびシフト パターンの変化にまたがる幅広い勤務スケジュールに対応できるように設計されています。",
+      "掛け持ち、チーム勤務、変わるシフトパターンに対応しています。"
+    ],
+    [
+      "このアプリは、より明確な月次ビュー、より適切なシフト編成、および労働時間と給与を追跡するためのより実用的な方法を必要とする従業員向けに設計されています。",
+      "1か月をすっきり見たい人、シフトをうまく整理したい人、勤務時間と給料を手軽に管理したい人のためのアプリです。"
+    ],
+    [
+      "職場でのパートナーシップ、サポートに関する質問、製品に関するフィードバック、または一般的なお問い合わせについては、以下の連絡先オプションをご利用ください。",
+      "法人での提携、サポート、ご意見、そのほかのお問い合わせはこちらからどうぞ。"
+    ],
+    [
+      "職場のパートナーシップ、サポート、製品に関する質問、または詳細情報について。",
+      "提携、サポート、アプリについてのご質問はこちら。"
+    ],
+    [
+      "アプリのリスト、スクリーンショット、サブスクリプションの詳細を確認します。",
+      "スクリーンショット、説明、サブスクリプションの詳細を App Store で確認できます。"
+    ],
+    [
+      "<strong>プランナーを比較する</strong>",
+      "<strong>アプリを比べる</strong>"
+    ],
+    [
+      "My Shift Planner のメイン ページに戻って、両方のアプリのどちらかを選択します。",
+      "My Shift Planner のトップに戻って、2つのアプリから選べます。"
+    ],
+    [
+      "プランナー選択に戻る",
+      "アプリ選びに戻る"
+    ],
+    [
+      "プランナーを作成する前に、一般的なローテーションを比較し、複数の職場を整理し、総給与を見積もります。",
+      "勤務表を作る前に、よくあるローテーションを比べ、掛け持ちを整理し、総支給額の目安を確認できます。"
+    ],
+    [
+      ">回転ガイド<",
+      ">ローテーション<"
+    ],
+    [
+      "<h3>シフトパターンを比較する</h3>",
+      "<h3>ローテーションを比べる</h3>"
+    ],
+    [
+      "固定スケジュール、2-2-3パターン、4オン/4オフのローテーション、昼夜ローテーションを見直します。",
+      "固定シフト、2-2-3、4勤4休、日勤と夜勤の交代制。"
+    ],
+    [
+      "パターンを比較する",
+      "比べてみる"
+    ],
+    [
+      ">組織<",
+      ">整理術<"
+    ],
+    [
+      "<h3>複数の職場を管理する</h3>",
+      "<h3>掛け持ちを整理する</h3>"
+    ],
+    [
+      "1 つの便利なカレンダーを維持しながら、役割、料金、場所、スケジュールを分離します。",
+      "役割、時給、勤務先、時間を分けて、ひとつのカレンダーで確認。"
+    ],
+    [
+      "alt=\"App Store でダウンロード\"",
+      "alt=\"App Store からダウンロード\""
+    ]
   ]
 }
