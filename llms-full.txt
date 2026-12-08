@@ -100,6 +100,7 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 - Night shift sleep schedule for nurses (based on CDC/NIOSH guidance): https://myshiftplanner.app/guides/night-shift-sleep-schedule-for-nurses/
 - Dienstplan-Apps für Pflegekräfte im Vergleich (German comparison, German App Store facts): https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/
 - Applications de planning infirmier : le comparatif (French comparison, French App Store facts): https://myshiftplanner.app/fr/guides/applications-planning-infirmier/
+- Apps de turnos para enfermería: comparativa (Spanish comparison, Spanish App Store facts): https://myshiftplanner.app/es/guides/apps-turnos-enfermeria/
 - Rotating shift schedule generator: https://myshiftplanner.app/guides/rotating-shift-schedule-generator/
 - 2-2-3 shift schedule guide: https://myshiftplanner.app/guides/2-2-3-shift-schedule/
 - 4-on/4-off shift pattern guide: https://myshiftplanner.app/guides/4-on-4-off-shift-pattern/

@@ -92,7 +92,7 @@
       "store": "https://apps.apple.com/de/app/id1441499274",
       "best_for": "Ein einfacher kostenloser Schichtkalender mit Gehaltsberechnung bis zum nächsten Zahltag",
       "price": "Kostenloser Download mit Werbung; Premium-Abo ab 1,99 €",
-      "platforms": "iPhone",
+      "platforms": "iPhone, Android",
       "rating": "4,6 (2.137 Bewertungen)",
       "summary": "Ein bewusst einfacher Schichtkalender: Sie tippen auf Schaltflächen wie Früh-, Spät- oder Nachtschicht und füllen so einen Monat in kurzer Zeit. Die App berechnet, wie viel Gehalt Sie bis heute verdient haben und am nächsten Zahltag bekommen, und synchronisiert mit dem iPhone-Kalender. Premium entfernt Werbung und bringt Widgets und Datensicherung.",
       "good": [
@@ -101,7 +101,7 @@
         "Synchronisierung mit dem iPhone-Kalender"
       ],
       "consider": [
-        "Laut App-Store-Eintrag nur für iPhone",
+        "Auf Apple-Geräten nur für iPhone, nicht für iPad",
         "Werbung, Widgets und Datensicherung hängen am Premium-Abo"
       ]
     },
@@ -139,7 +139,7 @@
     ],
     [
       "Welche Dienstplan-Apps gibt es auch für Android?",
-      "Supershift, Dienstplan-Kalender und MYDUTY gibt es auch für Android. Mein Pflege Dienstplan gibt es nur für iPhone und iPad."
+      "Supershift, Dienstplan-Kalender, SHIFTAR und MYDUTY gibt es auch für Android. Mein Pflege Dienstplan gibt es nur für iPhone und iPad."
     ],
     [
       "Brauche ich für eine Dienstplan-App ein Konto?",
@@ -165,7 +165,7 @@
     ],
     [
       "Sie nutzen Android",
-      "Supershift, Dienstplan-Kalender oder MYDUTY."
+      "Supershift, Dienstplan-Kalender, SHIFTAR oder MYDUTY."
     ]
   ],
   "nbsp_before": [

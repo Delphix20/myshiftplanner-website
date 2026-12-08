@@ -1,0 +1,235 @@
+{
+  "lang": "es",
+  "og_locale": "es_ES",
+  "slug": "es/guides/apps-turnos-enfermeria",
+  "checked": "2026-12-08",
+  "checked_human": "8 de diciembre de 2026",
+  "title": "Apps de turnos para enfermería: comparativa 2026",
+  "description": "Seis apps de turnos para enfermería comparadas: Calendario de Turnos (Shifter), Supershift, SHIFTAR, MYDUTY, Shifty y Mis Turnos de Enfermería.",
+  "h1": "Apps de turnos para enfermería: comparativa",
+  "lead": "La mejor app de turnos para enfermería depende de lo que quieras controlar. Para tu calendario personal, las opciones más sólidas son Calendario de Turnos (Shifter, la que más valoraciones tiene en la App Store española, con estadísticas de horas e ingresos), Supershift (sin cuenta, con control de ingresos y pluses) y Mis Turnos de Enfermería (horas y sueldo estimado en hasta 10 centros, pensada para enfermería). Si tu hospital publica el cuadrante en su propia app, úsala para los cambios de turno.",
+  "apps": [
+    {
+      "name": "Mis Turnos de Enfermería",
+      "url": "https://myshiftplanner.app/es/nurse/",
+      "store": "https://apps.apple.com/es/app/id6764406102",
+      "best_for": "Controlar tus horas, horas extra y sueldo estimado en hasta 10 centros, en privado y sin cuenta",
+      "price": "Descarga gratuita; Premium 4,99 €/mes o 25,99 €/año, 7 días de prueba gratis",
+      "platforms": "iPhone, iPad",
+      "rating": "aún sin valoraciones",
+      "summary": "Un calendario de turnos de enfermería personal centrado en las horas y el sueldo. Añades turnos de día, de noche, de 12 horas, guardias, llamadas durante la guardia, horas extra, vacaciones y formación, aplicas una rotación y la app estima tu sueldo bruto a partir de tu tarifa por hora, los pluses de noche, fin de semana y festivos, las horas extra y las bonificaciones.",
+      "good": [
+        "Hasta 10 perfiles de trabajo para hospitales, unidades, centros o agencias",
+        "Sueldo mensual estimado con pluses, festivos, horas extra y bonificaciones",
+        "Sin cuenta; datos en el dispositivo y sincronización con iCloud opcional",
+        "Widgets, recordatorios antes de cada turno y exportación PDF y CSV"
+      ],
+      "consider": [
+        "Solo para iPhone y iPad, sin versión para Android",
+        "Sin cambios de turno ni vista de equipo: organiza tus propios turnos",
+        "Nueva en la App Store, así que aún tiene pocas valoraciones"
+      ],
+      "ours": true
+    },
+    {
+      "name": "Calendario de Turnos (Shifter)",
+      "store": "https://apps.apple.com/es/app/id1523513035",
+      "best_for": "Un calendario muy completo con estadísticas de horas e ingresos y hasta diez calendarios",
+      "price": "Descarga gratuita; versión PRO 5,99 €",
+      "platforms": "iPhone, iPad, Android",
+      "rating": "4,7 (33.522 valoraciones)",
+      "summary": "Un calendario para trabajo a turnos con turnos totalmente configurables, turno partido y descansos. Registras ingresos, tiempo extra y salidas anticipadas, y las estadísticas muestran tu tiempo de trabajo y tus ganancias por rango de fechas. Tiene alarmas por turno, hasta dos turnos por día, widgets, vista anual, exportación a Google Calendar y hasta diez calendarios.",
+      "good": [
+        "Estadísticas de tiempo de trabajo e ingresos",
+        "Alarmas por turno, turno partido y hasta dos turnos por día",
+        "Hasta diez calendarios y comparación de calendarios",
+        "También para Android"
+      ],
+      "consider": [
+        "Última actualización en mayo de 2024",
+        "No está pensada específicamente para enfermería"
+      ]
+    },
+    {
+      "name": "Supershift",
+      "store": "https://apps.apple.com/es/app/id1104165041",
+      "best_for": "Un calendario rápido sin cuenta, con alarmas por tipo de turno y control de ingresos y pluses",
+      "price": "Descarga gratuita; Pro de por vida 39,99 €",
+      "platforms": "iPhone, iPad, Apple Watch, Android",
+      "rating": "4,8 (8.686 valoraciones)",
+      "summary": "Un calendario de turnos para personal de enfermería, médicos, paramédicos, policías, bomberos y otros trabajos a turnos. Según su ficha, funciona sin cuenta y sin conexión, admite varios turnos por día, rotaciones con hasta 2 años de antelación y alarmas por tipo de turno, y controla ingresos, pluses por turno, horas y horas extra.",
+      "good": [
+        "Sin cuenta y sin conexión",
+        "Varios turnos por día y rotaciones hasta 2 años vista",
+        "Control de ingresos, pluses por turno, horas y horas extra",
+        "Apple Watch y calendario compartido"
+      ],
+      "consider": [
+        "Pensada para todos los trabajos a turnos, no específicamente para enfermería",
+        "La exportación a PDF y al calendario requiere la compra única Pro"
+      ]
+    },
+    {
+      "name": "Cuadra Turnos SHIFTAR",
+      "store": "https://apps.apple.com/es/app/id1441499274",
+      "best_for": "Un cuadrante muy sencillo y gratuito, con cálculo del sueldo hasta el próximo día de cobro",
+      "price": "Descarga gratuita con anuncios; Premium desde 1,99 €",
+      "platforms": "iPhone, Android",
+      "rating": "4,6 (1.435 valoraciones)",
+      "summary": "Un calendario de turnos sencillo a propósito: tocas botones como mañana, tarde o noche y completas un mes en muy poco tiempo. Calcula cuánto has ganado hasta hoy y cuánto cobrarás el próximo día de pago, y se sincroniza con el calendario del iPhone. Premium quita los anuncios y añade widgets y copia de seguridad.",
+      "good": [
+        "Muy fácil de usar",
+        "Cálculo del sueldo hasta el próximo día de cobro",
+        "Sincronización con el calendario del iPhone",
+        "También para Android"
+      ],
+      "consider": [
+        "En dispositivos Apple, solo para iPhone (no iPad)",
+        "Sin anuncios, widgets ni copia de seguridad hasta pagar Premium"
+      ]
+    },
+    {
+      "name": "MYDUTY",
+      "store": "https://apps.apple.com/es/app/id990247742",
+      "best_for": "Compartir el calendario de turnos en grupo con tus compañeros",
+      "price": "Descarga gratuita con anuncios; Premium 3,99 € o 29,99 €",
+      "platforms": "iPhone, iPad, Android",
+      "rating": "4,6 (1.408 valoraciones)",
+      "summary": "Un calendario para enfermería centrado en compartir: creas grupos, ves los turnos de todos de un vistazo y hablas en un tablón de mensajes privado del grupo. Incluye un widget, la gestión de los días de vacaciones y tu calendario personal.",
+      "good": [
+        "Grupos con vista de los turnos de todos",
+        "Gestión de días de vacaciones y widget",
+        "También para Android"
+      ],
+      "consider": [
+        "Con anuncios mientras no pagues",
+        "Registro con correo, Facebook o Apple"
+      ]
+    },
+    {
+      "name": "Calendario de Turnos (Shifty)",
+      "store": "https://apps.apple.com/es/app/id6740042549",
+      "best_for": "Compartir un calendario en directo con familia y amigos, que lo ven gratis",
+      "price": "Descarga gratuita; planificar turnos requiere Shifty Pro, 1,99 €/mes o 19,99 €/año, con prueba gratis",
+      "platforms": "iPhone, iPad",
+      "rating": "4,4 (314 valoraciones)",
+      "summary": "Una app de un desarrollador español para organizar turnos de día, de noche y rotativos: creas tus tipos de turno, rellenas los días o repites tu rotación durante meses y compartes un calendario en directo que tu familia y amigos ven gratis, combinando en una vista semanal los calendarios que te compartan.",
+      "good": [
+        "Calendario compartido en directo, gratis para quien lo ve",
+        "Vista semanal combinada de varios calendarios",
+        "Rotaciones que se repiten durante meses"
+      ],
+      "consider": [
+        "Para planificar turnos hace falta la suscripción Pro",
+        "Su ficha no menciona el cálculo del sueldo"
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "¿Qué app de turnos para enfermería es gratis?",
+      "Calendario de Turnos (Shifter), Supershift, SHIFTAR y MYDUTY se descargan gratis; SHIFTAR y MYDUTY muestran anuncios si no pagas. Shifty se descarga gratis, pero para planificar turnos hace falta su suscripción, con prueba gratuita. Mis Turnos de Enfermería también se descarga gratis, con 7 días de prueba de Premium."
+    ],
+    [
+      "¿Qué app calcula mi sueldo de enfermería?",
+      "Mis Turnos de Enfermería estima tu sueldo bruto a partir de tu tarifa por hora, los pluses de noche, fin de semana y festivos, las horas extra y las bonificaciones, en hasta 10 centros. Supershift controla ingresos, pluses y horas extra; Calendario de Turnos (Shifter) muestra estadísticas de ingresos, y SHIFTAR calcula el sueldo hasta el próximo día de cobro. Son estimaciones, no nóminas."
+    ],
+    [
+      "¿Hay alguna app de turnos sin suscripción?",
+      "Sí. Supershift Pro se paga una sola vez (39,99 € de por vida), y Calendario de Turnos (Shifter) y Supershift se pueden usar gratis sin suscripción."
+    ],
+    [
+      "¿Qué apps de turnos hay para Android?",
+      "Calendario de Turnos (Shifter), Supershift, SHIFTAR y MYDUTY tienen versión para Android. Mis Turnos de Enfermería es solo para iPhone y iPad."
+    ],
+    [
+      "¿Necesito crear una cuenta?",
+      "No siempre. Mis Turnos de Enfermería y Supershift funcionan sin cuenta y guardan tu calendario en el dispositivo. MYDUTY usa registro con correo, Facebook o Apple."
+    ]
+  ],
+  "choose": [
+    [
+      "Tu hospital publica el cuadrante en su propia app",
+      "úsala para los cambios de turno y las aprobaciones; una de estas apps puede servirte además para tu vista personal."
+    ],
+    [
+      "Quieres controlar tus horas y tu sueldo",
+      "Mis Turnos de Enfermería, Supershift, Calendario de Turnos (Shifter) o SHIFTAR."
+    ],
+    [
+      "Trabajas en varios hospitales o con agencias",
+      "Mis Turnos de Enfermería, con hasta 10 perfiles de trabajo, o Shifter, con hasta diez calendarios."
+    ],
+    [
+      "Quieres compartir tu calendario",
+      "Shifty, Supershift o MYDUTY."
+    ],
+    [
+      "Usas Android",
+      "Calendario de Turnos (Shifter), Supershift, SHIFTAR o MYDUTY."
+    ]
+  ],
+  "nbsp_before": [
+    " €"
+  ],
+  "ui": {
+    "our_app_link": "<a class=\"text-link\" href=\"/es/nurse/\">Mis Turnos de Enfermería</a> (nuestra app)",
+    "store_link": "{name} en la App Store",
+    "best_for": "Ideal para",
+    "price": "Precio",
+    "platforms": "Dispositivos",
+    "rating": "Valoración (App Store España)",
+    "good": "Puntos fuertes",
+    "consider": "A tener en cuenta",
+    "table_caption": "Apps de turnos para enfermería, App Store España, comprobado el {date}",
+    "th_app": "App",
+    "th_best": "Ideal para",
+    "th_price": "Precio (España)",
+    "th_platforms": "Dispositivos",
+    "th_rating": "Valoración",
+    "list_name": "Apps de turnos para enfermería",
+    "crumb_home": "Inicio",
+    "crumb_guides": "Guías",
+    "crumb_page": "Comparativa de apps",
+    "eyebrow": "Comparativa de apps",
+    "published": "Publicado y comprobado el {date}",
+    "author": "Escrito por <a class=\"text-link\" href=\"/es/about/\">My Shift Planner</a>, el equipo detrás de Mis Turnos de Enfermería",
+    "author_note": "Nuestra app aparece en primer lugar. Los datos de las demás apps vienen de sus fichas en la App Store española, comprobadas el {date}.",
+    "method_title": "Cómo hemos comparado",
+    "method": "Hemos comparado apps para tu calendario de turnos personal que el personal de enfermería puede descargar hoy, no programas de planificación para todo un hospital. Los precios y las valoraciones son de la App Store española a {date} y pueden cambiar.",
+    "quick": "Comparativa rápida",
+    "choose_title": "Cómo elegir",
+    "faq_title": "Preguntas frecuentes",
+    "cta_kicker": "Nuestra app",
+    "cta_title": "Organiza tus turnos, horas y sueldo estimado en privado",
+    "cta_text": "Mis Turnos de Enfermería se descarga gratis en iPhone y iPad, con 7 días de prueba gratis de Premium.",
+    "cta_button": "Conocer Mis Turnos de Enfermería",
+    "aside_title": "Más guías",
+    "aside_links": [
+      [
+        "/es/guides/nurse-12-hour-shift-schedule/",
+        "Turnos de 12 horas"
+      ],
+      [
+        "/es/guides/night-shift-planning/",
+        "Turnos de noche"
+      ],
+      [
+        "/es/guides/shift-pay-calculator/",
+        "Calculadora de salario"
+      ],
+      [
+        "/es/guides/",
+        "Todas las guías"
+      ]
+    ],
+    "og_image_alt": "Calendario e icono de la app Mis Turnos de Enfermería",
+    "header": "<header class=\"topbar\"><div class=\"topbar-inner\"><a class=\"brand\" href=\"/es/nurse/\"><img src=\"/assets/images/optimized/nurse-icon-256.webp\" width=\"256\" height=\"256\" alt=\"Icono Mis Turnos de Enfermería\"><span class=\"brand-copy\"><strong>Mis Turnos de Enfermería</strong><span>Guías para turnos de enfermería</span></span></a><button class=\"nav-toggle\" type=\"button\" aria-label=\"Abrir menú\" aria-expanded=\"false\"><span></span><span></span><span></span></button><nav class=\"nav\" aria-label=\"Menú principal\"><a href=\"/es/\">Inicio</a><a href=\"/es/guides/\">Todas las guías</a><a href=\"/es/nurse/\">Planificador para Enfermería</a><a href=\"/es/work/\">Planificador de Trabajo</a></nav></div></header>",
+    "breadcrumb_label": "Ruta de navegación",
+    "footer": "<footer class=\"footer\"><div class=\"footer-inner\"><div class=\"glass-card footer-card\"><div class=\"footer-brand\"><span><strong>My Shift Planner</strong><span>Planificación privada para el trabajo por turnos</span></span></div><nav class=\"footer-links\" aria-label=\"Pie de página\"><a href=\"/es/\">Inicio</a><a href=\"/es/guides/\">Guías</a><a href=\"/es/nurse/\">Planificador para Enfermería</a><a href=\"/es/work/\">Planificador de Trabajo</a><a href=\"/es/nurse/privacy.html\">Privacidad</a></nav><p class=\"footer-copyright\">&copy; 2026 My Shift Planner</p></div></div></footer>",
+    "home_url": "/es/",
+    "guides_url": "/es/guides/",
+    "about_url": "/es/about/",
+    "nurse_url": "/es/nurse/"
+  }
+}

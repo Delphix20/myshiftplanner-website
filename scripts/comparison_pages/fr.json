@@ -7,7 +7,7 @@
   "title": "Applications de planning infirmier : comparatif 2026",
   "description": "Six applications de planning pour infirmiers comparées : Planning Travail (SHIFTAR), Supershift, Planning Facile, Megashift et plus. Prix et fonctions.",
   "h1": "Applications de planning infirmier : le comparatif",
-  "lead": "La bonne application de planning infirmier dépend surtout de ce que vous voulez suivre. Pour un planning personnel, les options les plus solides sont Planning Travail (SHIFTAR, très utilisée en France, avec calcul du salaire), Supershift (sans compte, suivi des revenus et des primes, aussi sur Android) et Mon Planning Infirmier (heures et salaire estimé sur jusqu'à 10 employeurs, pensé pour les infirmiers). Si votre établissement diffuse le planning dans un outil d'équipe comme Skello, gardez-le pour les échanges de gardes.",
+  "lead": "La bonne application de planning infirmier dépend surtout de ce que vous voulez suivre. Pour un planning personnel, les options les plus solides sont Planning Travail (SHIFTAR, très utilisée en France, avec calcul du salaire), Supershift (sans compte, suivi des revenus et des primes) et Mon Planning Infirmier (heures et salaire estimé sur jusqu'à 10 employeurs, pensé pour les infirmiers). Si votre établissement diffuse le planning dans un outil d'équipe comme Skello, gardez-le pour les échanges de gardes.",
   "apps": [
     {
       "name": "Mon Planning Infirmier",
@@ -36,7 +36,7 @@
       "store": "https://apps.apple.com/fr/app/id1441499274",
       "best_for": "Un calendrier de travail très simple et gratuit, avec calcul du salaire jusqu'au prochain jour de paie",
       "price": "Téléchargement gratuit avec publicité ; Premium à partir de 1,99 €",
-      "platforms": "iPhone",
+      "platforms": "iPhone, Android",
       "rating": "4,7 (16 355 avis)",
       "summary": "Un calendrier pour le travail posté volontairement simple : vous touchez des boutons comme matin, soir ou nuit pour remplir un mois en quelques instants. L'application calcule le salaire gagné à ce jour et celui du prochain jour de paie, et se synchronise avec le calendrier de l'iPhone. Premium retire la publicité et ajoute widgets et sauvegarde.",
       "good": [
@@ -45,7 +45,7 @@
         "Synchronisation avec le calendrier de l'iPhone"
       ],
       "consider": [
-        "iPhone uniquement d'après la fiche App Store",
+        "Sur appareils Apple, uniquement sur iPhone (pas d'iPad)",
         "Publicité, widgets et sauvegarde dépendent de l'abonnement Premium"
       ]
     },
@@ -138,7 +138,7 @@
     ],
     [
       "Quelles applications de planning existent aussi sur Android ?",
-      "Supershift et Calendrier tableau de service existent aussi sur Android. Mon Planning Infirmier est réservé à l'iPhone et à l'iPad."
+      "Supershift, Planning Travail (SHIFTAR) et Calendrier tableau de service existent aussi sur Android. Mon Planning Infirmier est réservé à l'iPhone et à l'iPad."
     ],
     [
       "Faut-il créer un compte ?",
@@ -164,7 +164,7 @@
     ],
     [
       "Vous êtes sur Android",
-      "Supershift ou Calendrier tableau de service."
+      "Supershift, Planning Travail (SHIFTAR) ou Calendrier tableau de service."
     ]
   ],
   "nbsp_before": [

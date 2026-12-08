@@ -447,5 +447,225 @@
       "alt=\"Télécharger sur l'App Store\"",
       "alt=\"Télécharger dans l'App Store\""
     ]
+  ],
+  "es/**/*.html": [
+    [
+      "aria-label=\"Primaria\"",
+      "aria-label=\"Menú principal\""
+    ],
+    [
+      "aria-label=\"abrir menú\"",
+      "aria-label=\"Abrir menú\""
+    ],
+    [
+      ">Elija Planificador<",
+      ">Elegir planificador<"
+    ],
+    [
+      "<span>Recursos para horarios de enfermería.</span>",
+      "<span>Guías para turnos de enfermería</span>"
+    ],
+    [
+      "<span>Guías para cambiar horarios de trabajo.</span>",
+      "<span>Guías para horarios que cambian</span>"
+    ],
+    [
+      "<span>Planificación privada para trabajos por turnos reales</span>",
+      "<span>Planificación privada para el trabajo por turnos</span>"
+    ],
+    [
+      "<span>Planificación de horarios privados para trabajos por turnos reales</span>",
+      "<span>Planificación privada para el trabajo por turnos</span>"
+    ]
+  ],
+  "es/nurse/index.html": [
+    [
+      "og:description\" content=\"Un calendario de turnos de enfermería privado, un seguimiento de las horas de trabajo y una estimación de salarios creados en torno a horarios de enfermería reales.",
+      "og:description\" content=\"Calendario de turnos privado, control de horas y estimación del sueldo para enfermería en iPhone y iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Nurse Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendario e icono de la app Mis Turnos de Enfermería"
+    ],
+    [
+      "<span>Calendario de turnos y seguimiento de pagos para enfermeras</span>",
+      "<span>Calendario de turnos y sueldo para enfermería</span>"
+    ],
+    [
+      ">Características<",
+      ">Funciones<"
+    ],
+    [
+      "Hecho para tu ritmo<br>entre turnos.",
+      "Hecho para la vida<br>entre turnos."
+    ],
+    [
+      "Una aplicación sencilla de planificación de turnos creada para enfermeras y personal sanitario. Programación diaria clara, planificación de rotación flexible, visibilidad de pago y una experiencia privada diseñada para seguir siendo práctica.",
+      "Mis Turnos de Enfermería es una app de turnos para enfermería en iPhone y iPad. Planifica turnos de 12 horas, noches y guardias, aplica tu rotación, controla tus horas y horas extra y consulta tu sueldo estimado en un calendario privado."
+    ],
+    [
+      "Avisos<br>de turno",
+      "Recordatorios<br>de turno"
+    ],
+    [
+      "La aplicación está diseñada para los patrones de programación con los que realmente se enfrentan las enfermeras: cambios de turno, trabajo nocturno, horas extras, múltiples lugares de trabajo y la necesidad de ver un mes claramente de un vistazo.",
+      "La app está pensada para los turnos que vive de verdad el personal de enfermería: turnos que cambian, noches, horas extra, varios centros de trabajo y la necesidad de ver el mes entero de un vistazo."
+    ],
+    [
+      "Mantenga visibles los patrones de trabajo recurrentes sin reconstruir el mes manualmente.",
+      "Tu rotación queda siempre a la vista, sin volver a apuntar cada mes a mano."
+    ],
+    [
+      "<h3>turnos de noche</h3>",
+      "<h3>Turnos de noche</h3>"
+    ],
+    [
+      "Realice un seguimiento claro del trabajo diurno y nocturno para que los próximos turnos sean fáciles de detectar.",
+      "Los turnos de día y de noche se distinguen al instante, así ves enseguida los próximos."
+    ],
+    [
+      "Vea turnos adicionales y el impacto salarial estimado sin mantener notas separadas.",
+      "Ve tus turnos extra y cómo afectan a tu sueldo, sin notas aparte."
+    ],
+    [
+      "Utilice un planificador limpio en lugar de mensajes, capturas de pantalla y memoria dispersos.",
+      "Un calendario claro en lugar de mensajes, capturas de pantalla y notas sueltas."
+    ],
+    [
+      "Obtenga una visión general rápida de lo que viene a continuación y planifique en función de días laborables reales.",
+      "Mira de un vistazo lo que viene y organiza tus días libres."
+    ],
+    [
+      "Centrado, profesional e intencionalmente simple. La aplicación está diseñada para ser útil en el trabajo diario de enfermería, sin estar sobrecargada de distracciones.",
+      "Claro, profesional y sencillo a propósito: pensado para el día a día en enfermería, sin funciones de más."
+    ],
+    [
+      "Un calendario mes a mes que facilita la localización de los turnos registrados de un vistazo.",
+      "Un calendario mensual en el que ves tus turnos de un vistazo."
+    ],
+    [
+      "Añade varios días rápidamente",
+      "Añadir varios días a la vez"
+    ],
+    [
+      "Establezca un turno una vez y colóquelo en varias fechas más rápido al crear un mes.",
+      "Define un turno una vez y colócalo en varios días de una sola vez."
+    ],
+    [
+      "Aplique patrones de trabajo recurrentes más rápido y mantenga organizados los meses futuros con menos trabajo manual.",
+      "Aplica tu rotación en segundos y rellena los próximos meses sin esfuerzo."
+    ],
+    [
+      "Detalle diario del turno",
+      "Detalle de cada día"
+    ],
+    [
+      "Abierto cualquier día para revisar turnos programados, símbolos, horarios, notas y detalles del lugar de trabajo.",
+      "Toca un día para ver sus turnos, símbolos, horarios, notas y el centro de trabajo."
+    ],
+    [
+      "Realice un seguimiento del día, la noche, las horas extra, las guardias, las devoluciones de llamadas, el tiempo libre, las enfermedades, la educación y más en un solo planificador.",
+      "Día, noche, horas extra, guardias, llamadas durante la guardia, vacaciones, bajas, formación y más, en un solo calendario."
+    ],
+    [
+      "Revise las estimaciones de salario bruto mensual utilizando la tarifa base, pluses, horas extras y bonificaciones.",
+      "Estima tu sueldo bruto mensual a partir de tu tarifa por hora, pluses, horas extra y bonificaciones."
+    ],
+    [
+      "Administre múltiples lugares de trabajo en un calendario y asigne turnos al perfil correcto.",
+      "Varios hospitales, centros o unidades en un solo calendario, cada turno en su perfil."
+    ],
+    [
+      "Notificaciones antes de los turnos",
+      "Recordatorios antes de cada turno"
+    ],
+    [
+      "Reciba recordatorios locales antes de los próximos turnos para que sea más difícil pasar por alto los días laborales importantes.",
+      "Recordatorios antes de cada turno para que no se te pase ningún día de trabajo."
+    ],
+    [
+      "Exporte registros mensuales en formatos limpios que sean más fáciles de revisar, guardar o compartir.",
+      "Exporta tus resúmenes mensuales para revisarlos, guardarlos o compartirlos."
+    ],
+    [
+      "Utilice almacenamiento local rápido de forma predeterminada con sincronización privada iCloud cuando esté habilitada.",
+      "Tus datos se quedan en el dispositivo; la sincronización con iCloud es opcional."
+    ],
+    [
+      "Hasta un 50% de descuento disponible para hospitales, reclutadores y programas de enfermería.",
+      "Hasta un 50% de descuento para hospitales, reclutadores y escuelas de enfermería."
+    ],
+    [
+      "Los códigos de descuento están disponibles para hospitales, agencias de empleo, reclutadores y programas de educación de enfermería interesados en compartir la aplicación con su personal o estudiantes.",
+      "Ofrecemos códigos de descuento a hospitales, agencias de empleo, reclutadores y centros de formación de enfermería que quieran recomendar la app a su personal o a sus estudiantes."
+    ],
+    [
+      "fue creado de forma independiente por un equipo de desarrollo de aplicaciones centrado en aplicaciones móviles prácticas y respetuosas con la privacidad. El objetivo es sencillo: crear software que ayude a los usuarios reales a mantenerse organizados sin complejidad innecesaria.",
+      "se desarrolla de forma independiente, por un equipo que crea apps prácticas y respetuosas con la privacidad. El objetivo es sencillo: una herramienta que ayude de verdad en el día a día, sin complicaciones."
+    ],
+    [
+      "vivir en",
+      "disponible en"
+    ],
+    [
+      "Disponible en todo el mundo para que enfermeras, reclutadores, hospitales y equipos de atención médica lo revisen y descarguen.",
+      "Disponible en todo el mundo para personal de enfermería, reclutadores, hospitales y equipos sanitarios."
+    ],
+    [
+      "Mis Turnos de Enfermería está disponible en App Store, con una lista pública, capturas de pantalla, detalles de soporte y un enlace de descarga directa para que el personal y los reclutadores lo revisen.",
+      "Mis Turnos de Enfermería está disponible en la App Store, con capturas de pantalla, información de soporte y un enlace de descarga directa."
+    ],
+    [
+      "Para discusiones sobre asociaciones, descuentos para el personal de atención médica, conversaciones con reclutadores, preguntas de soporte o consultas sobre productos, utilice los datos de contacto a continuación.",
+      "Para colaboraciones, descuentos para personal sanitario, conversaciones con reclutadores, dudas de soporte o preguntas sobre la app, escríbenos aquí."
+    ],
+    [
+      "Para asociaciones de atención médica, preguntas sobre productos y más información.",
+      "Para colaboraciones en el sector sanitario, preguntas sobre la app y más información."
+    ],
+    [
+      "<strong>Soporte de producto</strong>",
+      "<strong>Soporte</strong>"
+    ],
+    [
+      "Soporte de aplicaciones, preguntas frecuentes y comunicación general del producto.",
+      "Ayuda con la app y respuestas a preguntas frecuentes."
+    ],
+    [
+      "Visitar la página de soporte",
+      "Ir a la página de soporte"
+    ],
+    [
+      "Resumen de cómo la aplicación maneja el almacenamiento local, la sincronización opcional de iCloud y las notificaciones.",
+      "Cómo gestiona la app el almacenamiento en el dispositivo, la sincronización opcional con iCloud y las notificaciones."
+    ],
+    [
+      "Lea la Política de Privacidad",
+      "Leer la política de privacidad"
+    ],
+    [
+      "Explore recursos gratuitos para horarios de 12 horas, turnos nocturnos, rotaciones comunes y salario bruto estimado por turnos.",
+      "Guías gratuitas sobre turnos de 12 horas, noches y rotaciones, y una calculadora del sueldo bruto por turno."
+    ],
+    [
+      ">Horarios de enfermeras<",
+      ">Turnos de enfermería<"
+    ],
+    [
+      "Organiza turnos diurnos y nocturnos, guardias, descansos y unidades múltiples sin perder la vista mensual.",
+      "Organiza turnos de día y de noche, guardias, descansos y varias unidades sin perder la vista del mes."
+    ],
+    [
+      ">herramienta gratuita<",
+      ">Herramienta gratuita<"
+    ],
+    [
+      "Estima los ingresos brutos por turno",
+      "Calcula el sueldo bruto por turno"
+    ],
+    [
+      "Combine horas regulares, horas extras, pluses y bonificaciones en un cálculo rápido del navegador.",
+      "Horas normales, horas extra, pluses y bonificaciones, calculados en segundos en el navegador."
+    ]
   ]
 }
