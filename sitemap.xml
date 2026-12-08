@@ -843,6 +843,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
   </url>
   <url>
+    <loc>https://myshiftplanner.app/pt-br/guides/apps-escala-de-plantao/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/apps-escala-de-plantao/" />
+  </url>
+  <url>
     <loc>https://myshiftplanner.app/pt-br/guides/multiple-workplaces/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/guides/multiple-workplaces/" />

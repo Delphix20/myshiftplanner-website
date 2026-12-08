@@ -667,5 +667,225 @@
       "Combine horas regulares, horas extras, pluses y bonificaciones en un cálculo rápido del navegador.",
       "Horas normales, horas extra, pluses y bonificaciones, calculados en segundos en el navegador."
     ]
+  ],
+  "pt-br/**/*.html": [
+    [
+      "aria-label=\"Primário\"",
+      "aria-label=\"Menu principal\""
+    ],
+    [
+      "aria-label=\"Pão ralado\"",
+      "aria-label=\"Navegação estrutural\""
+    ],
+    [
+      ">Página inicial<",
+      ">Início<"
+    ],
+    [
+      ">Escolha o planejador<",
+      ">Escolher planner<"
+    ],
+    [
+      "<span>Recursos para horários de enfermagem</span>",
+      "<span>Guias para escalas de enfermagem</span>"
+    ],
+    [
+      "<span>Guias para alterar horários de trabalho</span>",
+      "<span>Guias para escalas que mudam</span>"
+    ],
+    [
+      "<span>Planejamento privado para trabalho em turnos reais</span>",
+      "<span>Planejamento privado para quem trabalha em turnos</span>"
+    ],
+    [
+      "<span>Planejamento de horário privado para trabalho em turnos reais</span>",
+      "<span>Planejamento privado para quem trabalha em turnos</span>"
+    ]
+  ],
+  "pt-br/nurse/index.html": [
+    [
+      "og:description\" content=\"Um calendário de turnos de enfermagem particular, controle de horas de trabalho e estimador de pagamentos construído em torno de horários reais de enfermagem.",
+      "og:description\" content=\"Escala de plantões privada, controle de horas e estimativa de salário para a enfermagem no iPhone e iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Nurse Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendário e ícone do app Meus Plantões de Enfermagem"
+    ],
+    [
+      "<span>Calendário de turnos e controle de pagamento para profissionais de enfermagem</span>",
+      "<span>Escala de plantões e salário para a enfermagem</span>"
+    ],
+    [
+      ">Recursos<",
+      ">Funções<"
+    ],
+    [
+      "Feito para a sua rotina<br>entre os plantões.",
+      "Feito para a vida<br>entre plantões."
+    ],
+    [
+      "Um aplicativo simples de planejamento de turnos desenvolvido para enfermeiros e profissionais de saúde. Programação diária clara, planejamento de rotação flexível, visibilidade de pagamento e uma experiência privada projetada para permanecer prática.",
+      "Meus Plantões de Enfermagem é um app de escala de plantões para a enfermagem no iPhone e iPad. Planeje plantões de 12 horas, noturnos e de sobreaviso, aplique sua escala, controle suas horas e horas extras e veja seu salário estimado em um calendário privado."
+    ],
+    [
+      "Avisos de<br>turno",
+      "Lembretes de<br>plantão"
+    ],
+    [
+      "O aplicativo foi projetado para os padrões de agendamento com os quais os enfermeiros realmente lidam: mudança de turno, trabalho noturno, horas extras, vários locais de trabalho e a necessidade de ver claramente um mês rapidamente.",
+      "O app foi pensado para a escala que a enfermagem vive de verdade: plantões que mudam, trabalho noturno, horas extras, mais de um vínculo e a necessidade de ver o mês inteiro de relance."
+    ],
+    [
+      "Mantenha os padrões de trabalho recorrentes visíveis sem reconstruir o mês manualmente.",
+      "Sua escala fica sempre à vista, sem precisar lançar tudo de novo a cada mês."
+    ],
+    [
+      "Acompanhe claramente o trabalho diurno e noturno para que os próximos turnos sejam fáceis de detectar.",
+      "Plantões diurnos e noturnos ficam bem separados, e você vê na hora os próximos."
+    ],
+    [
+      "Veja turnos extras e impacto salarial estimado sem manter notas separadas.",
+      "Veja seus plantões extras e quanto eles somam no salário, sem anotações à parte."
+    ],
+    [
+      "Use um planejador limpo em vez de mensagens, capturas de tela e memória dispersas.",
+      "Um calendário claro no lugar de mensagens, prints e anotações espalhadas."
+    ],
+    [
+      "Obtenha uma visão geral rápida do que está por vir e planeje dias úteis reais.",
+      "Veja de relance o que vem pela frente e organize suas folgas."
+    ],
+    [
+      "Focado, profissional e intencionalmente simples. O aplicativo foi desenvolvido para ser útil no trabalho diário de enfermagem, sem ficar sobrecarregado com distrações.",
+      "Claro, profissional e simples de propósito: feito para o dia a dia da enfermagem, sem funções desnecessárias."
+    ],
+    [
+      "Um calendário mês a mês que facilita a identificação rápida dos turnos registrados.",
+      "Um calendário mensal em que você vê seus plantões de relance."
+    ],
+    [
+      "Defina um turno uma vez e coloque-o em várias datas com mais rapidez ao criar um mês.",
+      "Defina um plantão uma vez e lance-o em vários dias de uma só vez."
+    ],
+    [
+      "Aplique padrões de trabalho recorrentes com mais rapidez e mantenha os meses futuros organizados com menos trabalho manual.",
+      "Aplique sua escala em segundos e preencha os próximos meses sem esforço."
+    ],
+    [
+      "Detalhes do turno diário",
+      "Detalhes de cada dia"
+    ],
+    [
+      "Abra qualquer dia para revisar turnos programados, símbolos, horários, notas e detalhes do local de trabalho.",
+      "Toque em um dia para ver plantões, símbolos, horários, notas e o local de trabalho."
+    ],
+    [
+      "Acompanhe dia, noite, horas extras, plantão, retorno de chamada, PTO, doença, educação e muito mais em um planejador.",
+      "Plantões diurnos e noturnos, horas extras, sobreaviso, acionamentos, férias, atestados, capacitações e mais, em um só calendário."
+    ],
+    [
+      "Revise as estimativas mensais de pagamento bruto usando taxa básica, adicionais, horas extras e bônus.",
+      "Estime seu salário bruto do mês a partir do valor da hora, adicionais, horas extras e bônus."
+    ],
+    [
+      "Gerencie vários locais de trabalho em um calendário e atribua turnos ao perfil correto.",
+      "Mais de um hospital, unidade ou vínculo em um só calendário, cada plantão no perfil certo."
+    ],
+    [
+      "Notificações antes dos turnos",
+      "Lembretes antes dos plantões"
+    ],
+    [
+      "Receba lembretes locais antes dos próximos turnos, para que seja mais difícil perder dias úteis importantes.",
+      "Lembretes antes de cada plantão para você não perder nenhum dia de trabalho."
+    ],
+    [
+      "Exporte registros mensais em formatos limpos que são mais fáceis de revisar, salvar ou compartilhar.",
+      "Exporte seus resumos mensais para conferir, guardar ou compartilhar."
+    ],
+    [
+      "Use armazenamento local rápido por padrão com sincronização iCloud privada opcional quando habilitada.",
+      "Seus dados ficam no aparelho; a sincronização com o iCloud é opcional."
+    ],
+    [
+      "Desconto de até 50% disponível para hospitais, recrutadores e programas de enfermagem.",
+      "Até 50% de desconto para hospitais, recrutadores e cursos de enfermagem."
+    ],
+    [
+      "Os códigos de desconto estão disponíveis para hospitais, agências de recrutamento, recrutadores e programas de educação em enfermagem interessados em compartilhar o aplicativo com seus funcionários ou alunos.",
+      "Oferecemos códigos de desconto para hospitais, agências, recrutadores e cursos de enfermagem que queiram indicar o app às suas equipes ou alunos."
+    ],
+    [
+      "foi criado de forma independente por uma equipe de desenvolvimento de aplicativos focada em aplicativos móveis práticos e que respeitam a privacidade. O objetivo é simples: criar software que ajude usuários reais a se manterem organizados sem complexidade desnecessária.",
+      "é desenvolvido de forma independente, por uma equipe que cria apps práticos e que respeitam a privacidade. O objetivo é simples: uma ferramenta que ajude de verdade no dia a dia, sem complicação."
+    ],
+    [
+      "morar em",
+      "disponível em"
+    ],
+    [
+      "Disponível em todo o mundo para enfermeiros, recrutadores, hospitais e equipes de saúde analisarem e baixarem.",
+      "Disponível no mundo todo para profissionais de enfermagem, recrutadores, hospitais e equipes de saúde."
+    ],
+    [
+      "Meus Plantões de Enfermagem está disponível no App Store, com uma listagem pública, capturas de tela, detalhes de suporte e um link de download direto para funcionários e recrutadores analisarem.",
+      "Meus Plantões de Enfermagem está disponível na App Store, com capturas de tela, informações de suporte e link direto para download."
+    ],
+    [
+      "Para discussões sobre parcerias, descontos para profissionais de saúde, conversas com recrutadores, perguntas de suporte ou dúvidas sobre produtos, use os dados de contato abaixo.",
+      "Para parcerias, descontos para profissionais de saúde, conversas com recrutadores, dúvidas de suporte ou perguntas sobre o app, fale com a gente aqui."
+    ],
+    [
+      "Para parcerias de saúde, dúvidas sobre produtos, mais informações.",
+      "Para parcerias na área da saúde, dúvidas sobre o app e mais informações."
+    ],
+    [
+      "<strong>Suporte ao produto</strong>",
+      "<strong>Suporte</strong>"
+    ],
+    [
+      "Suporte a aplicativos, perguntas frequentes e comunicação geral do produto.",
+      "Ajuda com o app e respostas às perguntas frequentes."
+    ],
+    [
+      "Visite a página de suporte",
+      "Ir para a página de suporte"
+    ],
+    [
+      "Resumo de como o aplicativo lida com armazenamento local, sincronização opcional do iCloud e notificações.",
+      "Como o app cuida do armazenamento no aparelho, da sincronização opcional com o iCloud e das notificações."
+    ],
+    [
+      "Leia a Política de Privacidade",
+      "Ler a política de privacidade"
+    ],
+    [
+      "Explore recursos gratuitos para horários de 12 horas, turnos noturnos, rodízios comuns e pagamento bruto estimado por turno.",
+      "Guias gratuitos sobre plantões de 12 horas, noites e rodízios, e uma calculadora do ganho bruto por plantão."
+    ],
+    [
+      ">Horários de enfermagem<",
+      ">Escalas de enfermagem<"
+    ],
+    [
+      "Organize turnos diurnos e noturnos, plantões, intervalos e múltiplas unidades sem perder a visão mensal.",
+      "Organize plantões diurnos e noturnos, sobreaviso, intervalos e várias unidades sem perder a visão do mês."
+    ],
+    [
+      "Estime os ganhos brutos por turno",
+      "Calcule o ganho bruto por plantão"
+    ],
+    [
+      "Combine horas regulares, horas extras, adicionais e bônus em um cálculo rápido no navegador.",
+      "Horas normais, horas extras, adicionais e bônus, calculados em segundos no navegador."
+    ],
+    [
+      ">Calculadora aberta<",
+      ">Abrir calculadora<"
+    ],
+    [
+      "alt=\"Baixe no App Store\"",
+      "alt=\"Baixar na App Store\""
+    ]
   ]
 }
