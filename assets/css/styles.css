@@ -3053,3 +3053,28 @@ a.deal-badge:hover {
     padding: 16px 14px;
   }
 }
+
+/* Data guides: compact tables, citations and source list (scripts/build_nurse_guides.py) */
+.comparison-table-compact {
+  min-width: 0;
+}
+
+.guide-article sup {
+  line-height: 0;
+}
+
+.cite {
+  margin-left: 2px;
+  color: var(--text-soft);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.cite:hover {
+  color: var(--text-strong);
+}
+
+.guide-article .source-list li {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
