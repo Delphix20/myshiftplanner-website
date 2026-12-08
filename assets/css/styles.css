@@ -2954,3 +2954,102 @@ a.deal-badge:hover {
 .comparison-table tbody tr:last-child td {
   border-bottom: 0;
 }
+
+/* Guides hub: grouped lists instead of a wall of cards (guides/index.html) */
+.guide-group + .guide-group {
+  padding-top: 0;
+}
+
+.guide-group-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.guide-group-head {
+  padding-top: 18px;
+}
+
+.guide-group-head h2 {
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  line-height: 1.15;
+}
+
+.guide-group-head p {
+  margin: 12px 0 0;
+  color: var(--text-body);
+  line-height: 1.7;
+}
+
+.guide-list {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+}
+
+.guide-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.2s ease;
+}
+
+.guide-row + .guide-row {
+  border-top: 1px solid rgba(23, 49, 59, 0.07);
+}
+
+.guide-row:hover,
+.guide-row:focus-visible {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.guide-row-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.guide-row-copy strong {
+  color: var(--text-strong);
+  font-size: 1.02rem;
+  line-height: 1.3;
+}
+
+.guide-row-copy span {
+  color: var(--text-body);
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.guide-row-arrow {
+  flex: 0 0 auto;
+  color: var(--text-soft);
+  font-size: 1.5rem;
+  line-height: 1;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.guide-row:hover .guide-row-arrow {
+  color: var(--text-strong);
+  transform: translateX(3px);
+}
+
+@media (max-width: 860px) {
+  .guide-group-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .guide-group-head {
+    padding-top: 0;
+  }
+
+  .guide-row {
+    padding: 16px 14px;
+  }
+}
