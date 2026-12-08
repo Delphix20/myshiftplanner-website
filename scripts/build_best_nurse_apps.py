@@ -57,7 +57,7 @@ APPS = [
         "name": "NurseGrid",
         "store": "https://apps.apple.com/us/app/id949731866",
         "best_for": "Seeing coworkers' schedules and swapping shifts when your unit uses it",
-        "price": "Free",
+        "price": "Free (no in-app purchases)",
         "platforms": "iPhone, Apple Watch, Android",
         "rating": "4.9 (154,661 ratings)",
         "summary": "A free shift calendar and social network for nurses. Its listing says it is used by 1 in 8 US nurses. Besides your own calendar, it lets you compare calendars with colleagues, swap shifts, signal availability, pick up open shifts, message coworkers and browse job opportunities.",
