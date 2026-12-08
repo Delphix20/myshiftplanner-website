@@ -3,7 +3,6 @@
   "guides/index.html": {
     "description": "Free guides and tools for shift workers: compare rotation patterns, estimate shift pay, organize night work and plan 12-hour nursing shifts."
   },
-
   "de/index.html": {
     "title": "Schichtplan-Apps für Pflege und Arbeit | My Shift Planner",
     "description": "Zwei private Schichtplan-Apps für iPhone und iPad: eine für Pflegekräfte, eine für alle Schichtarbeiter. Schichten planen, Stunden erfassen, Gehalt schätzen."
@@ -41,7 +40,6 @@
   "de/guides/shift-rotation-patterns/index.html": {
     "description": "Gängige Schichtmodelle im Vergleich: feste Schichten, 2-2-3, 4 Tage Arbeit/4 Tage frei und rotierende Tag-/Nachtpläne, mit praktischen Beispielen."
   },
-
   "es/index.html": {
     "title": "Apps de turnos para enfermería y trabajo | My Shift Planner",
     "description": "Dos apps privadas de turnos para iPhone y iPad: una para enfermería y otra para cualquier trabajo por turnos. Planifique turnos, horas y sueldo."
@@ -90,7 +88,6 @@
   "es/nurse/support.html": {
     "description": "Respuestas sobre Mis Turnos de Enfermería: planificación de turnos, perfiles, recordatorios, widgets, exportaciones, iCloud, suscripciones y privacidad."
   },
-
   "fr/index.html": {
     "title": "Applis de planning infirmier et travail posté | My Shift Planner",
     "description": "Deux applis de planning privées pour iPhone et iPad : une pour les infirmiers, une pour tout travail posté. Planifiez vos horaires, heures et paie."
@@ -141,7 +138,6 @@
   "fr/nurse/support.html": {
     "description": "Réponses sur Mon Planning Infirmier : planning, profils de travail, rappels, widgets, exports, synchronisation iCloud, abonnements et confidentialité."
   },
-
   "pt-br/index.html": {
     "title": "Apps de escala para enfermagem e trabalho | My Shift Planner",
     "description": "Dois apps privados de escala para iPhone e iPad: um para enfermagem e outro para qualquer trabalho em turnos. Planeje plantões, horas e salário."
@@ -187,5 +183,9 @@
   },
   "pt-br/nurse/support.html": {
     "description": "Respostas sobre o Meus Plantões de Enfermagem: escala de plantões, perfis de trabalho, lembretes, widgets, exportações, iCloud, assinaturas e privacidade."
+  },
+  "ja/nurse/index.html": {
+    "title": "看護師シフト管理アプリ｜勤務表・夜勤・給料計算（iPhone）",
+    "description": "看護師のためのシフト管理アプリ。日勤・夜勤・オンコールの勤務表づくり、勤務時間と残業の記録、給料の見込み計算を iPhone と iPad で。7日間の無料トライアルあり。"
   }
 }
