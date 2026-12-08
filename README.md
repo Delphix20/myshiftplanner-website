@@ -49,3 +49,11 @@ GitHub's certificate, and visitors get Cloudflare's own certificate, which Cloud
 
 `.github/workflows/site-check.yml` checks every day that the pages open and that the certificate
 visitors get has at least 14 days left; GitHub emails the repository owner when it fails.
+
+## Nurse app comparison and data guides
+
+- `scripts/build_nurse_app_pages.py`: English comparison pages (best nurse shift apps, NurseGrid alternatives).
+- `scripts/build_localized_app_pages.py`: comparison pages in other languages, one data file per language in `scripts/comparison_pages/<lang>.json` (facts from that country's App Store, checked on the date in the file).
+- `scripts/build_nurse_guides.py`: data-led English guides (weekly hours, night shift sleep) with numbered sources.
+
+Facts about other apps change: re-check prices, ratings and features every 4 to 8 weeks, read each listing in full before saying an app lacks something, and never claim Android without seeing the Google Play listing or the developer's site.

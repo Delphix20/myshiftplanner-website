@@ -264,6 +264,14 @@
     [
       "<span>Ressources pour les horaires de soins infirmiers</span>",
       "<span>Guides pour le planning infirmier</span>"
+    ],
+    [
+      "<span>Planification d'horaires privés pour un vrai travail posté</span>",
+      "<span>Planning privé pour le travail posté</span>"
+    ],
+    [
+      "<span>Guides pour modifier les horaires de travail</span>",
+      "<span>Guides pour les plannings variables</span>"
     ]
   ],
   "fr/nurse/index.html": [
@@ -426,10 +434,6 @@
     [
       ">Horaires des infirmières<",
       ">Planning infirmier<"
-    ],
-    [
-      "Enregistrez correctement le travail de nuit qui traverse minuit et conservez les rappels, les emplacements et les majorations ensemble.",
-      "Notez correctement les gardes qui passent minuit et gardez rappels, lieux et majorations au même endroit."
     ],
     [
       "Estimez le revenu brut d'un poste",

@@ -37,6 +37,7 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 - [How many hours do nurses work a week?](https://myshiftplanner.app/guides/how-many-hours-do-nurses-work-a-week/)
 - [Night shift sleep schedule for nurses](https://myshiftplanner.app/guides/night-shift-sleep-schedule-for-nurses/)
 - [Dienstplan-Apps für Pflegekräfte im Vergleich (German)](https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/)
+- [Applications de planning infirmier : le comparatif (French)](https://myshiftplanner.app/fr/guides/applications-planning-infirmier/)
 - [Rotating shift schedule generator](https://myshiftplanner.app/guides/rotating-shift-schedule-generator/)
 - [2-2-3 shift schedule](https://myshiftplanner.app/guides/2-2-3-shift-schedule/)
 - [4-on/4-off shift pattern](https://myshiftplanner.app/guides/4-on-4-off-shift-pattern/)

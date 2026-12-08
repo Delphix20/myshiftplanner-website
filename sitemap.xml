@@ -369,6 +369,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
   </url>
   <url>
+    <loc>https://myshiftplanner.app/fr/guides/applications-planning-infirmier/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/applications-planning-infirmier/" />
+  </url>
+  <url>
     <loc>https://myshiftplanner.app/fr/guides/multiple-workplaces/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/guides/multiple-workplaces/" />
