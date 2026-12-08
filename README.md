@@ -26,12 +26,13 @@ After rebuilding localized pages, run the maintenance scripts in this order:
 ```sh
 python3 scripts/refine_localized_copy.py
 python3 scripts/apply_technical_seo.py
+python3 scripts/apply_copy_rewrites.py
 python3 scripts/app_page_facts.py
 python3 scripts/seo_meta.py
 python3 scripts/generate_sitemap.py
 ```
 
-The first pass repairs app-specific terminology in generated translations, the second applies shared metadata and analytics loading, `app_page_facts.py` writes the facts box, FAQ and structured data of the English nurse and work pages, the About page "in brief" block and the facts in `llms.txt` / `llms-full.txt` from one set of data (prices, trial, devices), `seo_meta.py` restores the hand-written titles and descriptions in `scripts/seo_meta.json` and checks that every indexable page has a title of at most 70 characters and a description of 25-160 characters (the same check runs on every push in `.github/workflows/seo-check.yml`), and the final pass regenerates the canonical sitemap with language alternates and updated modification dates.
+The first pass repairs app-specific terminology in generated translations, the second applies shared metadata and analytics loading, `apply_copy_rewrites.py` puts back the hand-written texts in `scripts/copy_rewrites.json` over the machine translations, `app_page_facts.py` writes the facts box, FAQ and structured data of the English nurse and work pages, the About page "in brief" block and the facts in `llms.txt` / `llms-full.txt` from one set of data (prices, trial, devices), `seo_meta.py` restores the hand-written titles and descriptions in `scripts/seo_meta.json` and checks that every indexable page has a title of at most 70 characters and a description of 25-160 characters (the same check runs on every push in `.github/workflows/seo-check.yml`), and the final pass regenerates the canonical sitemap with language alternates and updated modification dates.
 
 AI access and citation guidance is published in `robots.txt`, `llms.txt`, and `llms-full.txt`. These machine-readable resources are intentionally not linked from the visible website navigation. Keep them aligned when adding substantial guides or tools.
 

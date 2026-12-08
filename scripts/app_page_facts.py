@@ -120,6 +120,88 @@ APPS = {
 }
 
 
+# Localized app pages: facts box, FAQ and structured data in the page's language, with local
+# prices (App Store Connect, checked on CHECKED). Title and description live in seo_meta.json and the
+# rewritten hero text in copy_rewrites.json, so they are not touched here.
+LOCALIZED_APPS = {
+    "de/nurse/index.html": {
+        "name": "Mein Pflege Dienstplan",
+        "url": f"{BASE}/de/nurse/",
+        "app_store": "https://apps.apple.com/de/app/id6764406102",
+        "image": f"{BASE}/assets/images/app-icon.png",
+        "screenshot": None,
+        "monthly": "6.99",
+        "yearly": "29.99",
+        "currency": "EUR",
+        "region": "DE",
+        "in_language": "de",
+        "checked_human": "8. Dezember 2026",
+        "labels": {
+            "at_a_glance": "Auf einen Blick",
+            "key_facts": "Die wichtigsten Fakten zu {name}, geprüft am {date}.",
+            "faq_title": "Häufige Fragen",
+            "trial_note": "Automatisch verlängertes Abo mit 7 Tagen kostenlosem Test.",
+            "free_download": "Kostenloser Download",
+            "monthly": "Premium monatlich",
+            "yearly": "Premium jährlich",
+        },
+        "schema_description": "Eine Dienstplan-App für Pflegekräfte auf iPhone und iPad: privater Dienstplan, Arbeitszeiterfassung und Gehaltsrechner für Pflegekräfte und Gesundheitspersonal.",
+        "features": [
+            "Monatlicher Dienstplan für die Pflege",
+            "Tag-, Nacht-, 12-Stunden- und Bereitschaftsdienste, Rufdienst-Einsätze, Überstunden, Urlaub, Krankheit und Fortbildung",
+            "Rotationsvorlagen und schnelles Eintragen über mehrere Tage",
+            "Arbeitsstunden, Überstunden und geschätztes Bruttogehalt mit Zuschlägen und Prämien",
+            "Bis zu 10 Arbeitsprofile für Krankenhäuser, Stationen, Praxen oder Zeitarbeit",
+            "Erinnerungen vor Diensten und Widgets für den Home-Bildschirm",
+            "CSV- und PDF-Export",
+            "Kein Konto nötig; optionale iCloud-Synchronisierung",
+        ],
+        "facts": [
+            ("Was es ist", "Ein persönlicher Dienstplan mit Arbeitszeiterfassung und Gehaltsrechner für Pflegekräfte und Gesundheitspersonal."),
+            ("Geräte", "iPhone und iPad mit iOS bzw. iPadOS 18 oder neuer. Eine Android-Version gibt es nicht."),
+            ("Preis", "Kostenloser Download. Premium kostet in Deutschland 6,99 € im Monat oder 29,99 € im Jahr, beide mit 7 Tagen kostenlosem Test. Die Preise unterscheiden sich je nach Land und können bei Aktionen niedriger sein."),
+            ("Datenschutz", "Kein Konto nötig. Ihr Dienstplan bleibt auf Ihrem Gerät, auf Wunsch mit iCloud-Synchronisierung über Ihre Apple-ID."),
+            ("Sprachen", "14 Sprachen, darunter Deutsch, Englisch, Französisch, Spanisch, Portugiesisch und Japanisch."),
+            ("Nicht gedacht für", "Die Dienstplanung einer ganzen Klinik oder den Diensttausch im Team. Die App plant Ihre eigenen Dienste."),
+        ],
+        "faq": [
+            ("Welche Dienstplan-App ist die beste für Pflegekräfte?",
+             "Das hängt davon ab, was Sie brauchen. Wenn Ihr Haus den Dienstplan in einer eigenen App veröffentlicht, nutzen Sie diese für Diensttausch und Teamübersicht. "
+             "Wenn Sie einen privaten Kalender für Ihre eigenen Dienste, Stunden und Ihr voraussichtliches Gehalt auf iPhone oder iPad möchten, ist Mein Pflege Dienstplan genau dafür gemacht: 12-Stunden- und Nachtdienste, Rotationsvorlagen, Überstunden, mehrere Arbeitgeber, Erinnerungen sowie PDF- und CSV-Export, ganz ohne Konto."),
+            ("Was kostet Mein Pflege Dienstplan?",
+             "Der Download ist kostenlos. Premium kostet in Deutschland 6,99 € im Monat oder 29,99 € im Jahr, beide mit 7 Tagen kostenlosem Test. In anderen Ländern gelten andere Preise."),
+            ("Eignet sich die App für 12-Stunden- und Nachtdienste?",
+             "Ja. Sie tragen Tag-, Nacht-, 12-Stunden- und Bereitschaftsdienste, Rufdienst-Einsätze, Überstunden, Urlaub, Krankheit und Fortbildung ein, legen eigene Anfangs- und Endzeiten fest und füllen kommende Wochen mit einer Rotationsvorlage."),
+            ("Kann ich meine Stunden erfassen und mein Gehalt schätzen?",
+             "Ja. Die App zählt Ihre Stunden und Überstunden pro Monat und schätzt Ihr Bruttogehalt aus Stundenlohn, Nacht- und Wochenendzuschlägen, Feiertagszuschlägen, Überstunden und Prämien. Es ist eine Schätzung zur Planung, keine Gehaltsabrechnung."),
+            ("Kann ich mehrere Arbeitgeber oder Stationen anlegen?",
+             "Ja. Sie können bis zu 10 Arbeitsprofile anlegen, zum Beispiel für Krankenhaus, Station, Praxis oder Zeitarbeit, und sehen alle Dienste in einem Kalender."),
+            ("Brauche ich ein Konto, und wo werden meine Daten gespeichert?",
+             "Nein, ein Konto ist nicht nötig. Ihr Dienstplan wird auf Ihrem iPhone oder iPad gespeichert. Auf Wunsch synchronisieren Sie ihn über iCloud mit Ihren anderen Apple-Geräten."),
+        ],
+    },
+}
+
+
+LABELS = {
+    "at_a_glance": "At a glance",
+    "key_facts": "The key facts about {name}, checked {date}.",
+    "faq_title": "Frequently asked questions",
+    "trial_note": "Auto-renewable subscription with a 7-day free trial.",
+    "free_download": "Free download",
+    "monthly": "Premium monthly",
+    "yearly": "Premium yearly",
+}
+
+
+def label(app: dict, key: str) -> str:
+    return app.get("labels", {}).get(key, LABELS[key])
+
+
+def checked_date(app: dict) -> str:
+    return app.get("checked_human") or human_date(CHECKED)
+
+
 def esc(text: str) -> str:
     return html.escape(text, quote=False)
 
@@ -136,8 +218,8 @@ def facts_block(app: dict) -> str:
         <section class="section" id="at-a-glance" aria-labelledby="at-a-glance-title">
           <div class="section-inner">
             <div class="section-head">
-              <h2 id="at-a-glance-title">At a glance</h2>
-              <p>The key facts about {esc(app["name"])}, checked {human_date(CHECKED)}.</p>
+              <h2 id="at-a-glance-title">{esc(label(app, "at_a_glance"))}</h2>
+              <p>{esc(label(app, "key_facts").format(name=app["name"], date=checked_date(app)))}</p>
             </div>
             <div class="grid grid-3">
 {cards}
@@ -159,7 +241,7 @@ def faq_block(app: dict) -> str:
         <section class="section" id="faq" aria-labelledby="faq-title">
           <div class="section-inner">
             <div class="section-head">
-              <h2 id="faq-title">Frequently asked questions</h2>
+              <h2 id="faq-title">{esc(label(app, "faq_title"))}</h2>
             </div>
             <div class="faq-card">
 {items}
@@ -181,16 +263,16 @@ def schema(app: dict) -> str:
             "@type": "Offer",
             "name": name,
             "price": price,
-            "priceCurrency": "USD",
-            "eligibleRegion": {"@type": "Country", "name": "US"},
+            "priceCurrency": app.get("currency", "USD"),
+            "eligibleRegion": {"@type": "Country", "name": app.get("region", "US")},
             "priceSpecification": {
                 "@type": "UnitPriceSpecification",
                 "price": price,
-                "priceCurrency": "USD",
+                "priceCurrency": app.get("currency", "USD"),
                 "billingDuration": 1,
                 "unitCode": unit,
             },
-            "description": "Auto-renewable subscription with a 7-day free trial.",
+            "description": label(app, "trial_note"),
         }
 
     data = {
@@ -209,12 +291,14 @@ def schema(app: dict) -> str:
         "featureList": app["features"],
         "isAccessibleForFree": True,
         "offers": [
-            {"@type": "Offer", "name": "Free download", "price": "0", "priceCurrency": "USD"},
-            plan("Premium monthly", app["monthly"], "MON"),
-            plan("Premium yearly", app["yearly"], "ANN"),
+            {"@type": "Offer", "name": label(app, "free_download"), "price": "0", "priceCurrency": app.get("currency", "USD")},
+            plan(label(app, "monthly"), app["monthly"], "MON"),
+            plan(label(app, "yearly"), app["yearly"], "ANN"),
         ],
         "publisher": {"@type": "Organization", "name": "My Shift Planner", "url": f"{BASE}/about/"},
     }
+    if app.get("in_language"):
+        data["inLanguage"] = app["in_language"]
     if app["screenshot"]:
         data["screenshot"] = app["screenshot"]
     faq = {
@@ -387,18 +471,19 @@ def update_about_and_llms() -> None:
 
 
 def main() -> None:
-    for path, app in APPS.items():
+    for path, app in {**APPS, **LOCALIZED_APPS}.items():
         file = ROOT / path
         text = file.read_text(encoding="utf-8")
-        text = re.sub(r"<title>.*?</title>", f"<title>{app['title']}</title>", text, count=1, flags=re.S)
-        text = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + app["description"] + m.group(2), text, count=1)
-        text = re.sub(
-            r'(<p class="lead hero-sequence hero-sequence-subtitle">).*?(</p>)',
-            lambda m: m.group(1) + esc(app["lead"]) + m.group(2),
-            text,
-            count=1,
-            flags=re.S,
-        )
+        if "title" in app:  # localized pages: title/description in seo_meta.json, lead in copy_rewrites.json
+            text = re.sub(r"<title>.*?</title>", f"<title>{app['title']}</title>", text, count=1, flags=re.S)
+            text = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + app["description"] + m.group(2), text, count=1)
+            text = re.sub(
+                r'(<p class="lead hero-sequence hero-sequence-subtitle">).*?(</p>)',
+                lambda m: m.group(1) + esc(app["lead"]) + m.group(2),
+                text,
+                count=1,
+                flags=re.S,
+            )
         text = re.sub(
             r'<script type="application/ld\+json">\s*[\[{].*?"MobileApplication".*?</script>',
             lambda _: schema(app),
