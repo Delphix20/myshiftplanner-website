@@ -56,6 +56,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
   </url>
   <url>
+    <loc>https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/" />
+  </url>
+  <url>
     <loc>https://myshiftplanner.app/de/guides/multiple-workplaces/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/guides/multiple-workplaces/" />

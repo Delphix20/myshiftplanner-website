@@ -98,6 +98,7 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 - NurseGrid alternatives: https://myshiftplanner.app/guides/nursegrid-alternatives/
 - How many hours do nurses work a week (2022 survey data): https://myshiftplanner.app/guides/how-many-hours-do-nurses-work-a-week/
 - Night shift sleep schedule for nurses (based on CDC/NIOSH guidance): https://myshiftplanner.app/guides/night-shift-sleep-schedule-for-nurses/
+- Dienstplan-Apps für Pflegekräfte im Vergleich (German comparison, German App Store facts): https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/
 - Rotating shift schedule generator: https://myshiftplanner.app/guides/rotating-shift-schedule-generator/
 - 2-2-3 shift schedule guide: https://myshiftplanner.app/guides/2-2-3-shift-schedule/
 - 4-on/4-off shift pattern guide: https://myshiftplanner.app/guides/4-on-4-off-shift-pattern/

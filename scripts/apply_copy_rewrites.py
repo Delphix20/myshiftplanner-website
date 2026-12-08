@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Replace machine-translated texts with the hand-written versions in scripts/copy_rewrites.json.
 
-Each page has a list of [old, new] pairs, matched exactly in the HTML. Run it after
+Each page has a list of [old, new] pairs, matched exactly in the HTML. A key with a wildcard
+(for example "de/**/*.html") applies its pairs to every matching page, wherever they occur. Run it after
 scripts/build_localized_site.py (which regenerates the machine translations). A pair whose
 old text is missing is reported, unless the new text is already there (already applied).
 """
@@ -20,6 +21,18 @@ def main() -> None:
     missing = 0
     for path, pairs in data.items():
         if path.startswith("_"):
+            continue
+        if "*" in path:
+            total = 0
+            for file in sorted(ROOT.glob(path)):
+                text = file.read_text(encoding="utf-8")
+                new_text = text
+                for old, new in pairs:
+                    new_text = new_text.replace(old, new)
+                if new_text != text:
+                    file.write_text(new_text, encoding="utf-8")
+                    total += 1
+            print(f"{path}: {total} page(s) changed")
             continue
         file = ROOT / path
         text = file.read_text(encoding="utf-8")
