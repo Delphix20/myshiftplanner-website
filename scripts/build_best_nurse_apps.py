@@ -27,7 +27,7 @@ LEAD = (
     "The best shift planner app for a nurse depends on one question: does your unit already share its schedule in an app? "
     "If it does, NurseGrid is the most widely used choice in the US for seeing coworkers' schedules and swapping shifts. "
     "If you plan your own schedule, the strongest options are My Nurse Shift Planner (hours and estimated pay across several workplaces), "
-    "Supershift (free, no account, with a one-time Pro upgrade) and Nursie (pay estimates and group sharing, also on Android)."
+    "Supershift (no account, with a one-time Pro upgrade) and Nursie (pay estimates and group sharing, also on Android)."
 )
 
 APPS = [
@@ -74,8 +74,8 @@ APPS = [
     {
         "name": "Supershift",
         "store": "https://apps.apple.com/us/app/id1104165041",
-        "best_for": "A free calendar with no account, offline use and automatic shift alarms",
-        "price": "Free; Pro lifetime $39.99",
+        "best_for": "A calendar with no account, offline use and automatic shift alarms",
+        "price": "Free download; Pro lifetime $39.99",
         "platforms": "iPhone, iPad, Android",
         "rating": "4.9 (6,063 ratings)",
         "summary": "A shift calendar for nurses, doctors, paramedics, police, factory and retail workers and other shift workers. It needs no account and works offline, supports several shifts per day, custom colors and emojis, calendar sharing and wake-up alarms set per shift type.",
@@ -93,7 +93,7 @@ APPS = [
         "name": "MyDuty",
         "store": "https://apps.apple.com/us/app/id990247742",
         "best_for": "Sharing your duty calendar with a group of colleagues",
-        "price": "Free with ads; Premium from $3.99",
+        "price": "Free download with ads; Premium from $3.99",
         "platforms": "iPhone, iPad, Android",
         "rating": "4.8 (1,144 ratings)",
         "summary": "A nurse duty calendar with a strong sharing side: you can share your schedule in a few taps, create groups to see everyone's duties at once, and talk to other nurses on a message board. It also has a widget and a vacation-day counter.",
@@ -111,7 +111,7 @@ APPS = [
         "name": "Nursie",
         "store": "https://apps.apple.com/us/app/id6538714730",
         "best_for": "Pay estimates and group sharing on both iPhone and Android",
-        "price": "Free; Pro $4.99/month or $24.99/year",
+        "price": "Free download; Pro $4.99/month or $24.99/year",
         "platforms": "iPhone, iPad, Android",
         "rating": "4.0 (2 ratings)",
         "summary": "A nurse shift planner with shift templates, recurring rotations, pay estimates and overtime rules, shift reminders and group schedule sharing with an invite code.",
@@ -128,7 +128,7 @@ APPS = [
         "name": "Spoke",
         "store": "https://apps.apple.com/us/app/id1016565262",
         "best_for": "A simple color-coded rota calendar with automatic rotations, in many languages",
-        "price": "Free; Pro $4.99/month or $34.99/year",
+        "price": "Free download; Pro $4.99/month or $34.99/year",
         "platforms": "iPhone, iPad, Android",
         "rating": "4.7 (14,348 ratings)",
         "summary": "A general shift calendar that shows a full month at a glance. You color-code shifts, fill the calendar from a rotation, add up to two shifts and memos per day, and sync between iPhone and iPad with iCloud.",
@@ -148,7 +148,7 @@ FAQ = [
     (
         "What is the best free shift planner app for nurses?",
         "NurseGrid is free and is the most widely used nurse calendar in the US, which makes it the best free choice if your coworkers use it for swaps. "
-        "Supershift is free too, needs no account and offers an optional one-time Pro upgrade. "
+        "Supershift is free to download, needs no account and offers a one-time Pro upgrade. "
         "My Nurse Shift Planner is free to download and includes a 7-day free trial of Premium.",
     ),
     (
@@ -168,7 +168,7 @@ FAQ = [
     (
         "What is the best nurse schedule app for iPhone?",
         "If your unit swaps shifts in NurseGrid, use NurseGrid. If you want a private calendar that also tracks your hours and estimated pay across several hospitals or agencies, "
-        "My Nurse Shift Planner is built for that. If you only need a fast free calendar with alarms, Supershift is a good fit.",
+        "My Nurse Shift Planner is built for that. If you only need a fast calendar with alarms and no account, Supershift is a good fit.",
     ),
 ]
 
