@@ -2,6 +2,7 @@
 """Build data-led nurse guides (answer first, sourced numbers, FAQ + FAQPage JSON-LD from one list).
 
 - /guides/how-many-hours-do-nurses-work-a-week/
+- /guides/night-shift-sleep-schedule-for-nurses/
 
 Every number on these pages comes from a named source listed in SOURCES. Check the sources again
 before changing a figure; never add a number without a source.
@@ -32,6 +33,34 @@ SOURCES = {
     "dol54": (
         "U.S. Department of Labor, Wage and Hour Division. Fact Sheet #54: The Health Care Industry and Calculating Overtime Pay.",
         "https://www.dol.gov/agencies/whd/fact-sheets/54-healthcare-overtime",
+    ),
+    "niosh_m9": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 9: Coping with the Night and Evening Shifts. CDC, last reviewed March 2020.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/05.html",
+    ),
+    "niosh_m9_light": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 9: Coping with the Night and Evening Shifts (light). CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod9/03.html",
+    ),
+    "niosh_m7": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 7: Napping, an Important Fatigue Countermeasure. CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod7/06.html",
+    ),
+    "niosh_m6": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 6: Improving Your Sleep and Alertness. CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod6/11.html",
+    ),
+    "niosh_m6_env": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 6: Create a Good Sleep Environment. CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod6/02.html",
+    ),
+    "niosh_m2": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 2: How Much Sleep Do You Need? CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod2/08.html",
+    ),
+    "niosh_m3": (
+        "NIOSH Training for Nurses on Shift Work and Long Work Hours, Module 3: Risks Associated With Shift Work and Long Work Hours (drowsy driving). CDC.",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/11.html",
     ),
 }
 
@@ -102,6 +131,101 @@ HOURS_FAQ = [
         "A shift planner app such as My Nurse Shift Planner does this automatically and estimates your pay; for a single week, the free shift pay calculator on this site works in your browser.",
     ),
 ]
+
+NIGHT_PAGE = {
+    "slug": "guides/night-shift-sleep-schedule-for-nurses",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "date_human": "8 December 2026",
+    "crumb": "Night shift sleep",
+    "eyebrow": "Night shift sleep",
+    "title": "Night Shift Sleep Schedule for Nurses: Sample Plan and Tips",
+    "description": "A sample night shift sleep schedule for nurses, based on CDC/NIOSH guidance: when to sleep after a shift, naps before nights, light, caffeine and days off.",
+    "h1": "Night shift sleep schedule for nurses",
+    "lead": (
+        "The plan recommended in the CDC's NIOSH training for nurses: go to bed as soon as you get home and sleep as long as you can in a completely dark room. "
+        "On days off, stay up until about 3 or 4 a.m. and sleep until noon or 1 p.m., so some hours, such as 8 a.m. to noon, are sleep time every day. "
+        "Take a nap before your first night, avoid caffeine near the end of your shift, and don't drive home if you are very sleepy."
+    ),
+    "sources": ["niosh_m9", "niosh_m7", "niosh_m9_light", "niosh_m6", "niosh_m3", "niosh_m6_env", "niosh_m2"],
+    "related": [
+        ("/guides/night-shift-planning/", "Night shift checklist"),
+        ("/guides/how-many-hours-do-nurses-work-a-week/", "Nurse weekly hours"),
+        ("/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"),
+    ],
+    "author_note": "Based on the CDC/NIOSH training program for nurses on shift work and long work hours. General information, not medical advice.",
+}
+
+NIGHT_TABLE = [
+    ("Before the first night", "Nap in the afternoon or early evening, for example 1.5 to 3 hours", "Stay awake all day and then work all night"),
+    ("First half of the shift", "Spend time in brightly lit areas", "Long stretches in dim light when you need to stay alert"),
+    ("Second half of the shift", "Lower your light exposure and stop caffeine", "Coffee near the end of the shift"),
+    ("Going home", "Get a ride, take a taxi or nap first if you are very sleepy", "Driving drowsy"),
+    ("About 8 a.m. to early afternoon", "Go straight to bed in a dark, quiet, cool room and sleep as long as you can", "Errands and chores before sleeping"),
+    ("Late afternoon", "A nap before the next shift if you can", "Skipping sleep to fit in the day"),
+    ("Days off", "Stay up until about 3 or 4 a.m. and sleep until noon or 1 p.m.", "Switching fully back to night sleep and day wake every week"),
+]
+
+NIGHT_FAQ = [
+    (
+        "What is the best sleep schedule for night shift nurses?",
+        "Sleep as soon as you get home and as long as you can, in a completely dark room. On days off, go to bed around 3 or 4 a.m. and get up around noon or 1 p.m., "
+        "so the same hours, for example 8 a.m. to noon, are sleep time on both work days and days off. This compromise schedule is described in the CDC's NIOSH training for nurses.",
+    ),
+    (
+        "Should I sleep before my first night shift?",
+        "Yes. Don't stay awake all day before your first night. Studies summarized by NIOSH found that naps of 1.5 to 3 hours in the afternoon or evening before a night shift improved alertness during the shift.",
+    ),
+    (
+        "How do I switch back to days after night shifts?",
+        "Avoid staying up the whole day after your last night, which leaves you awake for too many hours. NIOSH suggests keeping some sleep hours the same every day instead of fully switching back and forth each week, which can feel like constant jet lag.",
+    ),
+    (
+        "When should I stop drinking caffeine on a night shift?",
+        "Avoid caffeine in the last part of your shift. Caffeine takes about 30 minutes to work and has a half-life of 5 to 6 hours, so coffee near the end of a night shift can still disturb your sleep the next morning.",
+    ),
+    (
+        "How many hours of sleep do night shift nurses need?",
+        "The same as other adults: 7 or more hours a day is the US national recommendation, and most adults need about 7 to 8 hours of good-quality sleep. Night workers usually get less, so nap when you can and see a doctor if sleep problems persist.",
+    ),
+]
+
+
+def night_body(n: dict) -> str:
+    return f"""
+        <div class="guide-callout"><strong>General information, not medical advice</strong><p>If you have ongoing sleep problems, a health condition or questions about sleep aids, talk to your doctor or a sleep specialist.</p></div>
+        <h2>A sample sleep schedule for 12-hour night shifts</h2>
+        <p>The example below is for a 7 p.m. to 7 a.m. shift and follows the NIOSH guidance cited on this page. Move the times to match your own shift.</p>
+        {table("Example plan for 7 p.m. to 7 a.m. night shifts", ["When", "Do", "Avoid"], NIGHT_TABLE)}
+
+        <h2>Before your first night shift</h2>
+        <p>Staying awake all day before a first night shift, or all day after the last one, leaves you awake for too many hours and raises the risk of accidents and injuries.{cite("niosh_m9", n["niosh_m9"])} A long nap before the first night helps instead. Studies summarized by NIOSH found more alertness during the night after a 1.5-hour nap from 3:30 to 5:00 p.m., a 2.5-hour nap from 7:30 to 10:00 p.m., and a 3-hour nap from 2 to 5 p.m., compared with no nap.{cite("niosh_m7", n["niosh_m7"])}</p>
+
+        <h2>During the shift: light and caffeine</h2>
+        <ul>
+          <li><strong>First half of the shift:</strong> spend as much time as you can in brightly lit areas to stay more alert.{cite("niosh_m9_light", n["niosh_m9_light"])}</li>
+          <li><strong>Second half of the shift:</strong> reduce your light exposure so it is easier to sleep when you get home, unless you are very sleepy.{cite("niosh_m9_light", n["niosh_m9_light"])}</li>
+          <li><strong>Caffeine:</strong> it takes about 30 minutes to work and has a half-life of 5 to 6 hours, so coffee near the end of a night shift can still cause restlessness or waking the next morning.{cite("niosh_m6", n["niosh_m6"])}</li>
+        </ul>
+
+        <h2>Getting home and sleeping</h2>
+        <p>If you are very sleepy, don't drive: ask someone to drive you, take a taxi or public transport, or take a short nap before driving. Shift work and long hours are among the top factors that raise the risk of car crashes, and night workers are at high risk.{cite("niosh_m3", n["niosh_m3"])} Sunglasses on the way home can help you sleep longer, but they can also make you sleepier, so wear them only if someone else is driving.{cite("niosh_m9_light", n["niosh_m9_light"])}</p>
+        <ul>
+          <li><strong>Go straight to bed</strong> and sleep as long as you can. The more sleep you get before 2 p.m., the better rested you will be.{cite("niosh_m9", n["niosh_m9"])}</li>
+          <li><strong>Make the room completely dark</strong> with blackout shades or an eye mask, and block light under the door.{cite("niosh_m6_env", n["niosh_m6_env"])}</li>
+          <li><strong>Keep it quiet and cool:</strong> earplugs or a fan, phone on do not disturb, and a cool bedroom.{cite("niosh_m6_env", n["niosh_m6_env"])}</li>
+          <li><strong>Eat a small meal</strong> before bed if you would otherwise wake up hungry.{cite("niosh_m9", n["niosh_m9"])}</li>
+        </ul>
+
+        <h2>Days off: keep some sleep hours the same</h2>
+        <p>Switching fully back to night sleep on every day off can leave you in a constant state of jet lag. NIOSH describes a compromise: on work nights, sleep from about 8 a.m. for as long as you can; on days off, stay up until 3 or 4 a.m. and sleep until noon or 1 p.m. That way some hours, such as 8 a.m. to noon, are sleep time every day.{cite("niosh_m9", n["niosh_m9"])}</p>
+
+        <h2>How much sleep you need</h2>
+        <p>US national health goals recommend 7 or more hours of sleep a day for adults, and most adults need about 7 to 8 hours of good-quality sleep. About 32% of US healthcare workers report sleeping 6 hours or less a day.{cite("niosh_m2", n["niosh_m2"])} If you still feel very sleepy despite good habits, a sleep disorder may be the cause, and it is worth seeing a doctor.</p>
+
+        <h2>Plan your nights ahead</h2>
+        <p>Seeing your night blocks early makes it easier to plan naps, rides home and days off. My Nurse Shift Planner shows day and night shifts clearly in a monthly calendar, sends reminders before each shift and keeps overtime and estimated pay next to your schedule. For the scheduling side, see the <a class="text-link" href="/guides/night-shift-planning/">night shift planning checklist</a>.</p>
+"""
 
 
 def e(text: str) -> str:
@@ -227,7 +351,7 @@ def render(page: dict, body: str, faq: list) -> str:
   <body><div class="site-shell">
     <header class="topbar"><div class="topbar-inner"><a class="brand" href="/nurse/"><img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="My Nurse Shift Planner icon"><span class="brand-copy"><strong>My Nurse Shift Planner</strong><span>Resources for nursing schedules</span></span></a><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="nav" aria-label="Primary"><a href="/">Home</a><a href="/guides/">All Guides</a><a href="/nurse/">Nurse Planner</a><a href="/work/">Work Planner</a></nav></div></header>
     <main>
-      <section class="guide-hero"><div class="section-inner"><div class="glass-card guide-hero-card"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>{e(page['crumb'])}</span></nav><span class="eyebrow">{e(page['eyebrow'])}</span><h1>{e(page['h1'])}</h1><p>{e(page['lead'])}</p><p class="guide-updated">Published and checked {page['date_human']}</p><div class="author-card"><strong>Written by <a class="text-link" href="/about/">My Shift Planner</a></strong><p>Every figure comes from a named source, listed at the end of the page.</p></div></div></div></section>
+      <section class="guide-hero"><div class="section-inner"><div class="glass-card guide-hero-card"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/guides/">Guides</a><span>/</span><span>{e(page['crumb'])}</span></nav><span class="eyebrow">{e(page['eyebrow'])}</span><h1>{e(page['h1'])}</h1><p>{e(page['lead'])}</p><p class="guide-updated">Published and checked {page['date_human']}</p><div class="author-card"><strong>Written by <a class="text-link" href="/about/">My Shift Planner</a></strong><p>{e(page.get("author_note", "Every figure comes from a named source, listed at the end of the page."))}</p></div></div></div></section>
       <section class="content-section content-section-tight"><div class="section-inner guide-layout"><article class="glass-card guide-article">
         {body}
         {faq_html(faq)}
@@ -242,11 +366,12 @@ def render(page: dict, body: str, faq: list) -> str:
 
 
 def main() -> None:
-    numbers = {k: i + 1 for i, k in enumerate(HOURS_PAGE["sources"])}
-    out = ROOT / HOURS_PAGE["slug"] / "index.html"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(render(HOURS_PAGE, hours_body(numbers), HOURS_FAQ), encoding="utf-8")
-    print("wrote", out.relative_to(ROOT))
+    for page, body, faq in ((HOURS_PAGE, hours_body, HOURS_FAQ), (NIGHT_PAGE, night_body, NIGHT_FAQ)):
+        numbers = {k: i + 1 for i, k in enumerate(page["sources"])}
+        out = ROOT / page["slug"] / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(render(page, body(numbers), faq), encoding="utf-8")
+        print("wrote", out.relative_to(ROOT))
 
 
 if __name__ == "__main__":
