@@ -1469,52 +1469,6 @@ h3 {
   width: 100%;
 }
 
-/* "At a glance" facts box on the app pages (scripts/app_page_facts.py) */
-.facts-card {
-  padding: 28px 30px;
-}
-
-.facts-card h2 {
-  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
-}
-
-.facts-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px 32px;
-  margin: 22px 0 0;
-}
-
-.facts-row dt {
-  color: var(--text-strong);
-  font-size: 0.82rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.facts-row dd {
-  margin: 6px 0 0;
-  color: var(--text-body);
-  line-height: 1.55;
-}
-
-.facts-checked {
-  margin: 20px 0 0;
-  color: var(--text-body);
-  font-size: 0.82rem;
-  opacity: 0.8;
-}
-
-@media (max-width: 720px) {
-  .facts-card {
-    padding: 22px 20px;
-  }
-
-  .facts-list {
-    grid-template-columns: 1fr;
-  }
-}
 
 .faq-item {
   width: 100%;
@@ -2428,6 +2382,12 @@ html[lang="ja"] body {
   .topbar-with-language .nav-toggle {
     display: inline-flex;
     margin-left: auto;
+  }
+
+  /* Keep the menu button next to the language button on the right. Both had margin-left: auto,
+     which split the free space and left the menu button in the middle of the header. */
+  .topbar-with-language .language-menu {
+    margin-left: 0;
   }
 
   .topbar-with-language .nav.is-open {
