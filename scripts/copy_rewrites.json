@@ -243,5 +243,205 @@
       "alt=\"Laden Sie es im App Store herunter\"",
       "alt=\"Laden im App Store\""
     ]
+  ],
+  "fr/**/*.html": [
+    [
+      "Guides de horaire de travail",
+      "Guides de planning"
+    ],
+    [
+      "aria-label=\"Primaire\"",
+      "aria-label=\"Menu principal\""
+    ],
+    [
+      "<span>Guides pratiques de planification des horaires de travail</span>",
+      "<span>Guides pratiques de planning</span>"
+    ],
+    [
+      "<span>Planification privée pour un vrai travail posté</span>",
+      "<span>Planning privé pour le travail posté</span>"
+    ],
+    [
+      "<span>Ressources pour les horaires de soins infirmiers</span>",
+      "<span>Guides pour le planning infirmier</span>"
+    ]
+  ],
+  "fr/nurse/index.html": [
+    [
+      "og:description\" content=\"Un calendrier des horaires de travail des infirmières privées, un suivi des heures de travail et un estimateur de salaire construits autour d'horaires réels de soins infirmiers.",
+      "og:description\" content=\"Planning infirmier privé, suivi des heures et estimation du salaire sur iPhone et iPad."
+    ],
+    [
+      "og:image:alt\" content=\"My Nurse Shift Planner calendar and app icon",
+      "og:image:alt\" content=\"Calendrier et icône de l'app Mon Planning Infirmier"
+    ],
+    [
+      "<span>Calendrier des équipes et suivi des salaires pour les infirmières</span>",
+      "<span>Planning et suivi du salaire pour les infirmiers</span>"
+    ],
+    [
+      ">Caractéristiques<",
+      ">Fonctions<"
+    ],
+    [
+      ">Contacter<",
+      ">Contact<"
+    ],
+    [
+      "Pensé pour votre quotidien<br>entre deux gardes.",
+      "Pensé pour la vie<br>entre deux gardes."
+    ],
+    [
+      "Une application simple de planification des horaires de travail conçue pour les infirmières et le personnel de santé. Un planning quotidien clair, une planification de rotation flexible, une visibilité sur les salaires et une expérience privée conçue pour rester pratique.",
+      "Mon Planning Infirmier est une application de planning infirmier pour iPhone et iPad. Planifiez vos gardes de 12 h, de nuit et vos astreintes, appliquez votre roulement, suivez vos heures et heures supplémentaires et voyez votre salaire estimé dans un calendrier privé."
+    ],
+    [
+      "Notifications<br>de garde",
+      "Rappels<br>de garde"
+    ],
+    [
+      "L'application est conçue pour les modèles d'horaires auxquels les infirmières sont réellement confrontées : changements d'équipes, travail de nuit, heures supplémentaires, lieux de travail multiples et nécessité de voir clairement un mois en un coup d'œil.",
+      "L'application est pensée pour les plannings que les infirmiers vivent vraiment : gardes qui changent, travail de nuit, heures supplémentaires, plusieurs employeurs et le besoin de voir tout le mois d'un coup d'œil."
+    ],
+    [
+      "Gardez les cycles de travail récurrents visibles sans reconstruire le mois manuellement.",
+      "Vos roulements restent visibles, sans ressaisir chaque mois à la main."
+    ],
+    [
+      "Suivez clairement le travail de jour et de nuit afin que les horaires de travail à venir restent faciles à repérer.",
+      "Les gardes de jour et de nuit sont bien distinctes : vous repérez tout de suite les prochaines."
+    ],
+    [
+      "Consultez les horaires de travail supplémentaires et l’impact estimé sur la rémunération sans conserver de notes séparées.",
+      "Voyez vos gardes en plus et leur effet sur votre salaire, sans notes à part."
+    ],
+    [
+      "Utilisez un planificateur propre au lieu de messages, de captures d'écran et de mémoire dispersés.",
+      "Un planning clair au lieu de messages, de captures d'écran et de notes éparpillés."
+    ],
+    [
+      "Obtenez un aperçu rapide de ce qui va suivre et planifiez des journées de travail réelles.",
+      "Voyez d'un coup d'œil ce qui arrive et organisez vos jours de repos."
+    ],
+    [
+      "Concentré, professionnel et intentionnellement simple. L'application est conçue pour être utile dans le travail infirmier quotidien, sans être surchargée de distractions.",
+      "Clair, professionnel et volontairement simple : pensé pour le quotidien infirmier, sans fonctions superflues."
+    ],
+    [
+      "Un calendrier mois par mois qui permet de repérer facilement les équipes enregistrées en un coup d'œil.",
+      "Un calendrier mensuel où vous repérez vos gardes d'un coup d'œil."
+    ],
+    [
+      "Définissez un décalage une fois et répartissez-le sur plusieurs dates plus rapidement lors de la construction d'un mois.",
+      "Définissez une garde une fois et placez-la sur plusieurs jours en une seule fois."
+    ],
+    [
+      "Appliquez des modèles de travail récurrents plus rapidement et organisez les mois à venir avec moins de travail manuel.",
+      "Appliquez votre roulement en quelques secondes et remplissez les mois suivants sans effort."
+    ],
+    [
+      "Ouvrez n'importe quel jour pour consulter les horaires de travail programmés, les symboles, le calendrier, les notes et les détails du lieu de travail.",
+      "Touchez un jour pour voir ses gardes, symboles, horaires, notes et lieu de travail."
+    ],
+    [
+      "Suivez le jour, la nuit, les heures supplémentaires, les gardes, les rappels, les prises de force, les maladies, les études et bien plus encore dans un seul planificateur.",
+      "Jour, nuit, heures supplémentaires, astreintes, rappels sur astreinte, congés, arrêts maladie, formations et plus encore, dans un seul planning."
+    ],
+    [
+      "Examinez les estimations de salaire brut mensuel en utilisant le taux de base, les majorations, les heures supplémentaires et les primes.",
+      "Estimez votre salaire brut mensuel à partir de votre taux horaire, des majorations, des heures supplémentaires et des primes."
+    ],
+    [
+      "Gérez plusieurs lieux de travail dans un seul calendrier et attribuez des équipes au bon profil.",
+      "Plusieurs employeurs ou services dans un seul calendrier, chaque garde dans le bon profil."
+    ],
+    [
+      "<strong>Notifications avant les horaires</strong>",
+      "<strong>Rappels avant les gardes</strong>"
+    ],
+    [
+      "Recevez des rappels locaux avant les horaires de travail à venir afin qu'il soit plus difficile de manquer les journées de travail importantes.",
+      "Des rappels avant chaque garde pour ne manquer aucune journée de travail."
+    ],
+    [
+      "Exportez les enregistrements mensuels dans des formats clairs, plus faciles à consulter, à enregistrer ou à partager.",
+      "Exportez vos récapitulatifs mensuels pour les consulter, les garder ou les partager."
+    ],
+    [
+      "Utilisez le stockage local rapide par défaut avec la synchronisation privée iCloud en option lorsqu'elle est activée.",
+      "Vos données restent sur l'appareil par défaut ; la synchronisation iCloud est facultative."
+    ],
+    [
+      "Jusqu'à 50 % de réduction disponible pour les hôpitaux, les recruteurs et les programmes de soins infirmiers.",
+      "Jusqu'à 50 % de réduction pour les hôpitaux, les recruteurs et les IFSI."
+    ],
+    [
+      "Des codes de réduction sont disponibles pour les hôpitaux, les agences de recrutement, les recruteurs et les programmes de formation en soins infirmiers souhaitant partager l'application avec leur personnel ou leurs étudiants.",
+      "Des codes de réduction sont proposés aux hôpitaux, agences d'intérim, recruteurs et instituts de formation qui souhaitent recommander l'application à leurs équipes ou à leurs étudiants."
+    ],
+    [
+      "a été créé indépendamment par une équipe de développement d'applications axée sur des applications mobiles pratiques et respectueuses de la vie privée. L’objectif est simple : créer un logiciel qui aide les vrais utilisateurs à rester organisés sans complexité inutile.",
+      "est développée de façon indépendante, par une équipe qui crée des applications pratiques et respectueuses de la vie privée. L'objectif est simple : un outil qui aide vraiment au quotidien, sans complexité inutile."
+    ],
+    [
+      "vivre dans",
+      "disponible dans"
+    ],
+    [
+      "Disponible dans le monde entier pour que les infirmières, les recruteurs, les hôpitaux et les équipes soignantes puissent le consulter et le télécharger.",
+      "Disponible dans le monde entier pour les infirmiers, les recruteurs, les hôpitaux et les équipes soignantes."
+    ],
+    [
+      "Mon Planning Infirmier est en ligne sur App Store, avec une liste publique, des captures d'écran, des détails d'assistance et un lien de téléchargement direct que le personnel et les recruteurs peuvent consulter.",
+      "Mon Planning Infirmier est disponible sur l'App Store, avec des captures d'écran, des informations d'assistance et un lien de téléchargement direct."
+    ],
+    [
+      "Pour les discussions de partenariat, les réductions pour le personnel de santé, les conversations avec les recruteurs, les questions d'assistance ou les demandes de produits, utilisez les coordonnées ci-dessous.",
+      "Pour un partenariat, une réduction pour le personnel soignant, un échange avec un recruteur, une question d'assistance ou une question sur l'application, contactez-nous ci-dessous."
+    ],
+    [
+      "Pour les partenariats de santé, les questions sur les produits, plus d’informations.",
+      "Pour les partenariats dans la santé, les questions sur l'application et plus d'informations."
+    ],
+    [
+      "<strong>Assistance produit</strong>",
+      "<strong>Assistance</strong>"
+    ],
+    [
+      "Assistance pour les applications, FAQ et communication générale sur les produits.",
+      "Aide sur l'application et réponses aux questions fréquentes."
+    ],
+    [
+      "Visitez la page d'assistance",
+      "Voir la page d'assistance"
+    ],
+    [
+      "Résumé de la façon dont l'application gère le stockage local, la synchronisation iCloud facultative et les notifications.",
+      "Comment l'application gère le stockage sur l'appareil, la synchronisation iCloud facultative et les notifications."
+    ],
+    [
+      "Explorez les ressources gratuites sur les horaires de 12 heures, les gardes de nuit, les rotations courantes et la rémunération brute estimée des horaires de travail.",
+      "Des guides gratuits sur les gardes de 12 heures, le travail de nuit et les roulements, et un calculateur de salaire brut par garde."
+    ],
+    [
+      ">Horaires des infirmières<",
+      ">Planning infirmier<"
+    ],
+    [
+      "Enregistrez correctement le travail de nuit qui traverse minuit et conservez les rappels, les emplacements et les majorations ensemble.",
+      "Notez correctement les gardes qui passent minuit et gardez rappels, lieux et majorations au même endroit."
+    ],
+    [
+      "Estimez le revenu brut d'un poste",
+      "Estimez le salaire brut d'une garde"
+    ],
+    [
+      "Combinez les heures régulières, les heures supplémentaires, les majorations et les primes dans un calcul rapide par navigateur.",
+      "Heures normales, heures supplémentaires, majorations et primes, calculées en quelques secondes dans le navigateur."
+    ],
+    [
+      "alt=\"Télécharger sur l'App Store\"",
+      "alt=\"Télécharger dans l'App Store\""
+    ]
   ]
 }
