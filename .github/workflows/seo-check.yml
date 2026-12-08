@@ -1,0 +1,22 @@
+# On every push, check that each indexable page has a title of at most 70 characters and a meta
+# description of 25-160 characters. Bing Webmaster Tools reports anything outside these limits as an
+# SEO error. When it fails, GitHub emails the repository owner; fix the page or scripts/seo_meta.json
+# and run `python3 scripts/seo_meta.py`.
+name: SEO check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Titles and descriptions are within the limits
+        run: python3 scripts/seo_meta.py --check

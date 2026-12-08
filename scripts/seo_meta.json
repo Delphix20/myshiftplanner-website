@@ -1,0 +1,191 @@
+{
+  "_note": "Hand-written titles (max 70 characters) and meta descriptions (25-160 characters) for pages whose generated text was too long. Applied by scripts/seo_meta.py. The English nurse and work pages are written by scripts/app_page_facts.py instead.",
+  "guides/index.html": {
+    "description": "Free guides and tools for shift workers: compare rotation patterns, estimate shift pay, organize night work and plan 12-hour nursing shifts."
+  },
+
+  "de/index.html": {
+    "title": "Schichtplan-Apps für Pflege und Arbeit | My Shift Planner",
+    "description": "Zwei private Schichtplan-Apps für iPhone und iPad: eine für Pflegekräfte, eine für alle Schichtarbeiter. Schichten planen, Stunden erfassen, Gehalt schätzen."
+  },
+  "de/nurse/index.html": {
+    "title": "Dienstplan-App für Pflegekräfte: Schichten, Stunden & Gehalt",
+    "description": "Dienstplan-App für Pflegekräfte auf iPhone und iPad: 12-Stunden-, Nacht- und Bereitschaftsdienste planen, Stunden und Überstunden erfassen, Gehalt schätzen."
+  },
+  "de/work/index.html": {
+    "title": "Schichtplan-App für iPhone: Schichten, Arbeitszeit & Lohn",
+    "description": "Schichtplan-App für iPhone und iPad: wechselnde Schichten planen, Arbeitszeit und Überstunden erfassen und den Lohn für einen oder mehrere Jobs schätzen."
+  },
+  "de/nurse/privacy.html": {
+    "description": "So speichert Dienstplan für Pflegekräfte Schichten, Profile, Gehaltsdaten und Erinnerungen: lokal auf dem Gerät, mit optionaler iCloud-Synchronisierung."
+  },
+  "de/nurse/support.html": {
+    "description": "Antworten zu Dienstplan für Pflegekräfte: Schichtplanung, Arbeitsprofile, Erinnerungen, Widgets, Exporte, iCloud-Sync, Abos und Datenschutz."
+  },
+  "de/guides/index.html": {
+    "description": "Kostenlose Leitfäden und Tools für Schichtarbeit: Schichtmodelle vergleichen, Schichtlohn schätzen, Nachtdienste planen und 12-Stunden-Dienste organisieren."
+  },
+  "de/guides/multiple-workplaces/index.html": {
+    "description": "Schichten an mehreren Arbeitsplätzen organisieren: getrennte Rollen, Standorte, Stundenlöhne, Erinnerungen und Exporte in einem übersichtlichen Kalender."
+  },
+  "de/guides/night-shift-planning/index.html": {
+    "description": "Checkliste für Nachtdienste: Schichten über Mitternacht, mehrere Nächte in Folge, Erinnerungen, Einsatzorte, Stunden und Nachtzuschläge richtig erfassen."
+  },
+  "de/guides/nurse-12-hour-shift-schedule/index.html": {
+    "description": "Praxisleitfaden für 12-Stunden-Dienste in der Pflege: Tag- und Nachtwechsel, Bereitschaft, Rufdienste, unbezahlte Pausen und mehrere Stationen planen."
+  },
+  "de/guides/shift-pay-calculator/index.html": {
+    "title": "Kostenloser Schichtlohnrechner: Stunden, Überstunden & Zuschläge",
+    "description": "Bruttolohn pro Schicht schätzen: reguläre Stunden, Überstunden, Nacht- und Wochenendzuschläge sowie Prämien. Kostenlos, direkt im Browser."
+  },
+  "de/guides/shift-rotation-patterns/index.html": {
+    "description": "Gängige Schichtmodelle im Vergleich: feste Schichten, 2-2-3, 4 Tage Arbeit/4 Tage frei und rotierende Tag-/Nachtpläne, mit praktischen Beispielen."
+  },
+
+  "es/index.html": {
+    "title": "Apps de turnos para enfermería y trabajo | My Shift Planner",
+    "description": "Dos apps privadas de turnos para iPhone y iPad: una para enfermería y otra para cualquier trabajo por turnos. Planifique turnos, horas y sueldo."
+  },
+  "es/nurse/index.html": {
+    "title": "App de turnos de enfermería: calendario, horas y sueldo",
+    "description": "App de turnos para enfermería en iPhone y iPad: planifique turnos de 12 horas, noches y guardias, controle horas y horas extra y calcule su sueldo."
+  },
+  "es/work/index.html": {
+    "title": "App de turnos de trabajo: calendario, horas y sueldo",
+    "description": "App de turnos para iPhone y iPad: planifique turnos rotativos, controle horas y horas extra y calcule su sueldo en uno o varios trabajos. Sin cuenta."
+  },
+  "es/about/index.html": {
+    "description": "Por qué existen las apps de My Shift Planner, cómo se verifica la información del producto y cuáles son sus límites. Desarrollo independiente."
+  },
+  "es/guides/index.html": {
+    "description": "Guías y herramientas gratuitas para el trabajo por turnos: compare rotaciones, calcule el salario por turno y organice noches y turnos de 12 horas."
+  },
+  "es/guides/multiple-workplaces/index.html": {
+    "description": "Organice turnos en varios lugares de trabajo con roles, ubicaciones, tarifas, recordatorios y exportaciones separados, en un solo calendario."
+  },
+  "es/guides/night-shift-planning/index.html": {
+    "description": "Lista de comprobación para turnos de noche: registre turnos que pasan la medianoche, noches seguidas, recordatorios, lugares, horas y pluses."
+  },
+  "es/guides/nurse-12-hour-shift-schedule/index.html": {
+    "description": "Guía práctica para organizar turnos de enfermería de 12 horas: rotaciones de día y noche, guardias, avisos, descansos no remunerados y varias unidades."
+  },
+  "es/guides/shift-pay-calculator/index.html": {
+    "title": "Calculadora de salario por turnos: horas, horas extra y pluses",
+    "description": "Calcule el salario bruto por turno con horas normales, horas extra, pluses de noche y fin de semana y bonificaciones. Gratis, en el navegador."
+  },
+  "es/guides/shift-rotation-patterns/index.html": {
+    "title": "Turnos rotativos: 2-2-3, 4 días de trabajo y 4 de descanso",
+    "description": "Compare patrones de turnos habituales: turnos fijos, 2-2-3, 4 días de trabajo y 4 de descanso y rotaciones de día y noche, con ejemplos prácticos."
+  },
+  "es/nurse/contact.html": {
+    "description": "Contacte con Mis Turnos de Enfermería para soporte, preguntas sobre la app, colaboraciones, hospitales y descuentos para personal sanitario."
+  },
+  "es/nurse/healthcarestaffdiscount/index.html": {
+    "title": "Descuentos de Mis Turnos de Enfermería para personal sanitario",
+    "description": "Descuentos de Mis Turnos de Enfermería para personal sanitario, hospitales, reclutadores y escuelas de enfermería. Abra o descargue el folleto."
+  },
+  "es/nurse/privacy.html": {
+    "description": "Cómo guarda Mis Turnos de Enfermería sus turnos, perfiles, datos de pago y recordatorios: en el dispositivo, con sincronización opcional con iCloud."
+  },
+  "es/nurse/support.html": {
+    "description": "Respuestas sobre Mis Turnos de Enfermería: planificación de turnos, perfiles, recordatorios, widgets, exportaciones, iCloud, suscripciones y privacidad."
+  },
+
+  "fr/index.html": {
+    "title": "Applis de planning infirmier et travail posté | My Shift Planner",
+    "description": "Deux applis de planning privées pour iPhone et iPad : une pour les infirmiers, une pour tout travail posté. Planifiez vos horaires, heures et paie."
+  },
+  "fr/nurse/index.html": {
+    "title": "Application planning infirmier : gardes, heures et salaire",
+    "description": "Application de planning infirmier sur iPhone et iPad : planifiez gardes de 12 h, nuits et astreintes, suivez vos heures et estimez votre salaire."
+  },
+  "fr/work/index.html": {
+    "title": "Application de planning de travail : horaires, heures et paie",
+    "description": "Application de planning pour iPhone et iPad : planifiez des horaires en rotation, suivez vos heures et estimez votre paie sur un ou plusieurs emplois."
+  },
+  "fr/about/index.html": {
+    "description": "Pourquoi les applis My Shift Planner existent, comment les informations produit sont vérifiées et quelles sont leurs limites. Un projet indépendant."
+  },
+  "fr/guides/index.html": {
+    "title": "Guides de planning, rotations et calculateur de paie",
+    "description": "Guides et outils gratuits pour le travail posté : comparez les rotations, estimez la paie par poste, organisez les nuits et les gardes de 12 heures."
+  },
+  "fr/guides/multiple-workplaces/index.html": {
+    "title": "Organiser ses horaires sur plusieurs lieux de travail",
+    "description": "Organisez vos horaires sur plusieurs lieux de travail avec rôles, adresses, taux horaires, rappels et exports séparés, dans un seul calendrier."
+  },
+  "fr/guides/night-shift-planning/index.html": {
+    "description": "Checklist pour les gardes de nuit : enregistrez le travail après minuit, les nuits consécutives, les rappels, les lieux, les heures et les majorations."
+  },
+  "fr/guides/nurse-12-hour-shift-schedule/index.html": {
+    "description": "Guide pratique pour organiser un planning infirmier en 12 heures : rotations jour/nuit, astreintes, rappels, pauses non payées et plusieurs services."
+  },
+  "fr/guides/shift-pay-calculator/index.html": {
+    "title": "Calculateur de paie gratuit : heures, heures sup et majorations",
+    "description": "Estimez la paie brute d'un poste à partir des heures normales, heures sup, majorations de nuit et de week-end et primes. Gratuit, dans le navigateur."
+  },
+  "fr/guides/shift-rotation-patterns/index.html": {
+    "title": "Rotations : 2-2-3, 4 jours travaillés/4 jours de repos et plus",
+    "description": "Comparez les rotations courantes : postes fixes, 2-2-3, 4 jours travaillés/4 jours de repos et rotations jour/nuit, avec des exemples concrets."
+  },
+  "fr/nurse/contact.html": {
+    "description": "Contactez Mon Planning Infirmier pour l'assistance, les questions sur l'appli, les partenariats, les hôpitaux et les remises pour soignants."
+  },
+  "fr/nurse/healthcarestaffdiscount/index.html": {
+    "title": "Remises Mon Planning Infirmier pour le personnel de santé",
+    "description": "Remises Mon Planning Infirmier pour le personnel de santé, les hôpitaux, les recruteurs et les écoles d'infirmiers. Ouvrez ou téléchargez la brochure."
+  },
+  "fr/nurse/privacy.html": {
+    "description": "Comment Mon Planning Infirmier enregistre vos horaires, profils, données de paie et rappels : sur l'appareil, avec synchronisation iCloud facultative."
+  },
+  "fr/nurse/support.html": {
+    "description": "Réponses sur Mon Planning Infirmier : planning, profils de travail, rappels, widgets, exports, synchronisation iCloud, abonnements et confidentialité."
+  },
+
+  "pt-br/index.html": {
+    "title": "Apps de escala para enfermagem e trabalho | My Shift Planner",
+    "description": "Dois apps privados de escala para iPhone e iPad: um para enfermagem e outro para qualquer trabalho em turnos. Planeje plantões, horas e salário."
+  },
+  "pt-br/nurse/index.html": {
+    "title": "App de escala de enfermagem: plantões, horas e salário",
+    "description": "App de escala para enfermagem no iPhone e iPad: planeje plantões de 12 horas, noturnos e sobreaviso, controle horas e horas extras e estime o salário."
+  },
+  "pt-br/work/index.html": {
+    "title": "App de escala de trabalho: turnos, horas e salário",
+    "description": "App de escala para iPhone e iPad: planeje turnos rotativos, controle horas e horas extras e estime o salário em um ou vários empregos. Sem conta."
+  },
+  "pt-br/about/index.html": {
+    "description": "Por que os apps My Shift Planner existem, como as informações do produto são verificadas e quais são seus limites. Desenvolvimento independente."
+  },
+  "pt-br/guides/index.html": {
+    "description": "Guias e ferramentas gratuitas para trabalho em turnos: compare escalas, estime o pagamento por turno e organize plantões noturnos e de 12 horas."
+  },
+  "pt-br/guides/multiple-workplaces/index.html": {
+    "description": "Organize turnos em vários locais de trabalho com funções, endereços, valores por hora, lembretes e exportações separados em um só calendário."
+  },
+  "pt-br/guides/night-shift-planning/index.html": {
+    "description": "Checklist para plantões noturnos: registre turnos que passam da meia-noite, noites seguidas, lembretes, locais, horas e adicionais noturnos."
+  },
+  "pt-br/guides/nurse-12-hour-shift-schedule/index.html": {
+    "description": "Guia prático para organizar plantões de enfermagem de 12 horas: rodízios de dia e noite, sobreaviso, chamadas, pausas não remuneradas e várias unidades."
+  },
+  "pt-br/guides/shift-pay-calculator/index.html": {
+    "title": "Calculadora de ganhos por turno: horas, horas extras e adicionais",
+    "description": "Estime o pagamento bruto por turno com horas normais, horas extras, adicionais noturnos e de fim de semana e bônus. Grátis, direto no navegador."
+  },
+  "pt-br/guides/shift-rotation-patterns/index.html": {
+    "description": "Compare escalas comuns: turnos fixos, 2-2-3, 4 dias de trabalho/4 de folga e rodízios diurnos/noturnos, com exemplos práticos de planejamento."
+  },
+  "pt-br/nurse/contact.html": {
+    "description": "Fale com o Meus Plantões de Enfermagem sobre suporte, dúvidas sobre o app, parcerias, hospitais e descontos para profissionais de saúde."
+  },
+  "pt-br/nurse/healthcarestaffdiscount/index.html": {
+    "description": "Descontos do Meus Plantões de Enfermagem para profissionais de saúde, hospitais, recrutadores e cursos de enfermagem. Abra ou baixe o folheto."
+  },
+  "pt-br/nurse/privacy.html": {
+    "description": "Como o Meus Plantões de Enfermagem guarda plantões, perfis, dados de pagamento e lembretes: no aparelho, com sincronização opcional pelo iCloud."
+  },
+  "pt-br/nurse/support.html": {
+    "description": "Respostas sobre o Meus Plantões de Enfermagem: escala de plantões, perfis de trabalho, lembretes, widgets, exportações, iCloud, assinaturas e privacidade."
+  }
+}
