@@ -1,0 +1,13 @@
+{
+  "card": {
+    "label": "Plantão noturno",
+    "h3": "Sono no plantão noturno",
+    "p": "Um exemplo de rotina de sono para plantões noturnos, com cochilos, luz, cafeína e folgas, segundo o CDC/NIOSH.",
+    "link": "Leia o guia"
+  },
+  "row": {
+    "title": "Rotina de sono no plantão noturno",
+    "desc": "Exemplo de rotina, cochilos, luz, cafeína e folgas, segundo o CDC/NIOSH."
+  },
+  "nurses_group_p": "Comparativo de apps de escala de plantão, um guia de plantões de 12 horas e um guia de sono no plantão noturno."
+}

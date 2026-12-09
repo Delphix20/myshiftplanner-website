@@ -1,0 +1,13 @@
+{
+  "card": {
+    "label": "Turno de noche",
+    "h3": "Horario de sueño para el turno de noche",
+    "p": "Cuándo dormir tras el turno, siestas, luz, cafeína y días libres, según las pautas del CDC/NIOSH.",
+    "link": "Lee la guía"
+  },
+  "row": {
+    "title": "Horario de sueño para el turno de noche en enfermería",
+    "desc": "Plan de ejemplo, siestas, luz, cafeína y días libres según el CDC/NIOSH."
+  },
+  "nurses_group_p": "Comparativa de apps de turnos, una guía de turnos de 12 horas y un horario de sueño para el turno de noche en enfermería."
+}

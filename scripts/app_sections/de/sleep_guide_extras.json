@@ -1,0 +1,13 @@
+{
+  "card": {
+    "label": "Nachtdienst",
+    "h3": "Schlafplan für den Nachtdienst",
+    "p": "Beispielplan nach CDC/NIOSH: Vorschlafen, Licht, Koffein, Heimweg und Schlafzeiten an freien Tagen.",
+    "link": "Zum Ratgeber"
+  },
+  "row": {
+    "title": "Schlafplan für Pflegekräfte im Nachtdienst",
+    "desc": "Beispielplan nach CDC/NIOSH: Vorschlafen, Licht, Koffein und freie Tage."
+  },
+  "nurses_group_p": "Dienstplan-Apps im Vergleich sowie Ratgeber zu 12-Stunden-Diensten und zum Schlafen im Nachtdienst."
+}

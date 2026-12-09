@@ -1,0 +1,13 @@
+{
+  "card": {
+    "label": "Garde de nuit",
+    "h3": "Bien dormir entre les gardes de nuit",
+    "p": "Un planning de sommeil type d'après le CDC/NIOSH : sieste avant la nuit, lumière, caféine et jours de repos.",
+    "link": "Lire le guide"
+  },
+  "row": {
+    "title": "Planning de sommeil en garde de nuit",
+    "desc": "Sieste avant la première nuit, lumière, caféine et sommeil les jours de repos."
+  },
+  "nurses_group_p": "Le comparatif des applications de planning infirmier, un guide des gardes de 12 heures et un planning de sommeil pour les gardes de nuit."
+}
