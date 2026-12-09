@@ -1,0 +1,150 @@
+{
+  "labels": {
+    "home": "Start",
+    "features": "Funktionen",
+    "guides": "Ratgeber",
+    "support": "Support",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "discounts": "Rabatte",
+    "about": "Über uns",
+    "nurse_planner": "Pflege-Dienstplan",
+    "work_planner": "Schichtplan",
+    "all_planners": "Alle Planer",
+    "all_guides": "Alle Ratgeber",
+    "nurse_support": "Hilfe zur Pflege-App",
+    "work_support": "Hilfe zur Schichtplan-App",
+    "nurse_privacy": "Datenschutz Pflege-App",
+    "work_privacy": "Datenschutz Schichtplan-App",
+    "nav_aria": "Hauptnavigation",
+    "footer_aria": "Fußzeile",
+    "breadcrumb_aria": "Navigationspfad",
+    "open_menu": "Menü öffnen",
+    "app_icon_alt": "App-Symbol von {name}",
+    "site_icon_alt": "Symbol von My Shift Planner"
+  },
+  "taglines": {
+    "nurse": "Dienstplan und Gehaltsrechner für Pflegekräfte",
+    "work": "Schichtkalender und Lohnrechner für wechselnde Arbeitszeiten",
+    "site": "Private Dienstplanung für echte Schichtarbeit"
+  },
+  "privacy": {
+    "title": "{name}: Datenschutzerklärung und Nutzungsbedingungen",
+    "description": "Wie {name} mit Ihren Daten umgeht: was auf Ihrem Gerät bleibt, optionale iCloud-Synchronisierung, Analysen, Abos und Nutzungsbedingungen.",
+    "h1": "Datenschutzerklärung und Nutzungsbedingungen",
+    "last_updated": "Zuletzt aktualisiert:",
+    "nurse_date": "15. Oktober 2026",
+    "work_date": "16. Oktober 2026",
+    "translation_note": "Dies ist eine Übersetzung. Maßgeblich ist die englische Fassung."
+  },
+  "work_support": {
+    "title": "Mein Schichtplan: Support und häufige Fragen",
+    "description": "Antworten zu Schichten, Rotationen, Arbeitsprofilen, Lohnschätzung, Erinnerungen, Exporten, iCloud-Sync und Abos in Mein Schichtplan.",
+    "h1": "Häufige Fragen",
+    "intro": "Kurze Antworten zu Schichten, Rotationen, Arbeitsprofilen, Lohnschätzung, Erinnerungen, Exporten, Abos und Datenschutz in Mein Schichtplan.",
+    "faq": [
+      [
+        "Wofür ist Mein Schichtplan gedacht?",
+        "Mein Schichtplan ist eine persönliche App zur Schichtplanung für alle, deren Arbeitszeiten sich ändern. Schichten, Rotationen, Erinnerungen, Arbeitsprofile, Stunden und Ihr voraussichtlicher Lohn stehen in einem Kalender, dazu kommen Monats- und Jahresexporte."
+      ],
+      [
+        "Für wen ist die App gedacht?",
+        "Für Schichtarbeit in Handel, Gastronomie, Produktion, Logistik, Sicherheit, Verkehr, öffentlichem Dienst und anderen Berufen mit wechselnden Früh-, Spät- oder Nachtschichten. Wenn Sie in der Pflege oder im Gesundheitswesen arbeiten, ist Mein Pflege Dienstplan genau dafür gemacht."
+      ],
+      [
+        "Kann ich mehrere Jobs oder Arbeitsorte verwalten?",
+        "Ja. Sie können bis zu 10 Arbeitsprofile anlegen, eines pro Job, Standort oder Vertrag, und sehen alle Ihre Schichten in einem Kalender."
+      ],
+      [
+        "Welche Schichtarten kann ich erfassen?",
+        "Früh-, Spät- und Nachtschicht, Rufbereitschaft, Bereitschaftsdienst, Überstunden, geteilten Dienst, Doppelschicht, Schulung, Besprechung, Urlaub, Krankheit, unbezahlten Urlaub und ausgefallene Schichten."
+      ],
+      [
+        "Kann ich wiederkehrende Rotationen übernehmen?",
+        "Ja. Rotationsvorlagen wie 5/2, 4/3, 3/4, 4 Tage Arbeit/4 Tage frei, 2-2-3, DuPont und 6/2, nur Wochenenden oder jedes zweite Wochenende füllen die kommenden Wochen ab einem Startdatum. Sie können auch Ihr eigenes Wochenmuster anlegen und danach trotzdem einzelne Tage ändern."
+      ],
+      [
+        "Kann ich dieselbe Schicht schnell an mehreren Tagen eintragen?",
+        "Ja. Mit der Mehrfachauswahl legen Sie eine Schicht einmal fest und tragen sie in einem Schritt an mehreren Tagen ein."
+      ],
+      [
+        "Berechnet die App meinen Lohn?",
+        "Sie schätzt Ihren Lohn anhand Ihrer Angaben, etwa Stundenlohn, Zuschläge, Wochenendzuschläge, Überstundenregeln, unbezahlte Pausen und Prämien, mit Summen pro Woche, Monat und Jahr. Das sind Schätzwerte für die Planung, keine offizielle Lohnabrechnung."
+      ],
+      [
+        "Wie funktionieren die Schichterinnerungen?",
+        "Schalten Sie die Erinnerungen ein und erlauben Sie Mitteilungen auf Ihrem iPhone. Die App plant dann lokale Erinnerungen vor Ihren nächsten Schichten, mit der Vorlaufzeit, die Sie wählen."
+      ],
+      [
+        "Brauche ich ein Konto?",
+        "Nein. Die App funktioniert auf iPhone und iPad ohne Konto. So öffnet sich Ihr Planer schnell, und Ihr Schichtplan bleibt auf Ihrem Gerät."
+      ],
+      [
+        "Synchronisiert die App mit iCloud?",
+        "Ja, wenn Sie die iCloud-Synchronisierung einschalten. Ihre Planerdaten werden dann privat über Ihr eigenes Apple-Konto mit Ihren anderen kompatiblen Geräten synchronisiert."
+      ],
+      [
+        "Kann ich meine Schichten in Apple Kalender sehen?",
+        "Ja, wenn Sie die Funktion einschalten. Die App legt in Apple Kalender einen eigenen Kalender an und hält Ihre kommenden Schichten dort aktuell. Sie können die Funktion jederzeit wieder ausschalten."
+      ],
+      [
+        "Kann ich meine Schichten exportieren?",
+        "Ja. Die App erstellt CSV- und PDF-Berichte für einen Monat oder ein Jahr, die Sie speichern, drucken oder teilen können."
+      ],
+      [
+        "Sind Exporte und Lohnübersichten offizielle Nachweise?",
+        "Nein. Sie dienen der persönlichen Planung und Kontrolle. Prüfen Sie offizielle Schichtpläne, Lohnabrechnungen und Arbeitszeitnachweise immer über die Systeme Ihres Arbeitgebers."
+      ],
+      [
+        "Was passiert, wenn ich in eine andere Zeitzone reise?",
+        "Jedes Arbeitsprofil hat seine eigene Zeitzone. Ihre Schichten bleiben also an die Uhrzeiten gebunden, die Sie für diesen Arbeitsort eingetragen haben."
+      ],
+      [
+        "Wie funktionieren die Abos?",
+        "Der Download ist kostenlos. Premium gibt es als Monats- oder Jahresabo mit 7 Tagen kostenlosem Test. Abrechnung, Verlängerung und Kündigung laufen über Apple und Ihr App-Store-Konto, und Ihre Käufe können Sie in der App wiederherstellen."
+      ],
+      [
+        "Wie erreiche ich den Support?",
+        "Schreiben Sie an hello@myshiftplanner.app, mit Ihrer Frage, einer kurzen Beschreibung des Problems und, wenn möglich, einem Screenshot."
+      ]
+    ]
+  },
+  "work_contact": {
+    "title": "Mein Schichtplan: Kontakt",
+    "description": "Kontakt zu Mein Schichtplan für Support, Fragen zur App, Rabatte für Arbeitgeber oder Partnerschaften. E-Mail: hello@myshiftplanner.app.",
+    "eyebrow": "Kontakt",
+    "h1": "Schreiben Sie uns",
+    "intro": "Für Support, Fragen zu Funktionen, Rabattanfragen von Arbeitgebern oder Partnerschaften nutzen Sie bitte die E-Mail-Adresse unten.",
+    "email_title": "E-Mail",
+    "email_text": "Zentrale Adresse für Support, Fragen zur App und Anfragen von Arbeitgebern.",
+    "store_title": "Im App Store",
+    "store_text": "Sehen Sie sich die App, Screenshots und Details zum Abo im App Store an.",
+    "store_link": "App Store öffnen"
+  },
+  "app_guides": {
+    "nurse": {
+      "title": "Ratgeber für Pflegekräfte | Mein Pflege Dienstplan",
+      "description": "Ratgeber und kostenlose Tools für Pflegekräfte: Dienstplan-Apps vergleichen, 12-Stunden- und Nachtdienste planen, Wochenstunden prüfen, Gehalt schätzen.",
+      "eyebrow": "Ratgeber für Pflegekräfte",
+      "h1": "Ratgeber für Dienstpläne in der Pflege",
+      "intro": "Vergleichen Sie Dienstplan-Apps für Pflegekräfte, planen Sie 12-Stunden-Tag- und Nachtdienste und schätzen Sie Ihr Gehalt mit kostenlosen Tools. Verbindlich bleiben Dienstplan und Gehaltsabrechnung Ihres Arbeitgebers.",
+      "all_guides_text": "Sie suchen etwas anderes? Hier finden Sie alle Ratgeber und Tools.",
+      "cta_kicker": "Bereit für Ihren Kalender?",
+      "cta_title": "Planen Sie Ihre Dienste mit Mein Pflege Dienstplan",
+      "cta_text": "Dienste, Rotationen, Stunden und voraussichtliches Gehalt für Pflegekräfte in einem privaten Kalender auf iPhone und iPad.",
+      "cta_button": "Zur App"
+    },
+    "work": {
+      "title": "Ratgeber für Schichtarbeit | Mein Schichtplan",
+      "description": "Ratgeber und kostenlose Tools für Schichtarbeit: so funktionieren 2-2-3 und 4 Tage Arbeit/4 Tage frei, Nachtschichten, mehrere Jobs und ein Lohnrechner.",
+      "eyebrow": "Ratgeber für Schichtarbeit",
+      "h1": "Ratgeber für Schichtpläne",
+      "intro": "Erfahren Sie, wie gängige Schichtmodelle funktionieren, behalten Sie mehrere Jobs in einem Monat im Blick und nutzen Sie kostenlose Tools, um einen Schichtplan vorab zu sehen oder Ihren Lohn zu schätzen. Verbindlich bleiben Schichtplan und Lohnabrechnung Ihres Arbeitgebers.",
+      "all_guides_text": "Sie suchen etwas anderes? Hier finden Sie alle Ratgeber und Tools.",
+      "cta_kicker": "Bereit für Ihren Kalender?",
+      "cta_title": "Planen Sie Ihre Schichten mit Mein Schichtplan",
+      "cta_text": "Schichten, Rotationen, Stunden und voraussichtlicher Lohn für jeden Schichtjob in einem privaten Kalender auf iPhone und iPad.",
+      "cta_button": "Zur App"
+    }
+  }
+}

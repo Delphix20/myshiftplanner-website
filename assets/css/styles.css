@@ -3078,3 +3078,9 @@ a.deal-badge:hover {
   font-size: 0.9rem;
   line-height: 1.6;
 }
+
+/* App guide pages: link back to the full guides page */
+.guide-all-link {
+  margin: 0;
+  text-align: center;
+}

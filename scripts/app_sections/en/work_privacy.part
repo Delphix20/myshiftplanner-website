@@ -1,0 +1,155 @@
+<p>This document explains how My Work Shift Planner handles your information, how subscriptions and payments work, and the terms that apply when you use the app.</p>
+<p>My Work Shift Planner is a scheduling and work-planning app designed to help people organize shifts, work profiles, rotation presets, reminders, estimated pay, and monthly or yearly exports across different workplaces and industries. By using My Work Shift Planner, you agree to the practices described below.</p>
+<p><strong>Important:</strong> My Work Shift Planner is a personal planning tool. It is not an employer system, payroll system, timekeeping system, HR system, legal service, tax service, or substitute for official workplace schedules, payroll records, contracts, or professional advice.</p>
+<p><strong>Important reminder:</strong> Shift reminders, pay estimates, rotation tools, and exported reports are provided for personal organization only. You remain responsible for checking your official work schedule, employer policies, payroll statements, and timekeeping systems.</p>
+<p><strong>Local-first design:</strong> The app is designed to load from data stored on your iPhone first. If iCloud sync is enabled, selected app data can sync through Apple&apos;s private iCloud services associated with your Apple account.</p>
+<h2>Interpretation and Definitions</h2>
+<h3>Definitions</h3>
+<p>For the purposes of this document:</p>
+<p><strong>Application</strong> refers to My Work Shift Planner.</p>
+<p><strong>Company</strong> refers to My Work Shift Planner.</p>
+<p><strong>Country</strong> refers to: Romania.</p>
+<p><strong>Device</strong> means any device that can access the Application, such as an iPhone.</p>
+<p><strong>Personal Data</strong> means information that relates to an identified or identifiable individual.</p>
+<p><strong>Service</strong> refers to the Application.</p>
+<p><strong>Usage Data</strong> refers to data collected automatically from use of the Service or related technical systems.</p>
+<p><strong>You</strong> means the individual using the Service.</p>
+<h2>What My Work Shift Planner Collects and Stores</h2>
+<h3>Data you enter or create</h3>
+<p>My Work Shift Planner may store information you provide or generate inside the app, including:</p>
+<ul>
+<li>Your first name, if you choose to enter one</li>
+<li>Your role or job title, if you choose to enter one</li>
+<li>Work profile information, including profile name, workplace name, time zone, shift length, and default start times</li>
+<li>Shift entries, including date, shift type, start time, end time, duration, location or area notes, notes, tags, bonuses, and associated work profile</li>
+<li>Pay settings, including hourly rate, currency, overtime rules, unpaid break settings, weekend pay window, pay period schedule, weekly contract hours, and related estimate settings</li>
+<li>Rotation preset choices and applied rotation history needed for undo or summaries</li>
+<li>Reminder settings, including whether reminders are enabled and the selected lead time</li>
+<li>iCloud sync preference, biometric lock preference, time display preference, and other app settings</li>
+<li>Generated CSV or PDF export files before you share or save them</li>
+</ul>
+<h3>Notifications, reminders, and alarms</h3>
+<p>If you enable shift alerts and grant the required system permission, My Work Shift Planner can schedule local iOS notifications or, on supported iOS versions, AlarmKit alarms before upcoming shifts. These alerts are generated on your device using the shift data stored in the app.</p>
+<ul>
+<li>Notification and alarm permissions are controlled by iOS</li>
+<li>You can change or disable shift alerts inside the app or through iPhone Settings</li>
+<li>The app does not guarantee delivery of every notification or alarm because delivery can depend on iOS settings, Focus modes, permissions, device state, and Apple system behavior</li>
+</ul>
+<h3>Apple Calendar (optional)</h3>
+<p>If you turn on adding shifts to Apple Calendar and allow calendar access, My Work Shift Planner creates a separate calendar on your device and adds your upcoming working shifts to it as events. Each event can include the shift type, workplace name, start and end times, location or area details, your shift notes, and a link that opens the shift in the app. The app updates or removes these events when you change or delete shifts.</p>
+<ul>
+<li>Calendar events are created on your device through Apple&apos;s EventKit framework and are not sent to us, RevenueCat, or Mixpanel</li>
+<li>The app only reads and changes events in the calendar it created for your shifts</li>
+<li>If your calendars sync through iCloud or another calendar account, those events are handled by that calendar service</li>
+<li>You can turn the feature off at any time and choose whether to keep or remove the calendar, and calendar access can be changed in iPhone Settings</li>
+</ul>
+<h3>Biometric lock</h3>
+<p>If you enable the app lock feature, My Work Shift Planner may use Apple&apos;s local Face ID, Touch ID, or device passcode authentication system to protect access to the app. The app does not receive or store your biometric data.</p>
+<h3>Usage and technical data</h3>
+<p>My Work Shift Planner uses Mixpanel for limited product analytics. Analytics events are associated with a random, pseudonymous App User ID generated by RevenueCat. This identifier is not your Apple ID, name, email address, or an advertising identifier.</p>
+<ul>
+<li>App version, build number, environment, selected app language, locale, and limited device or operating-system information supplied by the analytics SDK</li>
+<li>Product interaction events, such as opening the app, progressing through onboarding, viewing or dismissing a paywall, starting or completing a limited preview, selecting a plan, adding or updating a shift, applying a rotation, adding a work profile, creating or sharing an export, changing language, or requesting the system rating prompt</li>
+<li>Limited event properties, such as onboarding step, generic shift type, number of profiles, rotation pattern length, export format and period, subscription access level, paywall variant, selected plan, product identifier, purchase or restore result, and the part of the app where an action began</li>
+</ul>
+<p>We do not send your name, role, workplace or profile names, shift dates or times, pay rates or calculated pay amounts, location details, notes, tags, generated CSV or PDF contents, or iCloud planner data to Mixpanel. Automatic event collection and IP-based geolocation are disabled in the app&apos;s Mixpanel configuration. Mixpanel is not used by us for advertising or tracking you across apps or websites owned by other companies.</p>
+<h3>Apple Ads attribution</h3>
+<p>To understand whether an install came from an Apple Ads (Apple Search Ads) campaign, the app uses Apple&apos;s AdServices framework on production App Store installs. AdServices creates an attribution token on your device that does not require App Tracking Transparency permission and does not include your advertising identifier. The app sends this token to Apple&apos;s attribution service, and RevenueCat may also use it to retrieve the same attribution result.</p>
+<p>If Apple reports that the install came from an Apple Ads campaign, the result can include campaign, ad group, keyword, and ad identifiers. These campaign-level values may be stored on your device and associated with the pseudonymous App User ID in Mixpanel and RevenueCat so we can measure which campaigns lead to app usage and subscriptions. We do not store the token itself, and attribution is not used to track you across apps or websites owned by other companies.</p>
+<h3>App Store country</h3>
+<p>The app reads the country or region of your App Store account (the App Store storefront) through Apple&apos;s StoreKit framework. This is used to apply regional access, for example free full access in countries where App Store subscriptions are unavailable or where we offer the app for free (currently Russia and Ukraine). The storefront country is stored on your device; analytics only record the resulting access level, such as subscribed, trial, or regional free access, and whether a regional welcome screen was shown.</p>
+<h3>Subscription and purchase data</h3>
+<p>My Work Shift Planner uses RevenueCat to manage subscription access and purchase lifecycle information. RevenueCat may process:</p>
+<ul>
+<li>A randomly generated anonymous App User ID</li>
+<li>App Store receipt or transaction information, product identifiers, purchase and renewal dates, trial status, subscription status, expiration information, and entitlement status</li>
+<li>Limited device and technical information needed to provide and secure its subscription service</li>
+</ul>
+<p>This information is used to display available plans, process and validate purchases, determine premium access, restore purchases, migrate existing subscriptions, prevent fraud, provide subscription analytics, and assist with subscription support. We do not provide RevenueCat with your name, email address, Apple ID, work calendar, workplace information, pay settings, notes, or exported files.</p>
+<p>The anonymous RevenueCat App User ID is also used as the Mixpanel distinct identifier so that product-usage events can be evaluated together with anonymous subscription status and conversion outcomes. We cannot use this identifier by itself to determine your real-world identity.</p>
+<h2>How My Work Shift Planner Uses Your Data</h2>
+<p>My Work Shift Planner may use stored or permitted data to:</p>
+<ul>
+<li>Create, display, and manage your shift calendar</li>
+<li>Support multiple work profiles and workplaces</li>
+<li>Apply rotation presets and show rotation summaries</li>
+<li>Calculate estimated hours, overtime, gross pay, weekly summaries, monthly summaries, and yearly summaries</li>
+<li>Schedule local reminders before upcoming shifts</li>
+<li>Add your shifts to a separate calendar in Apple Calendar, if you turn this on</li>
+<li>Generate CSV and PDF reports</li>
+<li>Restore or sync your app experience through iCloud if enabled</li>
+<li>Operate subscriptions, restore purchases, and enforce access, including regional free access based on your App Store country</li>
+<li>Measure which Apple Ads campaigns lead to installs, app usage, and subscriptions</li>
+<li>Understand onboarding completion, feature usage, paywall performance, purchases, and app engagement so we can improve the app</li>
+<li>Maintain app reliability, stability, and support diagnostics</li>
+</ul>
+<h2>Storage, Sync, and iCloud</h2>
+<p>My Work Shift Planner stores core app data locally on your device. If iCloud sync is enabled, the app may use Apple&apos;s CloudKit or iCloud systems to sync selected app data and settings across devices associated with your Apple account.</p>
+<ul>
+<li>Shift entries, work profiles, pay settings, reminder settings, and app preferences may sync through Apple&apos;s private iCloud services</li>
+<li>iCloud sync is tied to your Apple account and compatible devices</li>
+<li>You can disable iCloud sync in the app settings</li>
+<li>We do not operate a custom backend server for your work calendar or work profile history at this time unless explicitly stated otherwise inside the app</li>
+</ul>
+<h2>Exports and Sharing</h2>
+<p>My Work Shift Planner can generate CSV and PDF reports from your shift, profile, pay, and summary data. Export files are created so you can review, save, or share them using iOS sharing features.</p>
+<ul>
+<li>Exported files may contain workplace names, shift dates, shift types, times, hours, pay estimates, location or area details, notes, and summary totals</li>
+<li>After you share, save, email, upload, or send an exported file, that file may be handled by the apps or services you choose</li>
+<li>You are responsible for deciding where exported files are sent and whether they contain information you consider private or sensitive</li>
+</ul>
+<h2>Scheduling, Pay, and Workplace Disclaimers</h2>
+<h3>Shift schedule</h3>
+<p>The app is a personal planner. It does not connect to your employer&apos;s official scheduling system unless a future version explicitly states otherwise. Always confirm your official schedule through your workplace-approved system, manager, or timekeeping process.</p>
+<h3>Pay estimates</h3>
+<p>Estimated pay, gross totals, overtime calculations, bonuses, and summaries are informational estimates only. They may not reflect taxes, deductions, premiums, shift differentials, employer-specific overtime rules, holiday policies, local laws, payroll corrections, or contractual terms.</p>
+<h3>Rotations and reminders</h3>
+<p>Rotation presets and reminders are convenience tools. They may help you enter repeating shifts faster, but you remain responsible for verifying the accuracy of every planned shift, reminder time, and exported report.</p>
+<h2>Subscriptions, Trials, and Payments</h2>
+<p>My Work Shift Planner may offer auto-renewable subscriptions, including introductory offers or free trials when eligible.</p>
+<ul>
+<li>Payments are processed by Apple through your App Store account</li>
+<li>We do not collect or store your full payment card details</li>
+<li>Apple provides purchase information to RevenueCat so the app can validate purchases and determine whether access is active, expired, canceled, or restored</li>
+<li>Subscriptions renew automatically unless canceled through your App Store account settings before the renewal date</li>
+<li>If you cancel during a trial or active subscription period, access generally continues until the end of the current paid or trial period, subject to Apple&apos;s rules</li>
+</ul>
+<h2>Third-Party Services</h2>
+<p>My Work Shift Planner relies on Apple-provided systems and the following service providers to operate subscriptions and understand app usage:</p>
+<ul>
+<li>StoreKit and the App Store for purchases and subscriptions</li>
+<li>iCloud or CloudKit for sync, if enabled</li>
+<li>UserNotifications and AlarmKit for local shift alerts</li>
+<li>EventKit for adding shifts to Apple Calendar, if enabled</li>
+<li>AdServices for Apple Ads attribution</li>
+<li>LocalAuthentication for Face ID, Touch ID, or passcode app lock, if enabled</li>
+<li><a href="https://www.revenuecat.com/privacy-policy" target="_blank" rel="noopener noreferrer">RevenueCat</a> for anonymous customer identifiers, purchase validation, subscription status, entitlements, restoration, and subscription analytics</li>
+<li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a> for pseudonymous product-usage and conversion analytics; the app is configured to send analytics events to Mixpanel&apos;s United States endpoint</li>
+<li>Apple diagnostics and crash reports, if you choose to share diagnostics with Apple</li>
+</ul>
+<p>RevenueCat and Mixpanel act as service providers processing information for the purposes described above. Their handling of information is also governed by their respective privacy policies and service terms.</p>
+<h2>How Long Data Is Retained</h2>
+<p>My Work Shift Planner may keep your locally stored and synced app data for as long as it is needed to provide the app experience, unless you delete the data, remove the app, disable related features, or remove data from Apple-managed systems where applicable. Some subscription and purchase records are maintained by Apple according to Apple&apos;s systems and policies.</p>
+<p>Pseudonymous analytics and subscription records processed by Mixpanel and RevenueCat are retained according to our service configuration, contractual needs, legal obligations, and each provider&apos;s applicable retention practices. We may retain these records for as long as reasonably necessary to operate subscriptions, analyze app performance and conversion, prevent fraud, resolve support issues, and comply with legal obligations.</p>
+<h2>Your Choices and Rights</h2>
+<p>You may be able to:</p>
+<ul>
+<li>Review or change app settings inside My Work Shift Planner</li>
+<li>Enable or disable reminders through app settings or iPhone Settings</li>
+<li>Enable or disable iCloud sync inside app settings</li>
+<li>Use the in-app delete option to remove app data from this iPhone</li>
+<li>Delete local app data by removing the app from your device</li>
+<li>Manage or cancel subscriptions through App Store settings</li>
+<li>Control iCloud data through Apple account and iCloud settings, subject to Apple&apos;s systems</li>
+<li>Contact us to request access to or deletion of pseudonymous analytics or subscription information; fulfilling a request may require the anonymous App User ID and may be limited by records we must retain for legal, accounting, fraud-prevention, or transaction purposes</li>
+</ul>
+<h2>Children&apos;s Privacy</h2>
+<p>My Work Shift Planner is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided personal data through My Work Shift Planner, contact us and we will review the issue.</p>
+<h2>Changes to This Policy</h2>
+<p>We may update this document from time to time. When we do, we will update the "Last updated" date above. Your continued use of My Work Shift Planner after changes become effective means you accept the updated terms.</p>
+<h2>Terms of Use</h2>
+<p>By using My Work Shift Planner, you agree to use the app lawfully and responsibly. You agree not to misuse the app, interfere with the app&apos;s operation, attempt to bypass subscriptions, purchase logic, access controls, iCloud sync, notifications, or security features.</p>
+<p>My Work Shift Planner is provided on an "as is" and "as available" basis to the maximum extent permitted by applicable law. We make no guarantee that the app will always be uninterrupted, error-free, available, accurate, or suitable for every workplace, schedule type, payroll rule, jurisdiction, employer policy, or personal need.</p>
+<p>To the maximum extent permitted by law, we are not liable for indirect, incidental, special, consequential, or punitive damages arising from use of the app. You remain responsible for confirming your official work schedule, workplace policies, payroll details, reminders, exports, and any decisions made based on information shown in the app.</p>
+<h2>Contact</h2>
+<p>If you have questions about this Privacy Policy and Terms document, contact us using the support contact listed on the App Store product page for My Work Shift Planner. You can also email <a class="text-link" href="mailto:hello@myshiftplanner.app">hello@myshiftplanner.app</a>.</p>

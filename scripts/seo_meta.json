@@ -15,9 +15,6 @@
     "title": "Schichtplan-App für iPhone: Schichten, Arbeitszeit & Lohn",
     "description": "Schichtplan-App für iPhone und iPad: wechselnde Schichten planen, Arbeitszeit und Überstunden erfassen und den Lohn für einen oder mehrere Jobs schätzen."
   },
-  "de/nurse/privacy.html": {
-    "description": "So speichert Mein Pflege Dienstplan Schichten, Profile, Gehaltsdaten und Erinnerungen: lokal auf dem Gerät, mit optionaler iCloud-Synchronisierung."
-  },
   "de/nurse/support.html": {
     "description": "Antworten zu Mein Pflege Dienstplan: Schichtplanung, Arbeitsprofile, Erinnerungen, Widgets, Exporte, iCloud-Sync, Abos und Datenschutz."
   },
@@ -82,9 +79,6 @@
     "title": "Descuentos de Mis Turnos de Enfermería para personal sanitario",
     "description": "Descuentos de Mis Turnos de Enfermería para personal sanitario, hospitales, reclutadores y escuelas de enfermería. Abra o descargue el folleto."
   },
-  "es/nurse/privacy.html": {
-    "description": "Cómo guarda Mis Turnos de Enfermería sus turnos, perfiles, datos de pago y recordatorios: en el dispositivo, con sincronización opcional con iCloud."
-  },
   "es/nurse/support.html": {
     "description": "Respuestas sobre Mis Turnos de Enfermería: planificación de turnos, perfiles, recordatorios, widgets, exportaciones, iCloud, suscripciones y privacidad."
   },
@@ -132,9 +126,6 @@
     "title": "Remises Mon Planning Infirmier pour le personnel de santé",
     "description": "Remises Mon Planning Infirmier pour le personnel de santé, les hôpitaux, les recruteurs et les écoles d'infirmiers. Ouvrez ou téléchargez la brochure."
   },
-  "fr/nurse/privacy.html": {
-    "description": "Comment Mon Planning Infirmier enregistre vos horaires, profils, données de paie et rappels : sur l'appareil, avec synchronisation iCloud facultative."
-  },
   "fr/nurse/support.html": {
     "description": "Réponses sur Mon Planning Infirmier : planning, profils de travail, rappels, widgets, exports, synchronisation iCloud, abonnements et confidentialité."
   },
@@ -177,9 +168,6 @@
   },
   "pt-br/nurse/healthcarestaffdiscount/index.html": {
     "description": "Descontos do Meus Plantões de Enfermagem para profissionais de saúde, hospitais, recrutadores e cursos de enfermagem. Abra ou baixe o folheto."
-  },
-  "pt-br/nurse/privacy.html": {
-    "description": "Como o Meus Plantões de Enfermagem guarda plantões, perfis, dados de pagamento e lembretes: no aparelho, com sincronização opcional pelo iCloud."
   },
   "pt-br/nurse/support.html": {
     "description": "Respostas sobre o Meus Plantões de Enfermagem: escala de plantões, perfis de trabalho, lembretes, widgets, exportações, iCloud, assinaturas e privacidade."

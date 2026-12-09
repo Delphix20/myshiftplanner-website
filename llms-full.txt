@@ -112,6 +112,14 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 - Multiple workplace planning: https://myshiftplanner.app/guides/multiple-workplaces/
 - 12-hour nurse shift schedule guide: https://myshiftplanner.app/guides/nurse-12-hour-shift-schedule/
 
+## Support and privacy
+
+- [My Nurse Shift Planner support and FAQ](https://myshiftplanner.app/nurse/support.html)
+- [My Nurse Shift Planner privacy policy and terms](https://myshiftplanner.app/nurse/privacy.html)
+- [My Work Shift Planner support and FAQ](https://myshiftplanner.app/work/support.html)
+- [My Work Shift Planner privacy policy and terms](https://myshiftplanner.app/work/privacy.html)
+- [About My Shift Planner and its developer](https://myshiftplanner.app/about/)
+
 ## Important interpretation limits
 
 - Pay figures are estimates based on user-entered settings and are not payslips.

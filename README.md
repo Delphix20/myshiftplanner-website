@@ -28,6 +28,7 @@ python3 scripts/refine_localized_copy.py
 python3 scripts/apply_technical_seo.py
 python3 scripts/apply_copy_rewrites.py
 python3 scripts/app_page_facts.py
+python3 scripts/build_app_sections.py
 python3 scripts/seo_meta.py
 python3 scripts/generate_sitemap.py
 ```
@@ -49,6 +50,16 @@ GitHub's certificate, and visitors get Cloudflare's own certificate, which Cloud
 
 `.github/workflows/site-check.yml` checks every day that the pages open and that the certificate
 visitors get has at least 14 days left; GitHub emails the repository owner when it fails.
+
+## Headers, footers and the per-app pages
+
+`scripts/build_app_sections.py` gives every page the header and footer of the app it belongs to: pages under
+`/nurse/`, the nurse guides and the comparison pages show the nurse app; pages under `/work/` show the work app;
+the planner chooser, the shared Guides page, About and the general guides show the neutral My Shift Planner
+icon. It also builds, in all six languages, both privacy pages (copies of the official policies on paulcrp.com,
+in `scripts/app_sections/<lang>/*_privacy.part`), the work app's Support and Contact pages and the two app
+guide pages `/nurse/guides/` and `/work/guides/` (noindex, so only the shared `/guides/` page is indexed).
+Texts live in `scripts/app_sections/<lang>/strings.json`. New guides: add nurse-only slugs to `NURSE_GUIDES`.
 
 ## Nurse app comparison and data guides
 

@@ -1,0 +1,155 @@
+<p>Este documento explica como o Meus Turnos de Trabalho trata suas informações, como funcionam as assinaturas e os pagamentos e quais termos se aplicam quando você usa o app.</p>
+<p>O Meus Turnos de Trabalho é um app de escala e planejamento de trabalho criado para ajudar as pessoas a organizar turnos, perfis de trabalho, escalas predefinidas, lembretes, salário estimado e exportações mensais ou anuais em diferentes locais de trabalho e setores. Ao usar o Meus Turnos de Trabalho, você concorda com as práticas descritas abaixo.</p>
+<p><strong>Importante:</strong> O Meus Turnos de Trabalho é uma ferramenta de planejamento pessoal. Não é um sistema do empregador, de folha de pagamento, de registro de ponto ou de RH, nem um serviço jurídico ou tributário, e não substitui as escalas oficiais do local de trabalho, os registros da folha de pagamento, os contratos nem a orientação profissional.</p>
+<p><strong>Lembrete importante:</strong> Lembretes de turno, estimativas de salário, ferramentas de escala e relatórios exportados servem apenas para sua organização pessoal. Continua sendo sua responsabilidade conferir sua escala oficial de trabalho, as políticas do empregador, os holerites e os sistemas de registro de ponto.</p>
+<p><strong>Dados primeiro no aparelho:</strong> O app foi feito para carregar primeiro os dados salvos no seu iPhone. Se a sincronização com o iCloud estiver ativada, alguns dados do app podem ser sincronizados pelos serviços privados do iCloud da Apple vinculados à sua conta Apple.</p>
+<h2>Interpretação e definições</h2>
+<h3>Definições</h3>
+<p>Para os fins deste documento:</p>
+<p><strong>Aplicativo</strong> refere-se ao Meus Turnos de Trabalho.</p>
+<p><strong>Empresa</strong> refere-se ao Meus Turnos de Trabalho.</p>
+<p><strong>País</strong> refere-se à Romênia.</p>
+<p><strong>Aparelho</strong> é qualquer dispositivo que possa acessar o Aplicativo, como um iPhone.</p>
+<p><strong>Dados Pessoais</strong> são informações relacionadas a uma pessoa natural identificada ou identificável.</p>
+<p><strong>Serviço</strong> refere-se ao Aplicativo.</p>
+<p><strong>Dados de Uso</strong> são dados coletados automaticamente a partir do uso do Serviço ou de sistemas técnicos relacionados.</p>
+<p><strong>Você</strong> é a pessoa que usa o Serviço.</p>
+<h2>O que o Meus Turnos de Trabalho coleta e armazena</h2>
+<h3>Dados que você insere ou cria</h3>
+<p>O Meus Turnos de Trabalho pode armazenar informações que você fornece ou gera dentro do app, incluindo:</p>
+<ul>
+<li>Seu primeiro nome, se você quiser informá-lo</li>
+<li>Sua função ou cargo, se você quiser informá-los</li>
+<li>Informações do perfil de trabalho, incluindo nome do perfil, nome do local de trabalho, fuso horário, duração do turno e horários de início padrão</li>
+<li>Turnos lançados, incluindo data, tipo de turno, horário de início, horário de término, duração, notas de local ou setor, notas, etiquetas, bônus e o perfil de trabalho associado</li>
+<li>Configurações de salário, incluindo valor da hora, moeda, regras de horas extras, intervalos não remunerados, período do adicional de fim de semana, calendário de pagamentos, horas semanais do contrato e outras configurações da estimativa</li>
+<li>Escalas predefinidas escolhidas e o histórico das escalas aplicadas, necessário para desfazer alterações ou gerar resumos</li>
+<li>Configurações de lembretes, incluindo se estão ativados e a antecedência escolhida</li>
+<li>Preferência de sincronização com o iCloud, preferência de bloqueio biométrico, preferência de exibição de horário e outras configurações do app</li>
+<li>Arquivos CSV ou PDF gerados na exportação, antes de você compartilhá-los ou salvá-los</li>
+</ul>
+<h3>Notificações, lembretes e alarmes</h3>
+<p>Se você ativar os alertas de turno e conceder a permissão necessária do sistema, o Meus Turnos de Trabalho pode agendar notificações locais do iOS ou, nas versões compatíveis do iOS, alarmes do AlarmKit antes dos próximos turnos. Esses alertas são gerados no seu aparelho com os dados de turno salvos no app.</p>
+<ul>
+<li>As permissões de notificações e alarmes são controladas pelo iOS</li>
+<li>Você pode alterar ou desativar os alertas de turno no app ou nos Ajustes do iPhone</li>
+<li>O app não garante a entrega de todas as notificações ou alarmes, porque a entrega pode depender dos ajustes do iOS, dos modos de Foco, das permissões, do estado do aparelho e do funcionamento do sistema da Apple</li>
+</ul>
+<h3>Calendário da Apple (opcional)</h3>
+<p>Se você ativar a opção de adicionar turnos ao Calendário da Apple e permitir o acesso ao calendário, o Meus Turnos de Trabalho cria um calendário separado no seu aparelho e adiciona a ele seus próximos turnos de trabalho como eventos. Cada evento pode incluir o tipo de turno, o nome do local de trabalho, os horários de início e término, detalhes do local ou setor, suas notas do turno e um link que abre o turno no app. O app atualiza ou remove esses eventos quando você altera ou exclui turnos.</p>
+<ul>
+<li>Os eventos de calendário são criados no seu aparelho pelo framework EventKit da Apple e não são enviados para nós, para a RevenueCat nem para o Mixpanel</li>
+<li>O app só lê e altera eventos do calendário que ele mesmo criou para os seus turnos</li>
+<li>Se os seus calendários forem sincronizados pelo iCloud ou por outra conta de calendário, esses eventos são tratados por esse serviço de calendário</li>
+<li>Você pode desativar o recurso a qualquer momento e escolher se quer manter ou remover o calendário; o acesso ao calendário pode ser alterado nos Ajustes do iPhone</li>
+</ul>
+<h3>Bloqueio biométrico</h3>
+<p>Se você ativar o bloqueio do app, o Meus Turnos de Trabalho pode usar o sistema local de autenticação da Apple, com Face ID, Touch ID ou o código do aparelho, para proteger o acesso ao app. O app não recebe nem armazena seus dados biométricos.</p>
+<h3>Dados de uso e dados técnicos</h3>
+<p>O Meus Turnos de Trabalho usa o Mixpanel para análises limitadas do produto. Os eventos de análise são associados a um ID de usuário do app (App User ID) aleatório e pseudonimizado, gerado pela RevenueCat. Esse identificador não é o seu ID Apple, seu nome, seu endereço de e-mail nem um identificador de publicidade.</p>
+<ul>
+<li>Versão do app, número da build, ambiente, idioma escolhido no app, região e informações limitadas sobre o aparelho ou o sistema operacional fornecidas pelo SDK de análise</li>
+<li>Eventos de interação com o produto, como abrir o app, avançar na configuração inicial, ver ou fechar a tela de assinatura, iniciar ou concluir uma prévia limitada, escolher um plano, adicionar ou atualizar um turno, aplicar uma escala, adicionar um perfil de trabalho, criar ou compartilhar uma exportação, mudar o idioma ou exibir o pedido de avaliação do sistema</li>
+<li>Propriedades limitadas dos eventos, como a etapa da configuração inicial, o tipo genérico de turno, o número de perfis, a duração do padrão da escala, o formato e o período da exportação, o nível de acesso da assinatura, a variante da tela de assinatura, o plano escolhido, o identificador do produto, o resultado da compra ou da restauração e a parte do app em que uma ação começou</li>
+</ul>
+<p>Não enviamos ao Mixpanel seu nome, sua função, nomes de locais de trabalho ou de perfis, datas ou horários dos turnos, valores da hora ou salários calculados, detalhes de local, notas, etiquetas, o conteúdo dos arquivos CSV ou PDF gerados nem os dados da sua escala no iCloud. A coleta automática de eventos e a geolocalização por IP estão desativadas na configuração do Mixpanel no app. Não usamos o Mixpanel para publicidade nem para rastrear você em apps ou sites de outras empresas.</p>
+<h3>Atribuição do Apple Ads</h3>
+<p>Para saber se uma instalação veio de uma campanha do Apple Ads (Apple Search Ads), o app usa o framework AdServices da Apple nas instalações de produção feitas pela App Store. O AdServices cria no seu aparelho um token de atribuição que não exige a permissão de Transparência no Rastreamento de Apps e não inclui o seu identificador de publicidade. O app envia esse token ao serviço de atribuição da Apple, e a RevenueCat também pode usá-lo para obter o mesmo resultado de atribuição.</p>
+<p>Se a Apple informar que a instalação veio de uma campanha do Apple Ads, o resultado pode incluir identificadores da campanha, do grupo de anúncios, da palavra-chave e do anúncio. Esses dados de campanha podem ser armazenados no seu aparelho e associados ao ID de usuário do app pseudonimizado no Mixpanel e na RevenueCat, para que possamos medir quais campanhas geram uso do app e assinaturas. Não armazenamos o token em si, e a atribuição não é usada para rastrear você em apps ou sites de outras empresas.</p>
+<h3>País da App Store</h3>
+<p>O app lê o país ou a região da sua conta da App Store (a loja da App Store) pelo framework StoreKit da Apple. Essa informação é usada para aplicar o acesso regional, por exemplo, o acesso completo gratuito em países onde as assinaturas da App Store não estão disponíveis ou onde oferecemos o app de graça (atualmente Rússia e Ucrânia). O país da loja fica armazenado no seu aparelho; as análises registram apenas o nível de acesso resultante, como assinante, período de teste ou acesso gratuito regional, e se uma tela de boas-vindas regional foi exibida.</p>
+<h3>Dados de assinatura e compra</h3>
+<p>O Meus Turnos de Trabalho usa a RevenueCat para gerenciar o acesso às assinaturas e as informações do ciclo de vida das compras. A RevenueCat pode tratar:</p>
+<ul>
+<li>Um ID de usuário do app anônimo, gerado aleatoriamente</li>
+<li>Recibos ou informações de transações da App Store, identificadores de produtos, datas de compra e renovação, status do período de teste, status da assinatura, informações de expiração e status do direito de acesso</li>
+<li>Informações limitadas sobre o aparelho e informações técnicas necessárias para fornecer e proteger o serviço de assinaturas</li>
+</ul>
+<p>Essas informações são usadas para mostrar os planos disponíveis, processar e validar compras, definir o acesso Premium, restaurar compras, migrar assinaturas existentes, evitar fraudes, gerar análises de assinaturas e ajudar no suporte a assinaturas. Não fornecemos à RevenueCat seu nome, endereço de e-mail, ID Apple, calendário de trabalho, informações do local de trabalho, configurações de salário, notas nem arquivos exportados.</p>
+<p>O ID de usuário do app anônimo da RevenueCat também é usado como identificador único (distinct ID) no Mixpanel, para que os eventos de uso do produto possam ser analisados junto com o status anônimo da assinatura e os resultados de conversão. Esse identificador, sozinho, não nos permite saber quem você é na vida real.</p>
+<h2>Como o Meus Turnos de Trabalho usa seus dados</h2>
+<p>O Meus Turnos de Trabalho pode usar os dados armazenados ou autorizados para:</p>
+<ul>
+<li>Criar, exibir e gerenciar seu calendário de turnos</li>
+<li>Permitir vários perfis e locais de trabalho</li>
+<li>Aplicar escalas predefinidas e mostrar resumos das escalas</li>
+<li>Calcular horas estimadas, horas extras, salário bruto e resumos semanais, mensais e anuais</li>
+<li>Agendar lembretes locais antes dos próximos turnos</li>
+<li>Adicionar seus turnos a um calendário separado no Calendário da Apple, se você ativar essa opção</li>
+<li>Gerar relatórios em CSV e PDF</li>
+<li>Restaurar ou sincronizar o uso do app pelo iCloud, se ativado</li>
+<li>Operar as assinaturas, restaurar compras e controlar o acesso, incluindo o acesso gratuito regional com base no país da sua App Store</li>
+<li>Medir quais campanhas do Apple Ads geram instalações, uso do app e assinaturas</li>
+<li>Entender a conclusão da configuração inicial, o uso das funções, o desempenho da tela de assinatura, as compras e o engajamento, para melhorarmos o app</li>
+<li>Manter a confiabilidade e a estabilidade do app e os diagnósticos de suporte</li>
+</ul>
+<h2>Armazenamento, sincronização e iCloud</h2>
+<p>O Meus Turnos de Trabalho armazena os principais dados do app localmente no seu aparelho. Se a sincronização com o iCloud estiver ativada, o app pode usar o CloudKit ou o iCloud da Apple para sincronizar dados e configurações selecionados entre os aparelhos vinculados à sua conta Apple.</p>
+<ul>
+<li>Turnos lançados, perfis de trabalho, configurações de salário, configurações de lembretes e preferências do app podem ser sincronizados pelos serviços privados do iCloud da Apple</li>
+<li>A sincronização com o iCloud está vinculada à sua conta Apple e aos aparelhos compatíveis</li>
+<li>Você pode desativar a sincronização com o iCloud nas configurações do app</li>
+<li>No momento, não operamos um servidor próprio para o seu calendário de trabalho ou o histórico dos seus perfis de trabalho, salvo indicação expressa em contrário dentro do app</li>
+</ul>
+<h2>Exportações e compartilhamento</h2>
+<p>O Meus Turnos de Trabalho pode gerar relatórios em CSV e PDF com seus dados de turnos, perfis, salário e resumos. Os arquivos de exportação são criados para que você possa conferi-los, salvá-los ou compartilhá-los com os recursos de compartilhamento do iOS.</p>
+<ul>
+<li>Os arquivos exportados podem conter nomes de locais de trabalho, datas, tipos e horários dos turnos, horas, estimativas de salário, detalhes do local ou setor, notas e totais dos resumos</li>
+<li>Depois que você compartilha, salva, envia por e-mail, faz upload ou envia de outra forma um arquivo exportado, ele pode ser tratado pelos apps ou serviços que você escolher</li>
+<li>Cabe a você decidir para onde os arquivos exportados são enviados e se eles contêm informações que você considera privadas ou sensíveis</li>
+</ul>
+<h2>Avisos sobre escala, salário e local de trabalho</h2>
+<h3>Escala de turnos</h3>
+<p>O app é uma ferramenta de planejamento pessoal. Ele não se conecta ao sistema oficial de escalas do seu empregador, a menos que uma versão futura informe expressamente o contrário. Confirme sempre sua escala oficial no sistema aprovado pelo seu local de trabalho, com a sua chefia ou pelo controle de ponto.</p>
+<h3>Estimativas de salário</h3>
+<p>Salário estimado, totais brutos, cálculos de horas extras, bônus e resumos são apenas estimativas informativas. Eles podem não refletir impostos, descontos, prêmios, adicionais de turno, regras de horas extras próprias do empregador, políticas de feriados, leis locais, correções da folha de pagamento ou cláusulas contratuais.</p>
+<h3>Escalas e lembretes</h3>
+<p>Escalas predefinidas e lembretes são ferramentas de conveniência. Eles podem ajudar você a lançar mais rápido turnos que se repetem, mas continua sendo sua responsabilidade conferir a exatidão de cada turno planejado, horário de lembrete e relatório exportado.</p>
+<h2>Assinaturas, períodos de teste e pagamentos</h2>
+<p>O Meus Turnos de Trabalho pode oferecer assinaturas com renovação automática, incluindo ofertas introdutórias ou testes grátis, quando você for elegível.</p>
+<ul>
+<li>Os pagamentos são processados pela Apple por meio da sua conta da App Store</li>
+<li>Não coletamos nem armazenamos os dados completos do seu cartão de pagamento</li>
+<li>A Apple fornece as informações de compra à RevenueCat para que o app possa validar as compras e verificar se o acesso está ativo, expirado, cancelado ou restaurado</li>
+<li>As assinaturas são renovadas automaticamente, a menos que sejam canceladas nos ajustes da sua conta da App Store antes da data de renovação</li>
+<li>Se você cancelar durante um período de teste ou de assinatura ativa, o acesso geralmente continua até o fim do período pago ou de teste em andamento, conforme as regras da Apple</li>
+</ul>
+<h2>Serviços de terceiros</h2>
+<p>O Meus Turnos de Trabalho usa sistemas fornecidos pela Apple e os seguintes prestadores de serviço para operar as assinaturas e entender o uso do app:</p>
+<ul>
+<li>StoreKit e App Store, para compras e assinaturas</li>
+<li>iCloud ou CloudKit, para sincronização, se ativada</li>
+<li>UserNotifications e AlarmKit, para alertas locais de turno</li>
+<li>EventKit, para adicionar turnos ao Calendário da Apple, se ativado</li>
+<li>AdServices, para atribuição do Apple Ads</li>
+<li>LocalAuthentication, para o bloqueio do app com Face ID, Touch ID ou código, se ativado</li>
+<li><a href="https://www.revenuecat.com/privacy-policy" target="_blank" rel="noopener noreferrer">RevenueCat</a>, para identificadores anônimos de clientes, validação de compras, status da assinatura, direitos de acesso, restauração e análises de assinaturas</li>
+<li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a>, para análises pseudonimizadas de uso do produto e de conversão; o app está configurado para enviar os eventos de análise ao servidor do Mixpanel nos Estados Unidos</li>
+<li>Diagnósticos e relatórios de falhas da Apple, se você optar por compartilhar diagnósticos com a Apple</li>
+</ul>
+<p>A RevenueCat e o Mixpanel atuam como prestadores de serviço que tratam informações para as finalidades descritas acima. O tratamento das informações por eles também é regido pelas respectivas políticas de privacidade e termos de serviço.</p>
+<h2>Por quanto tempo os dados são mantidos</h2>
+<p>O Meus Turnos de Trabalho pode manter os dados do app armazenados localmente e sincronizados pelo tempo necessário para oferecer o app, a menos que você exclua os dados, remova o app, desative os recursos relacionados ou apague os dados dos sistemas gerenciados pela Apple, quando for o caso. Alguns registros de assinaturas e compras são mantidos pela Apple de acordo com os sistemas e as políticas da Apple.</p>
+<p>Os registros pseudonimizados de análise e de assinaturas tratados pelo Mixpanel e pela RevenueCat são mantidos de acordo com a configuração dos nossos serviços, as necessidades contratuais, as obrigações legais e as práticas de retenção aplicáveis de cada prestador. Podemos manter esses registros pelo tempo razoavelmente necessário para operar as assinaturas, analisar o desempenho e a conversão do app, evitar fraudes, resolver questões de suporte e cumprir obrigações legais.</p>
+<h2>Suas escolhas e direitos</h2>
+<p>Você pode, conforme o caso:</p>
+<ul>
+<li>Ver ou alterar as configurações do app dentro do Meus Turnos de Trabalho</li>
+<li>Ativar ou desativar os lembretes nas configurações do app ou nos Ajustes do iPhone</li>
+<li>Ativar ou desativar a sincronização com o iCloud nas configurações do app</li>
+<li>Usar a opção de exclusão dentro do app para apagar os dados do app deste iPhone</li>
+<li>Apagar os dados locais do app removendo-o do seu aparelho</li>
+<li>Gerenciar ou cancelar assinaturas nos ajustes da App Store</li>
+<li>Controlar os dados do iCloud nos ajustes da conta Apple e do iCloud, conforme os sistemas da Apple</li>
+<li>Entrar em contato conosco para pedir acesso ou exclusão de informações pseudonimizadas de análise ou de assinatura; para atender ao pedido, podemos precisar do ID de usuário do app anônimo, e o atendimento pode ser limitado por registros que precisamos manter para fins legais, contábeis, de prevenção a fraudes ou de transações</li>
+</ul>
+<h2>Privacidade de crianças</h2>
+<p>O Meus Turnos de Trabalho não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças menores de 13 anos. Se você acredita que uma criança forneceu dados pessoais pelo Meus Turnos de Trabalho, entre em contato conosco e vamos analisar o caso.</p>
+<h2>Alterações nesta política</h2>
+<p>Podemos atualizar este documento de tempos em tempos. Quando isso acontecer, vamos atualizar a data de "Última atualização" acima. Se você continuar usando o Meus Turnos de Trabalho depois que as alterações entrarem em vigor, estará aceitando os termos atualizados.</p>
+<h2>Termos de Uso</h2>
+<p>Ao usar o Meus Turnos de Trabalho, você concorda em usar o app de forma lícita e responsável. Você concorda em não fazer uso indevido do app, não interferir no funcionamento dele e não tentar burlar as assinaturas, a lógica de compras, os controles de acesso, a sincronização com o iCloud, as notificações ou os recursos de segurança.</p>
+<p>O Meus Turnos de Trabalho é fornecido "no estado em que se encontra" e "conforme disponível", na máxima extensão permitida pela legislação aplicável. Não garantimos que o app estará sempre sem interrupções ou erros, disponível, correto ou adequado a todo local de trabalho, tipo de escala, regra de folha de pagamento, jurisdição, política do empregador ou necessidade pessoal.</p>
+<p>Na máxima extensão permitida pela lei, não nos responsabilizamos por danos indiretos, incidentais, especiais, consequenciais ou punitivos decorrentes do uso do app. Continua sendo sua responsabilidade confirmar sua escala oficial de trabalho, as políticas do local de trabalho, os detalhes da folha de pagamento, os lembretes, as exportações e qualquer decisão tomada com base nas informações mostradas no app.</p>
+<h2>Contato</h2>
+<p>Se tiver dúvidas sobre esta Política de Privacidade e Termos de Uso, entre em contato pelo canal de suporte indicado na página do Meus Turnos de Trabalho na App Store. Você também pode enviar um e-mail para <a class="text-link" href="mailto:hello@myshiftplanner.app">hello@myshiftplanner.app</a>.</p>

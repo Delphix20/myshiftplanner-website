@@ -1,0 +1,155 @@
+<p>In diesem Dokument erfahren Sie, wie Mein Schichtplan mit Ihren Daten umgeht, wie Abonnements und Zahlungen funktionieren und welche Bedingungen für die Nutzung der App gelten.</p>
+<p>Mein Schichtplan ist eine App zur Schicht- und Arbeitsplanung, mit der Sie Schichten, Arbeitsprofile, Rotationsvorlagen, Erinnerungen, Ihren voraussichtlichen Lohn sowie Monats- oder Jahresexporte für verschiedene Arbeitsorte und Branchen organisieren können. Mit der Nutzung von Mein Schichtplan erklären Sie sich mit den unten beschriebenen Verfahren einverstanden.</p>
+<p><strong>Wichtig:</strong> Mein Schichtplan ist ein Werkzeug für die persönliche Planung. Die App ist kein Arbeitgebersystem, kein Lohnabrechnungssystem, kein Zeiterfassungssystem, kein Personalverwaltungssystem, keine Rechts- oder Steuerberatung und kein Ersatz für offizielle Schichtpläne, Lohnunterlagen, Verträge oder fachliche Beratung.</p>
+<p><strong>Wichtiger Hinweis:</strong> Schichterinnerungen, Lohnschätzungen, Rotationsfunktionen und exportierte Berichte dienen ausschließlich Ihrer persönlichen Organisation. Sie bleiben selbst dafür verantwortlich, Ihren offiziellen Schichtplan, die Vorgaben Ihres Arbeitgebers, Ihre Lohnabrechnungen und die Zeiterfassung zu prüfen.</p>
+<p><strong>Lokal zuerst:</strong> Die App lädt Ihre Daten zuerst aus dem Speicher Ihres iPhones. Wenn die iCloud-Synchronisierung aktiviert ist, können ausgewählte App-Daten über die privaten iCloud-Dienste von Apple synchronisiert werden, die mit Ihrem Apple-Konto verknüpft sind.</p>
+<h2>Auslegung und Begriffsbestimmungen</h2>
+<h3>Begriffsbestimmungen</h3>
+<p>Im Sinne dieses Dokuments gilt:</p>
+<p><strong>Anwendung</strong> bezeichnet Mein Schichtplan.</p>
+<p><strong>Unternehmen</strong> bezeichnet Mein Schichtplan.</p>
+<p><strong>Land</strong> bezeichnet: Rumänien.</p>
+<p><strong>Gerät</strong> bezeichnet jedes Gerät, mit dem auf die Anwendung zugegriffen werden kann, zum Beispiel ein iPhone.</p>
+<p><strong>Personenbezogene Daten</strong> sind Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen.</p>
+<p><strong>Dienst</strong> bezeichnet die Anwendung.</p>
+<p><strong>Nutzungsdaten</strong> sind Daten, die bei der Nutzung des Dienstes oder zugehöriger technischer Systeme automatisch erhoben werden.</p>
+<p><strong>Sie</strong> bezeichnet die natürliche Person, die den Dienst nutzt.</p>
+<h2>Welche Daten Mein Schichtplan erhebt und speichert</h2>
+<h3>Daten, die Sie eingeben oder erstellen</h3>
+<p>Mein Schichtplan kann Informationen speichern, die Sie in der App angeben oder erzeugen, darunter:</p>
+<ul>
+<li>Ihren Vornamen, falls Sie ihn eingeben</li>
+<li>Ihre Rolle oder Berufsbezeichnung, falls Sie sie eingeben</li>
+<li>Angaben zu Arbeitsprofilen, darunter Profilname, Name des Arbeitsorts, Zeitzone, Schichtlänge und Standard-Beginnzeiten</li>
+<li>Schichteinträge, darunter Datum, Schichtart, Beginn, Ende, Dauer, Notizen zu Ort oder Bereich, Notizen, Markierungen, Prämien und das zugehörige Arbeitsprofil</li>
+<li>Lohneinstellungen, darunter Stundenlohn, Währung, Überstundenregeln, Einstellungen für unbezahlte Pausen, Zeitfenster für Wochenendzuschläge, Abrechnungszeitraum, vertragliche Wochenstunden und weitere Einstellungen für die Schätzung</li>
+<li>Ausgewählte Rotationsvorlagen und den Verlauf angewendeter Rotationen, soweit er zum Rückgängigmachen oder für Übersichten nötig ist</li>
+<li>Erinnerungseinstellungen, etwa ob Erinnerungen aktiviert sind und welche Vorlaufzeit Sie gewählt haben</li>
+<li>Ihre Einstellungen zur iCloud-Synchronisierung, zur biometrischen Sperre und zur Zeitanzeige sowie weitere App-Einstellungen</li>
+<li>Erstellte CSV- oder PDF-Exportdateien, bevor Sie sie teilen oder speichern</li>
+</ul>
+<h3>Mitteilungen, Erinnerungen und Wecker</h3>
+<p>Wenn Sie Erinnerungen an Ihre Schichten aktivieren und die nötige Systemberechtigung erteilen, kann Mein Schichtplan vor Ihren nächsten Schichten lokale iOS-Mitteilungen oder, auf unterstützten iOS-Versionen, AlarmKit-Wecker planen. Diese Erinnerungen werden auf Ihrem Gerät aus den in der App gespeicherten Schichtdaten erzeugt.</p>
+<ul>
+<li>Die Berechtigungen für Mitteilungen und Wecker werden von iOS verwaltet</li>
+<li>Sie können die Erinnerungen an Ihre Schichten in der App oder in den iPhone-Einstellungen ändern oder ausschalten</li>
+<li>Die App kann nicht garantieren, dass jede Mitteilung und jeder Wecker zugestellt wird, da dies von iOS-Einstellungen, Fokus-Modi, Berechtigungen, dem Zustand des Geräts und dem Verhalten der Apple-Systeme abhängen kann</li>
+</ul>
+<h3>Apple Kalender (optional)</h3>
+<p>Wenn Sie das Eintragen von Schichten in Apple Kalender einschalten und den Kalenderzugriff erlauben, legt Mein Schichtplan auf Ihrem Gerät einen eigenen Kalender an und trägt Ihre kommenden Arbeitsschichten dort als Termine ein. Jeder Termin kann die Schichtart, den Namen des Arbeitsorts, Beginn und Ende, Angaben zu Ort oder Bereich, Ihre Notizen zur Schicht und einen Link enthalten, der die Schicht in der App öffnet. Wenn Sie Schichten ändern oder löschen, aktualisiert oder entfernt die App diese Termine.</p>
+<ul>
+<li>Die Kalendertermine werden auf Ihrem Gerät über das EventKit-Framework von Apple erstellt und nicht an uns, RevenueCat oder Mixpanel gesendet</li>
+<li>Die App liest und ändert nur Termine in dem Kalender, den sie für Ihre Schichten angelegt hat</li>
+<li>Wenn Ihre Kalender über iCloud oder ein anderes Kalenderkonto synchronisiert werden, verarbeitet der jeweilige Kalenderdienst diese Termine</li>
+<li>Sie können die Funktion jederzeit ausschalten und dabei entscheiden, ob der Kalender erhalten bleibt oder entfernt wird; den Kalenderzugriff können Sie in den iPhone-Einstellungen ändern</li>
+</ul>
+<h3>Biometrische Sperre</h3>
+<p>Wenn Sie die App-Sperre aktivieren, kann Mein Schichtplan die lokale Authentifizierung von Apple mit Face ID, Touch ID oder dem Gerätecode nutzen, um den Zugang zur App zu schützen. Die App erhält und speichert keine biometrischen Daten.</p>
+<h3>Nutzungs- und technische Daten</h3>
+<p>Mein Schichtplan nutzt Mixpanel für eine begrenzte Produktanalyse. Analyseereignisse werden einer zufälligen, pseudonymen App-Nutzer-ID zugeordnet, die von RevenueCat erzeugt wird. Diese Kennung ist weder Ihre Apple-ID noch Ihr Name, Ihre E-Mail-Adresse oder eine Werbe-ID.</p>
+<ul>
+<li>App-Version, Build-Nummer, Umgebung, gewählte App-Sprache, Gebietsschema sowie begrenzte Geräte- oder Betriebssysteminformationen, die das Analyse-SDK liefert</li>
+<li>Interaktionsereignisse, etwa das Öffnen der App, Fortschritte beim Onboarding, das Anzeigen oder Schließen der Abo-Seite (Paywall), das Starten oder Beenden einer begrenzten Vorschau, die Auswahl eines Tarifs, das Hinzufügen oder Ändern einer Schicht, das Anwenden einer Rotation, das Hinzufügen eines Arbeitsprofils, das Erstellen oder Teilen eines Exports, ein Sprachwechsel oder das Aufrufen der Bewertungsabfrage des Systems</li>
+<li>Begrenzte Ereigniseigenschaften, etwa Onboarding-Schritt, allgemeine Schichtart, Anzahl der Profile, Länge des Rotationsmusters, Exportformat und -zeitraum, Zugangsstufe des Abos, Variante der Abo-Seite, gewählter Tarif, Produktkennung, Ergebnis eines Kaufs oder einer Wiederherstellung sowie der Bereich der App, in dem eine Aktion begonnen hat</li>
+</ul>
+<p>Wir senden weder Ihren Namen noch Ihre Rolle, Namen von Arbeitsorten oder Profilen, Datum oder Uhrzeit Ihrer Schichten, Stundenlöhne oder berechnete Lohnbeträge, Ortsangaben, Notizen, Markierungen, Inhalte erstellter CSV- oder PDF-Dateien oder Planerdaten aus iCloud an Mixpanel. Die automatische Ereigniserfassung und die IP-basierte Standortbestimmung sind in der Mixpanel-Konfiguration der App deaktiviert. Wir nutzen Mixpanel weder für Werbung noch, um Sie über Apps oder Websites anderer Unternehmen hinweg zu verfolgen.</p>
+<h3>Apple-Ads-Attribution</h3>
+<p>Um zu erkennen, ob eine Installation auf eine Kampagne in Apple Ads (Apple Search Ads) zurückgeht, nutzt die App bei regulären Installationen aus dem App Store das AdServices-Framework von Apple. AdServices erzeugt auf Ihrem Gerät ein Attributionstoken, für das keine Erlaubnis nach App Tracking Transparency nötig ist und das Ihre Werbe-ID nicht enthält. Die App sendet dieses Token an den Attributionsdienst von Apple; auch RevenueCat kann es verwenden, um dasselbe Attributionsergebnis abzurufen.</p>
+<p>Meldet Apple, dass die Installation auf eine Apple-Ads-Kampagne zurückgeht, kann das Ergebnis Kennungen für Kampagne, Anzeigengruppe, Keyword und Anzeige enthalten. Diese Kampagnenwerte können auf Ihrem Gerät gespeichert und in Mixpanel und RevenueCat der pseudonymen App-Nutzer-ID zugeordnet werden, damit wir messen können, welche Kampagnen zu App-Nutzung und Abonnements führen. Das Token selbst speichern wir nicht, und die Attribution wird nicht genutzt, um Sie über Apps oder Websites anderer Unternehmen hinweg zu verfolgen.</p>
+<h3>App-Store-Land</h3>
+<p>Die App liest über das StoreKit-Framework von Apple das Land bzw. die Region Ihres App-Store-Kontos (die App-Store-Storefront) aus. Damit wird der regionale Zugang festgelegt, zum Beispiel kostenloser Vollzugriff in Ländern, in denen App-Store-Abonnements nicht verfügbar sind oder in denen wir die App kostenlos anbieten (derzeit Russland und die Ukraine). Das Storefront-Land wird auf Ihrem Gerät gespeichert; in der Analyse werden nur die daraus folgende Zugangsstufe, etwa Abonnement, Testzeitraum oder regionaler kostenloser Zugang, und die Anzeige eines regionalen Begrüßungsbildschirms erfasst.</p>
+<h3>Abonnement- und Kaufdaten</h3>
+<p>Mein Schichtplan nutzt RevenueCat, um den Abozugang und Informationen über den Lebenszyklus von Käufen zu verwalten. RevenueCat kann Folgendes verarbeiten:</p>
+<ul>
+<li>Eine zufällig erzeugte, anonyme App-Nutzer-ID</li>
+<li>App-Store-Belege oder Transaktionsinformationen, Produktkennungen, Kauf- und Verlängerungsdatum, Status des Testzeitraums, Abostatus, Ablaufinformationen und Berechtigungsstatus</li>
+<li>Begrenzte Geräte- und technische Informationen, die für die Bereitstellung und Absicherung des Abodienstes nötig sind</li>
+</ul>
+<p>Diese Informationen werden verwendet, um verfügbare Tarife anzuzeigen, Käufe abzuwickeln und zu prüfen, den Premium-Zugang festzustellen, Käufe wiederherzustellen, bestehende Abonnements zu übertragen, Betrug zu verhindern, Abo-Analysen bereitzustellen und beim Abo-Support zu helfen. Wir geben RevenueCat weder Ihren Namen noch Ihre E-Mail-Adresse, Apple-ID, Ihren Arbeitskalender, Angaben zum Arbeitsort, Lohneinstellungen, Notizen oder exportierte Dateien.</p>
+<p>Die anonyme App-Nutzer-ID von RevenueCat dient in Mixpanel auch als eindeutige Kennung (Distinct ID), damit Nutzungsereignisse zusammen mit dem anonymen Abostatus und den Abschlüssen ausgewertet werden können. Allein anhand dieser Kennung können wir Ihre tatsächliche Identität nicht feststellen.</p>
+<h2>Wie Mein Schichtplan Ihre Daten verwendet</h2>
+<p>Mein Schichtplan kann gespeicherte oder freigegebene Daten verwenden, um:</p>
+<ul>
+<li>Ihren Schichtkalender zu erstellen, anzuzeigen und zu verwalten</li>
+<li>mehrere Arbeitsprofile und Arbeitsorte zu unterstützen</li>
+<li>Rotationsvorlagen anzuwenden und Übersichten zu Rotationen anzuzeigen</li>
+<li>voraussichtliche Stunden, Überstunden, Bruttolohn sowie Wochen-, Monats- und Jahresübersichten zu berechnen</li>
+<li>lokale Erinnerungen vor Ihren nächsten Schichten zu planen</li>
+<li>Ihre Schichten in einen eigenen Kalender in Apple Kalender einzutragen, wenn Sie dies einschalten</li>
+<li>CSV- und PDF-Berichte zu erstellen</li>
+<li>Ihre App-Daten über iCloud wiederherzustellen oder zu synchronisieren, falls aktiviert</li>
+<li>Abonnements bereitzustellen, Käufe wiederherzustellen und Zugriffsrechte durchzusetzen, einschließlich des regionalen kostenlosen Zugangs anhand Ihres App-Store-Landes</li>
+<li>zu messen, welche Apple-Ads-Kampagnen zu Installationen, App-Nutzung und Abonnements führen</li>
+<li>den Abschluss des Onboardings, die Nutzung von Funktionen, die Wirkung der Abo-Seite, Käufe und die Nutzung der App insgesamt zu verstehen, um die App zu verbessern</li>
+<li>die Zuverlässigkeit und Stabilität der App zu sichern und Diagnosen für den Support zu ermöglichen</li>
+</ul>
+<h2>Speicherung, Synchronisierung und iCloud</h2>
+<p>Mein Schichtplan speichert die wesentlichen App-Daten lokal auf Ihrem Gerät. Wenn die iCloud-Synchronisierung aktiviert ist, kann die App CloudKit bzw. iCloud von Apple nutzen, um ausgewählte App-Daten und Einstellungen zwischen den Geräten zu synchronisieren, die mit Ihrem Apple-Konto verknüpft sind.</p>
+<ul>
+<li>Schichteinträge, Arbeitsprofile, Lohneinstellungen, Erinnerungseinstellungen und App-Einstellungen können über die privaten iCloud-Dienste von Apple synchronisiert werden</li>
+<li>Die iCloud-Synchronisierung ist an Ihr Apple-Konto und kompatible Geräte gebunden</li>
+<li>Sie können die iCloud-Synchronisierung in den App-Einstellungen deaktivieren</li>
+<li>Wir betreiben derzeit keinen eigenen Backend-Server für Ihren Arbeitskalender oder den Verlauf Ihrer Arbeitsprofile, sofern in der App nicht ausdrücklich etwas anderes angegeben ist</li>
+</ul>
+<h2>Exporte und Teilen</h2>
+<p>Mein Schichtplan kann aus Ihren Schicht-, Profil-, Lohn- und Übersichtsdaten CSV- und PDF-Berichte erstellen. Die Exportdateien werden erstellt, damit Sie sie mit den Teilen-Funktionen von iOS ansehen, speichern oder weitergeben können.</p>
+<ul>
+<li>Exportierte Dateien können Namen von Arbeitsorten, Datum, Art und Uhrzeit der Schichten, Stunden, Lohnschätzungen, Angaben zu Ort oder Bereich, Notizen und Summen enthalten</li>
+<li>Sobald Sie eine exportierte Datei teilen, speichern, per E-Mail versenden, hochladen oder weitergeben, kann sie von den Apps oder Diensten verarbeitet werden, die Sie dafür wählen</li>
+<li>Sie entscheiden selbst und sind dafür verantwortlich, wohin exportierte Dateien gesendet werden und ob sie Informationen enthalten, die Sie als privat oder sensibel betrachten</li>
+</ul>
+<h2>Haftungshinweise zu Schichtplan, Lohn und Arbeitsplatz</h2>
+<h3>Schichtplan</h3>
+<p>Die App ist ein persönlicher Planer. Sie ist nicht mit dem offiziellen Schichtplansystem Ihres Arbeitgebers verbunden, es sei denn, eine künftige Version gibt ausdrücklich etwas anderes an. Prüfen Sie Ihren offiziellen Schichtplan immer über das von Ihrem Arbeitgeber vorgesehene System, bei Ihrer Leitung oder über die Zeiterfassung.</p>
+<h3>Lohnschätzungen</h3>
+<p>Voraussichtlicher Lohn, Bruttosummen, Überstundenberechnungen, Prämien und Übersichten sind reine Schätzwerte zur Information. Sie berücksichtigen möglicherweise keine Steuern, Abzüge, Zulagen, Schichtzuschläge, arbeitgeberspezifischen Überstundenregeln, Feiertagsregelungen, örtlichen Gesetze, Korrekturen der Lohnabrechnung oder vertraglichen Bedingungen.</p>
+<h3>Rotationen und Erinnerungen</h3>
+<p>Rotationsvorlagen und Erinnerungen sind praktische Hilfsmittel. Sie helfen Ihnen, wiederkehrende Schichten schneller einzutragen, doch Sie bleiben dafür verantwortlich, jede geplante Schicht, jede Erinnerungszeit und jeden exportierten Bericht auf Richtigkeit zu prüfen.</p>
+<h2>Abonnements, Testzeiträume und Zahlungen</h2>
+<p>Mein Schichtplan kann automatisch verlängerbare Abonnements anbieten, bei Berechtigung auch mit Einführungsangeboten oder kostenlosen Testzeiträumen.</p>
+<ul>
+<li>Zahlungen werden von Apple über Ihr App-Store-Konto abgewickelt</li>
+<li>Wir erheben oder speichern keine vollständigen Zahlungskartendaten</li>
+<li>Apple stellt RevenueCat Kaufinformationen bereit, damit die App Käufe prüfen und feststellen kann, ob der Zugang aktiv, abgelaufen, gekündigt oder wiederhergestellt ist</li>
+<li>Abonnements verlängern sich automatisch, sofern sie nicht vor dem Verlängerungsdatum in den Einstellungen Ihres App-Store-Kontos gekündigt werden</li>
+<li>Wenn Sie während eines Testzeitraums oder eines laufenden Abonnements kündigen, bleibt der Zugang in der Regel bis zum Ende des aktuellen bezahlten Zeitraums oder Testzeitraums bestehen, vorbehaltlich der Regeln von Apple</li>
+</ul>
+<h2>Dienste von Drittanbietern</h2>
+<p>Mein Schichtplan nutzt von Apple bereitgestellte Systeme und die folgenden Dienstleister, um Abonnements bereitzustellen und die Nutzung der App zu verstehen:</p>
+<ul>
+<li>StoreKit und den App Store für Käufe und Abonnements</li>
+<li>iCloud bzw. CloudKit für die Synchronisierung, falls aktiviert</li>
+<li>UserNotifications und AlarmKit für lokale Erinnerungen an Schichten</li>
+<li>EventKit für das Eintragen von Schichten in Apple Kalender, falls aktiviert</li>
+<li>AdServices für die Apple-Ads-Attribution</li>
+<li>LocalAuthentication für die App-Sperre mit Face ID, Touch ID oder Code, falls aktiviert</li>
+<li><a href="https://www.revenuecat.com/privacy-policy" target="_blank" rel="noopener noreferrer">RevenueCat</a> für anonyme Kundenkennungen, Kaufprüfung, Abostatus, Berechtigungen, Wiederherstellung und Abo-Analysen</li>
+<li><a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Mixpanel</a> für pseudonyme Analysen zu Produktnutzung und Abschlüssen; die App sendet Analyseereignisse an den US-Endpunkt von Mixpanel</li>
+<li>Diagnose- und Absturzberichte von Apple, wenn Sie die Weitergabe von Diagnosedaten an Apple erlauben</li>
+</ul>
+<p>RevenueCat und Mixpanel verarbeiten Informationen als Dienstleister für die oben beschriebenen Zwecke. Für ihren Umgang mit Informationen gelten zusätzlich ihre jeweiligen Datenschutzerklärungen und Nutzungsbedingungen.</p>
+<h2>Speicherdauer</h2>
+<p>Mein Schichtplan kann Ihre lokal gespeicherten und synchronisierten App-Daten so lange aufbewahren, wie sie für die Nutzung der App benötigt werden, es sei denn, Sie löschen die Daten, entfernen die App, deaktivieren die betreffenden Funktionen oder entfernen Daten gegebenenfalls aus von Apple verwalteten Systemen. Einige Abo- und Kaufdaten werden von Apple nach den eigenen Systemen und Richtlinien von Apple verwaltet.</p>
+<p>Pseudonyme Analyse- und Abodaten, die Mixpanel und RevenueCat verarbeiten, werden entsprechend unserer Dienstkonfiguration, vertraglichen Erfordernissen, gesetzlichen Pflichten und den jeweiligen Aufbewahrungsregeln der Anbieter gespeichert. Wir können diese Daten so lange aufbewahren, wie es vernünftigerweise nötig ist, um Abonnements zu betreiben, App-Leistung und Abschlüsse auszuwerten, Betrug zu verhindern, Supportanfragen zu klären und gesetzliche Pflichten zu erfüllen.</p>
+<h2>Ihre Wahlmöglichkeiten und Rechte</h2>
+<p>Sie können unter Umständen:</p>
+<ul>
+<li>App-Einstellungen in Mein Schichtplan ansehen oder ändern</li>
+<li>Erinnerungen in den App-Einstellungen oder in den iPhone-Einstellungen ein- oder ausschalten</li>
+<li>die iCloud-Synchronisierung in den App-Einstellungen ein- oder ausschalten</li>
+<li>mit der Löschfunktion in der App die App-Daten von diesem iPhone entfernen</li>
+<li>lokale App-Daten löschen, indem Sie die App von Ihrem Gerät entfernen</li>
+<li>Abonnements in den App-Store-Einstellungen verwalten oder kündigen</li>
+<li>iCloud-Daten über Ihr Apple-Konto und die iCloud-Einstellungen verwalten, im Rahmen der Systeme von Apple</li>
+<li>uns kontaktieren, um Auskunft über pseudonyme Analyse- oder Abodaten oder deren Löschung zu verlangen; dafür kann die anonyme App-Nutzer-ID nötig sein, und die Erfüllung kann durch Daten eingeschränkt sein, die wir aus rechtlichen oder buchhalterischen Gründen, zur Betrugsprävention oder für Transaktionen aufbewahren müssen</li>
+</ul>
+<h2>Datenschutz bei Kindern</h2>
+<p>Mein Schichtplan richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Wenn Sie annehmen, dass ein Kind über Mein Schichtplan personenbezogene Daten angegeben hat, kontaktieren Sie uns, und wir prüfen den Fall.</p>
+<h2>Änderungen dieses Dokuments</h2>
+<p>Wir können dieses Dokument von Zeit zu Zeit aktualisieren. In diesem Fall passen wir oben das Datum „Zuletzt aktualisiert“ an. Wenn Sie Mein Schichtplan nach Inkrafttreten der Änderungen weiter nutzen, akzeptieren Sie die aktualisierten Bedingungen.</p>
+<h2>Nutzungsbedingungen</h2>
+<p>Mit der Nutzung von Mein Schichtplan verpflichten Sie sich, die App rechtmäßig und verantwortungsvoll zu nutzen. Sie verpflichten sich, die App nicht zu missbrauchen, ihren Betrieb nicht zu stören und nicht zu versuchen, Abonnements, die Kauflogik, Zugriffskontrollen, die iCloud-Synchronisierung, Mitteilungen oder Sicherheitsfunktionen zu umgehen.</p>
+<p>Mein Schichtplan wird, soweit nach geltendem Recht zulässig, „wie besehen“ und „wie verfügbar“ bereitgestellt. Wir übernehmen keine Gewähr dafür, dass die App jederzeit unterbrechungsfrei, fehlerfrei, verfügbar, genau oder für jeden Arbeitsplatz, jedes Schichtmodell, jede Abrechnungsregel, jede Rechtsordnung, jede Arbeitgeberrichtlinie oder jeden persönlichen Bedarf geeignet ist.</p>
+<p>Soweit gesetzlich zulässig, haften wir nicht für mittelbare Schäden, Neben- oder Folgeschäden, besondere Schäden oder Strafschadensersatz, die aus der Nutzung der App entstehen. Sie bleiben dafür verantwortlich, Ihren offiziellen Schichtplan, die Vorgaben am Arbeitsplatz, Abrechnungsdetails, Erinnerungen und Exporte zu prüfen, und tragen die Verantwortung für alle Entscheidungen, die Sie auf Grundlage der in der App angezeigten Informationen treffen.</p>
+<h2>Kontakt</h2>
+<p>Bei Fragen zu dieser Datenschutzerklärung und diesen Nutzungsbedingungen wenden Sie sich bitte an den Support-Kontakt, der auf der App-Store-Seite von Mein Schichtplan angegeben ist. Sie können uns auch eine E-Mail an <a class="text-link" href="mailto:hello@myshiftplanner.app">hello@myshiftplanner.app</a> senden.</p>

@@ -1,0 +1,102 @@
+{
+  "labels": {
+    "home": "Accueil",
+    "features": "Fonctions",
+    "guides": "Guides",
+    "support": "Assistance",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "discounts": "Réductions",
+    "about": "À propos",
+    "nurse_planner": "Planning Infirmier",
+    "work_planner": "Planning de Travail",
+    "all_planners": "Tous les plannings",
+    "all_guides": "Tous les guides",
+    "nurse_support": "Assistance Planning Infirmier",
+    "work_support": "Assistance Planning de Travail",
+    "nurse_privacy": "Confidentialité Planning Infirmier",
+    "work_privacy": "Confidentialité Planning de Travail",
+    "nav_aria": "Navigation principale",
+    "footer_aria": "Pied de page",
+    "breadcrumb_aria": "Fil d'Ariane",
+    "open_menu": "Ouvrir le menu",
+    "app_icon_alt": "Icône de l'application {name}",
+    "site_icon_alt": "Icône de My Shift Planner"
+  },
+  "taglines": {
+    "nurse": "Planning et suivi du salaire pour les infirmiers",
+    "work": "Planning, heures et paie pour le travail posté",
+    "site": "Planning privé pour le travail posté"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité et conditions de {name}",
+    "description": "Comment {name} traite vos données : stockage sur l'appareil, iCloud facultatif, statistiques, abonnements et conditions d'utilisation.",
+    "h1": "Politique de confidentialité et conditions d'utilisation",
+    "last_updated": "Dernière mise à jour :",
+    "nurse_date": "15 octobre 2026",
+    "work_date": "16 octobre 2026",
+    "translation_note": "Ceci est une traduction ; seule la version anglaise fait foi."
+  },
+  "work_support": {
+    "title": "Mon Planning de Travail : assistance et FAQ",
+    "description": "Réponses sur les postes, roulements, profils de travail, estimations de paie, rappels, exports, synchronisation iCloud et abonnements de l'application.",
+    "h1": "Questions fréquentes",
+    "intro": "Des réponses rapides sur les postes, les roulements, les profils de travail, l'estimation de la paie, les rappels, les exports, les abonnements et la confidentialité dans Mon Planning de Travail.",
+    "faq": [
+      ["À quoi sert Mon Planning de Travail ?", "C'est une application de planning personnel pour celles et ceux dont les horaires changent. Elle réunit vos postes, roulements, rappels, profils de travail, heures et paie estimée dans un seul calendrier, avec des exports mensuels et annuels."],
+      ["À qui s'adresse l'application ?", "Aux personnes en horaires variables dans le commerce, l'hôtellerie-restauration, l'industrie, la logistique, la sécurité, les transports, le service public et d'autres métiers où l'on travaille de jour, de soir ou de nuit selon les semaines. Si vous travaillez comme infirmier ou dans la santé, Mon Planning Infirmier est conçu pour vous."],
+      ["Puis-je gérer plusieurs emplois ou lieux de travail ?", "Oui. Vous pouvez créer jusqu'à 10 profils de travail, un par emploi, site ou contrat, et voir tous vos postes dans un seul calendrier."],
+      ["Quels types de postes puis-je suivre ?", "Jour, soir, nuit, astreinte, veille, heures supplémentaires, poste coupé, double poste, formation, réunion, congés payés, arrêt maladie, congé sans solde et poste annulé."],
+      ["Puis-je appliquer des roulements qui se répètent ?", "Oui. Des roulements prédéfinis comme 5/2, 4/3, 3/4, 4/4 (4 jours travaillés, 4 jours de repos), 2-2-3, DuPont et 6/2, ainsi que le travail le week-end uniquement ou un week-end sur deux, remplissent les semaines suivantes à partir d'une date de début. Vous pouvez aussi créer votre propre cycle hebdomadaire, puis modifier n'importe quel jour."],
+      ["Puis-je ajouter rapidement le même poste sur plusieurs jours ?", "Oui. L'ajout rapide sur plusieurs jours vous permet de définir un poste une fois et de le placer sur plusieurs dates en une seule fois."],
+      ["L'application calcule-t-elle la paie ?", "Elle estime votre paie à partir des réglages que vous saisissez : taux horaire, majorations, majoration du week-end, règles d'heures supplémentaires, pauses non payées et primes, avec des totaux par semaine, par mois et par an. Ce sont des estimations pour vous organiser, pas des calculs de paie officiels."],
+      ["Comment fonctionnent les rappels de poste ?", "Activez les rappels et autorisez les notifications sur votre iPhone. L'application programme alors des rappels locaux avant vos prochains postes, avec le délai que vous choisissez."],
+      ["Faut-il créer un compte ?", "Non. L'application fonctionne sur votre iPhone ou iPad sans compte : votre planning s'ouvre rapidement et vos horaires restent sur votre appareil."],
+      ["L'application se synchronise-t-elle avec iCloud ?", "Oui, si vous activez la synchronisation iCloud. Les données de votre planning se synchronisent alors en privé, via votre propre compte Apple, sur vos autres appareils compatibles."],
+      ["Puis-je voir mes postes dans l'app Calendrier d'Apple ?", "Oui, si vous activez l'option. L'application crée son propre calendrier dans l'app Calendrier et y tient vos prochains postes à jour. Vous pouvez la désactiver à tout moment."],
+      ["Puis-je exporter mes postes ?", "Oui. L'application crée des rapports CSV et PDF pour un mois ou une année, que vous pouvez enregistrer, imprimer ou partager."],
+      ["Les exports et les récapitulatifs de paie sont-ils des documents officiels ?", "Non. Ils servent à votre organisation et à votre suivi personnels. Vérifiez toujours les plannings officiels, les fiches de paie et les relevés de votre employeur dans ses propres outils."],
+      ["Que se passe-t-il si je change de fuseau horaire ?", "Chaque profil de travail garde son propre fuseau horaire : vos postes restent calés sur les horaires saisis pour ce lieu de travail."],
+      ["Comment fonctionnent les abonnements ?", "L'application est gratuite au téléchargement, et Premium est un abonnement mensuel ou annuel avec 7 jours d'essai gratuit. Apple gère la facturation, les renouvellements et la résiliation via votre compte App Store, et vous pouvez restaurer vos achats dans l'application."],
+      ["Comment contacter l'assistance ?", "Écrivez à hello@myshiftplanner.app en indiquant votre question, une courte description du problème et, si possible, une capture d'écran."]
+    ]
+  },
+  "work_contact": {
+    "title": "Contacter Mon Planning de Travail",
+    "description": "Contactez Mon Planning de Travail pour l'assistance, les questions sur l'app, les remises employeur ou les partenariats : hello@myshiftplanner.app.",
+    "eyebrow": "Contact",
+    "h1": "Nous contacter",
+    "intro": "Pour l'assistance, les questions sur les fonctions, les demandes de remise pour votre entreprise ou les partenariats, écrivez à l'adresse ci-dessous.",
+    "email_title": "E-mail",
+    "email_text": "Contact principal pour l'assistance, les questions sur l'application et les demandes des employeurs.",
+    "store_title": "Fiche App Store",
+    "store_text": "Découvrez l'application, ses captures d'écran et le détail des abonnements sur l'App Store.",
+    "store_link": "Ouvrir l'App Store"
+  },
+  "app_guides": {
+    "nurse": {
+      "title": "Guides pour les infirmiers | Mon Planning Infirmier",
+      "description": "Guides et outils gratuits pour infirmiers : comparer les applis de planning, organiser gardes de 12 h et nuits, vérifier ses heures et estimer son salaire.",
+      "eyebrow": "Guides pour les infirmiers",
+      "h1": "Guides pour les plannings infirmiers",
+      "intro": "Comparez les applications de planning infirmier, organisez vos gardes de 12 h de jour comme de nuit et estimez votre salaire avec des outils gratuits. Le planning et la fiche de paie de votre employeur restent la référence.",
+      "all_guides_text": "Vous cherchez autre chose ? Voir tous les guides et outils.",
+      "cta_kicker": "Prêt à créer votre planning ?",
+      "cta_title": "Planifiez vos gardes avec Mon Planning Infirmier",
+      "cta_text": "Gardes, roulements, heures et salaire estimé pour les infirmiers, dans un calendrier privé sur iPhone et iPad.",
+      "cta_button": "Voir l'application"
+    },
+    "work": {
+      "title": "Guides du travail posté | Mon Planning de Travail",
+      "description": "Guides et outils gratuits pour le travail posté : roulements 2-2-3 et 4/4, postes de nuit, plusieurs emplois et un calculateur de paie gratuit.",
+      "eyebrow": "Guides du travail posté",
+      "h1": "Guides pour les horaires du travail posté",
+      "intro": "Découvrez comment fonctionnent les roulements courants, gérez plusieurs emplois sur un même mois et utilisez des outils gratuits pour prévisualiser un planning ou estimer votre paie. Le planning et la fiche de paie de votre employeur restent la référence.",
+      "all_guides_text": "Vous cherchez autre chose ? Voir tous les guides et outils.",
+      "cta_kicker": "Prêt à créer votre planning ?",
+      "cta_title": "Planifiez vos horaires avec Mon Planning de Travail",
+      "cta_text": "Postes, roulements, heures et paie estimée pour tout travail posté, dans un calendrier privé sur iPhone et iPad.",
+      "cta_button": "Voir l'application"
+    }
+  }
+}

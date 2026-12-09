@@ -1,0 +1,102 @@
+{
+  "labels": {
+    "home": "Home",
+    "features": "Features",
+    "guides": "Guides",
+    "support": "Support",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "discounts": "Discounts",
+    "about": "About",
+    "nurse_planner": "Nurse Planner",
+    "work_planner": "Work Planner",
+    "all_planners": "All planners",
+    "all_guides": "All guides",
+    "nurse_support": "Nurse app support",
+    "work_support": "Work app support",
+    "nurse_privacy": "Nurse app privacy",
+    "work_privacy": "Work app privacy",
+    "nav_aria": "Primary",
+    "footer_aria": "Footer",
+    "breadcrumb_aria": "Breadcrumb",
+    "open_menu": "Open menu",
+    "app_icon_alt": "{name} app icon",
+    "site_icon_alt": "My Shift Planner icon"
+  },
+  "taglines": {
+    "nurse": "Shift calendar and pay tracker for nurses",
+    "work": "Shift calendar and pay tracker for work schedules",
+    "site": "Private schedule planning for real shift work"
+  },
+  "privacy": {
+    "title": "{name} Privacy Policy and Terms",
+    "description": "How {name} handles your data: what stays on your device, optional iCloud sync, analytics, subscriptions and the terms of use.",
+    "h1": "Privacy Policy and Terms",
+    "last_updated": "Last updated:",
+    "nurse_date": "October 15, 2026",
+    "work_date": "October 16, 2026",
+    "translation_note": ""
+  },
+  "work_support": {
+    "title": "My Work Shift Planner Support & FAQ",
+    "description": "Answers about shifts, rotations, work profiles, pay estimates, reminders, exports, iCloud sync and subscriptions in My Work Shift Planner.",
+    "h1": "Frequently Asked Questions",
+    "intro": "Quick answers about shifts, rotations, work profiles, pay estimates, reminders, exports, subscriptions and privacy in My Work Shift Planner.",
+    "faq": [
+      ["What is My Work Shift Planner for?", "It is a personal shift planning app for people whose work schedule changes. It keeps your shifts, rotations, reminders, work profiles, hours and estimated pay in one calendar, with monthly and yearly exports."],
+      ["Who is the app designed for?", "Shift workers in retail, hospitality, manufacturing, logistics, security, transport, public services and other jobs with changing days, evenings or nights. If you work in nursing or healthcare, My Nurse Shift Planner is made for that."],
+      ["Can I manage more than one job or workplace?", "Yes. You can create up to 10 work profiles, one for each job, site or contract, and see all your shifts in one calendar."],
+      ["What shift types can I track?", "Day, evening, night, on-call, standby, overtime, split, double, training, meeting, vacation or PTO, sick, unpaid leave and cancelled shifts."],
+      ["Can I apply repeating rotations?", "Yes. Rotation presets such as 5/2, 4/3, 3/4, 4-on/4-off, 2-2-3, DuPont and 6/2, weekend-only and alternating weekends fill future weeks from a start date. You can also build your own weekly pattern and still change single days afterwards."],
+      ["Can I add the same shift on several days quickly?", "Yes. Quick multi-day adding lets you set up a shift once and place it on several dates in one go."],
+      ["Does the app calculate pay?", "It estimates your pay from the settings you enter, such as hourly rate, differentials, weekend pay, overtime rules, unpaid breaks and bonuses, with weekly, monthly and yearly totals. These are estimates for planning, not official payroll calculations."],
+      ["How do shift reminders work?", "Turn on reminders and allow notifications on your iPhone. The app then schedules local reminders before upcoming shifts, at the lead time you choose."],
+      ["Do I need an account?", "No. The app works on your iPhone or iPad without an account, so your planner opens quickly and your schedule stays on your device."],
+      ["Does the app sync with iCloud?", "Yes, if you turn on iCloud sync. Your planner data then syncs privately through your own Apple account to your other compatible devices."],
+      ["Can I see my shifts in Apple Calendar?", "Yes, if you turn it on. The app creates its own calendar in Apple Calendar and keeps your upcoming shifts there up to date. You can turn it off at any time."],
+      ["Can I export my shifts?", "Yes. The app creates CSV and PDF reports for a month or a year, which you can save, print or share."],
+      ["Are exports and pay summaries official records?", "No. They are for personal planning and review. Always check official schedules, payslips and workplace records through your employer's systems."],
+      ["What happens if I travel to a different time zone?", "Each work profile keeps its own time zone, so your shifts stay tied to the times you entered for that workplace."],
+      ["How do subscriptions work?", "The app is free to download, and Premium is a monthly or yearly subscription with a 7-day free trial. Apple handles billing, renewals and cancellation through your App Store account, and you can restore purchases inside the app."],
+      ["How can I contact support?", "Email hello@myshiftplanner.app with your question, a short description of the problem and, if possible, a screenshot."]
+    ]
+  },
+  "work_contact": {
+    "title": "Contact My Work Shift Planner",
+    "description": "Contact My Work Shift Planner for support, product questions, workplace discounts or partnerships. Email hello@myshiftplanner.app.",
+    "eyebrow": "Contact",
+    "h1": "Get in touch",
+    "intro": "For product support, feature questions, workplace discount requests or partnerships, use the email below.",
+    "email_title": "Email",
+    "email_text": "Main contact for support, product questions and workplace requests.",
+    "store_title": "App Store listing",
+    "store_text": "See the app, its screenshots and subscription details on the App Store.",
+    "store_link": "Open App Store"
+  },
+  "app_guides": {
+    "nurse": {
+      "title": "Guides for Nurses | My Nurse Shift Planner",
+      "description": "Guides and free tools for nurses: compare shift apps, plan 12-hour shifts and nights, check weekly hours and estimate your pay.",
+      "eyebrow": "Guides for nurses",
+      "h1": "Guides for nurse schedules",
+      "intro": "Compare nurse shift apps, plan 12-hour days and nights and estimate your pay with free tools. Your employer's roster and payroll stay the official source.",
+      "all_guides_text": "Looking for something else? See all guides and tools.",
+      "cta_kicker": "Ready to build your calendar?",
+      "cta_title": "Plan your shifts with My Nurse Shift Planner",
+      "cta_text": "Shifts, rotations, hours and estimated pay for nurses in one private calendar on iPhone and iPad.",
+      "cta_button": "See the app"
+    },
+    "work": {
+      "title": "Shift Work Guides | My Work Shift Planner",
+      "description": "Guides and free tools for shift work: how 2-2-3 and 4-on/4-off rotations work, night shifts, several jobs and a free pay calculator.",
+      "eyebrow": "Guides for shift work",
+      "h1": "Guides for shift work schedules",
+      "intro": "Learn how common rotations work, keep several jobs in one month and use free tools to preview a schedule or estimate your pay. Your employer's roster and payroll stay the official source.",
+      "all_guides_text": "Looking for something else? See all guides and tools.",
+      "cta_kicker": "Ready to build your calendar?",
+      "cta_title": "Plan your shifts with My Work Shift Planner",
+      "cta_text": "Shifts, rotations, hours and estimated pay for any shift job in one private calendar on iPhone and iPad.",
+      "cta_button": "See the app"
+    }
+  }
+}
