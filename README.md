@@ -53,13 +53,15 @@ visitors get has at least 14 days left; GitHub emails the repository owner when 
 
 ## Headers, footers and the per-app pages
 
-`scripts/build_app_sections.py` gives every page the header and footer of the app it belongs to: pages under
-`/nurse/`, the nurse guides and the comparison pages show the nurse app; pages under `/work/` show the work app;
-the planner chooser, the shared Guides page, About and the general guides show the neutral My Shift Planner
-icon. It also builds, in all six languages, both privacy pages (copies of the official policies on paulcrp.com,
-in `scripts/app_sections/<lang>/*_privacy.part`), the work app's Support and Contact pages and the two app
-guide pages `/nurse/guides/` and `/work/guides/` (noindex, so only the shared `/guides/` page is indexed).
-Texts live in `scripts/app_sections/<lang>/strings.json`. New guides: add nurse-only slugs to `NURSE_GUIDES`.
+`scripts/build_app_sections.py` gives every page the header and footer of the app it belongs to: everything
+under `/nurse/` (including the nurse guides and comparison pages in `/nurse/guides/`) shows the nurse app,
+everything under `/work/` (including the shift work guides and free tools in `/work/guides/`) shows the work app,
+and the pages shared by both apps (planner chooser, the common `/guides/` list, About) show both app icons.
+It also builds, in all six languages, both privacy pages (copies of the official policies on paulcrp.com, in
+`scripts/app_sections/<lang>/*_privacy.part`), the work app's Support and Contact pages and the two app guide lists
+`/nurse/guides/` and `/work/guides/` (taken from the rows of the common `/guides/` page that link into each app).
+Texts live in `scripts/app_sections/<lang>/strings.json`. The old `/guides/<slug>/` addresses are forwarding pages
+(noindex, canonical and meta refresh to the new address); keep them so old links keep working.
 
 ## Nurse app comparison and data guides
 

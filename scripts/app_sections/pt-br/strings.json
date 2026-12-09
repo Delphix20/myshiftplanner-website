@@ -43,22 +43,70 @@
     "h1": "Perguntas frequentes",
     "intro": "Respostas rápidas sobre turnos, escalas, perfis de trabalho, salário estimado, lembretes, exportações, assinaturas e privacidade no Meus Turnos de Trabalho.",
     "faq": [
-      ["Para que serve o Meus Turnos de Trabalho?", "É um app pessoal de escala para quem tem horários de trabalho que mudam. Ele reúne seus turnos, escalas, lembretes, perfis de trabalho, horas e salário estimado em um só calendário, com exportações mensais e anuais."],
-      ["Para quem o app foi feito?", "Para quem trabalha em turnos no comércio, em bares e restaurantes, na indústria, logística, segurança, transporte, serviço público e em outras áreas com dias, tardes ou noites que mudam. Se você trabalha na enfermagem ou na saúde, o Meus Plantões de Enfermagem foi feito para isso."],
-      ["Dá para organizar mais de um emprego ou local de trabalho?", "Sim. Você pode criar até 10 perfis de trabalho, um para cada emprego, local ou contrato, e ver todos os seus turnos em um só calendário."],
-      ["Quais tipos de turno posso registrar?", "Dia, tarde, noite, sobreaviso, prontidão, horas extras, turno dividido, dobra, treinamento, reunião, férias ou folga remunerada, atestado, licença não remunerada e turnos cancelados."],
-      ["Dá para aplicar escalas que se repetem?", "Sim. Escalas predefinidas como 5x2, 4x3, 3x4, 4x4, 2-2-3, DuPont e 6x2, só fins de semana e fins de semana alternados preenchem as próximas semanas a partir de uma data de início. Você também pode montar seu próprio padrão semanal e ainda mudar dias avulsos depois."],
-      ["Dá para lançar o mesmo turno em vários dias rapidamente?", "Sim. Com a adição rápida em vários dias, você define um turno uma vez e o lança em várias datas de uma só vez."],
-      ["O app calcula o salário?", "Ele estima seu salário a partir das configurações que você informa, como valor da hora, adicionais de turno e de fim de semana, regras de horas extras, intervalos não pagos e bônus, com totais semanais, mensais e anuais. São estimativas para você se planejar, não cálculos oficiais de folha de pagamento."],
-      ["Como funcionam os lembretes de turno?", "Ative os lembretes e permita as notificações no iPhone. O app agenda lembretes locais antes dos próximos turnos, com a antecedência que você escolher."],
-      ["Preciso criar uma conta?", "Não. O app funciona no iPhone ou iPad sem conta, então ele abre rápido e sua escala fica no seu aparelho."],
-      ["O app sincroniza com o iCloud?", "Sim, se você ativar a sincronização com o iCloud. Seus dados são sincronizados de forma privada pela sua própria conta Apple com seus outros aparelhos compatíveis."],
-      ["Consigo ver meus turnos no Calendário da Apple?", "Sim, se você ativar essa opção. O app cria um calendário próprio no Calendário da Apple e mantém seus próximos turnos sempre atualizados ali. Você pode desativar quando quiser."],
-      ["Posso exportar meus turnos?", "Sim. O app cria relatórios em CSV e PDF de um mês ou de um ano, que você pode salvar, imprimir ou compartilhar."],
-      ["As exportações e os resumos de salário são documentos oficiais?", "Não. Eles servem para você se organizar e conferir. Confira sempre a escala oficial, os holerites e os registros de trabalho nos sistemas do seu empregador."],
-      ["O que acontece se eu viajar para outro fuso horário?", "Cada perfil de trabalho tem o seu próprio fuso horário, então seus turnos continuam nos horários que você lançou para aquele local de trabalho."],
-      ["Como funcionam as assinaturas?", "O download do app é gratuito, e o Premium é uma assinatura mensal ou anual com 7 dias de teste grátis. A Apple cuida da cobrança, das renovações e do cancelamento pela sua conta da App Store, e você pode restaurar suas compras dentro do app."],
-      ["Como falo com o suporte?", "Envie um e-mail para hello@myshiftplanner.app com sua dúvida, uma breve descrição do problema e, se possível, uma captura de tela."]
+      [
+        "Para que serve o Meus Turnos de Trabalho?",
+        "É um app pessoal de escala para quem tem horários de trabalho que mudam. Ele reúne seus turnos, escalas, lembretes, perfis de trabalho, horas e salário estimado em um só calendário, com exportações mensais e anuais."
+      ],
+      [
+        "Para quem o app foi feito?",
+        "Para quem trabalha em turnos no comércio, em bares e restaurantes, na indústria, logística, segurança, transporte, serviço público e em outras áreas com dias, tardes ou noites que mudam. Se você trabalha na enfermagem ou na saúde, o Meus Plantões de Enfermagem foi feito para isso."
+      ],
+      [
+        "Dá para organizar mais de um emprego ou local de trabalho?",
+        "Sim. Você pode criar até 10 perfis de trabalho, um para cada emprego, local ou contrato, e ver todos os seus turnos em um só calendário."
+      ],
+      [
+        "Quais tipos de turno posso registrar?",
+        "Dia, tarde, noite, sobreaviso, prontidão, horas extras, turno dividido, dobra, treinamento, reunião, férias ou folga remunerada, atestado, licença não remunerada e turnos cancelados."
+      ],
+      [
+        "Dá para aplicar escalas que se repetem?",
+        "Sim. Escalas predefinidas como 5x2, 4x3, 3x4, 4x4, 2-2-3, DuPont e 6x2, só fins de semana e fins de semana alternados preenchem as próximas semanas a partir de uma data de início. Você também pode montar seu próprio padrão semanal e ainda mudar dias avulsos depois."
+      ],
+      [
+        "Dá para lançar o mesmo turno em vários dias rapidamente?",
+        "Sim. Com a adição rápida em vários dias, você define um turno uma vez e o lança em várias datas de uma só vez."
+      ],
+      [
+        "O app calcula o salário?",
+        "Ele estima seu salário a partir das configurações que você informa, como valor da hora, adicionais de turno e de fim de semana, regras de horas extras, intervalos não pagos e bônus, com totais semanais, mensais e anuais. São estimativas para você se planejar, não cálculos oficiais de folha de pagamento."
+      ],
+      [
+        "Como funcionam os lembretes de turno?",
+        "Ative os lembretes e permita as notificações no iPhone. O app agenda lembretes locais antes dos próximos turnos, com a antecedência que você escolher."
+      ],
+      [
+        "Preciso criar uma conta?",
+        "Não. O app funciona no iPhone ou iPad sem conta, então ele abre rápido e sua escala fica no seu aparelho."
+      ],
+      [
+        "O app sincroniza com o iCloud?",
+        "Sim, se você ativar a sincronização com o iCloud. Seus dados são sincronizados de forma privada pela sua própria conta Apple com seus outros aparelhos compatíveis."
+      ],
+      [
+        "Consigo ver meus turnos no Calendário da Apple?",
+        "Sim, se você ativar essa opção. O app cria um calendário próprio no Calendário da Apple e mantém seus próximos turnos sempre atualizados ali. Você pode desativar quando quiser."
+      ],
+      [
+        "Posso exportar meus turnos?",
+        "Sim. O app cria relatórios em CSV e PDF de um mês ou de um ano, que você pode salvar, imprimir ou compartilhar."
+      ],
+      [
+        "As exportações e os resumos de salário são documentos oficiais?",
+        "Não. Eles servem para você se organizar e conferir. Confira sempre a escala oficial, os holerites e os registros de trabalho nos sistemas do seu empregador."
+      ],
+      [
+        "O que acontece se eu viajar para outro fuso horário?",
+        "Cada perfil de trabalho tem o seu próprio fuso horário, então seus turnos continuam nos horários que você lançou para aquele local de trabalho."
+      ],
+      [
+        "Como funcionam as assinaturas?",
+        "O download do app é gratuito, e o Premium é uma assinatura mensal ou anual com 7 dias de teste grátis. A Apple cuida da cobrança, das renovações e do cancelamento pela sua conta da App Store, e você pode restaurar suas compras dentro do app."
+      ],
+      [
+        "Como falo com o suporte?",
+        "Envie um e-mail para hello@myshiftplanner.app com sua dúvida, uma breve descrição do problema e, se possível, uma captura de tela."
+      ]
     ]
   },
   "work_contact": {
@@ -76,10 +124,10 @@
   "app_guides": {
     "nurse": {
       "title": "Guias para a enfermagem | Meus Plantões de Enfermagem",
-      "description": "Guias e ferramentas gratuitas para a enfermagem: compare apps de escala, planeje plantões de 12 horas e noturnos, confira suas horas e estime seu salário.",
+      "description": "Guias para a enfermagem: comparativo de apps de escala e dicas para planejar plantões de 12 horas, diurnos e noturnos.",
       "eyebrow": "Guias para a enfermagem",
       "h1": "Guias para escalas de enfermagem",
-      "intro": "Compare apps de escala de plantão, planeje plantões diurnos e noturnos de 12 horas e estime seu salário com ferramentas gratuitas. A escala e o holerite do seu empregador continuam sendo a referência oficial.",
+      "intro": "Compare apps de escala de plantão e planeje seus plantões de 12 horas, diurnos e noturnos. A escala e o holerite do seu empregador continuam sendo a referência oficial.",
       "all_guides_text": "Procurando outra coisa? Veja todos os guias e ferramentas.",
       "cta_kicker": "Pronto para montar seu calendário?",
       "cta_title": "Organize seus plantões com o Meus Plantões de Enfermagem",

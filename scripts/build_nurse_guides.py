@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build data-led nurse guides (answer first, sourced numbers, FAQ + FAQPage JSON-LD from one list).
 
-- /guides/how-many-hours-do-nurses-work-a-week/
-- /guides/night-shift-sleep-schedule-for-nurses/
+- /nurse/guides/how-many-hours-do-nurses-work-a-week/
+- /nurse/guides/night-shift-sleep-schedule-for-nurses/
 
 Every number on these pages comes from a named source listed in SOURCES. Check the sources again
 before changing a figure; never add a number without a source.
@@ -65,7 +65,7 @@ SOURCES = {
 }
 
 HOURS_PAGE = {
-    "slug": "guides/how-many-hours-do-nurses-work-a-week",
+    "slug": "nurse/guides/how-many-hours-do-nurses-work-a-week",
     "published": "2026-12-08",
     "modified": "2026-12-08",
     "date_human": "8 December 2026",
@@ -81,9 +81,9 @@ HOURS_PAGE = {
     ),
     "sources": ["ncsbn2022", "stimpfel2012", "dol54", "iom2004"],
     "related": [
-        ("/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"),
-        ("/guides/2-2-3-shift-schedule/", "2-2-3 schedule"),
-        ("/guides/shift-pay-calculator/", "Shift pay calculator"),
+        ("/nurse/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"),
+        ("/work/guides/2-2-3-shift-schedule/", "2-2-3 schedule"),
+        ("/work/guides/shift-pay-calculator/", "Shift pay calculator"),
     ],
 }
 
@@ -133,7 +133,7 @@ HOURS_FAQ = [
 ]
 
 NIGHT_PAGE = {
-    "slug": "guides/night-shift-sleep-schedule-for-nurses",
+    "slug": "nurse/guides/night-shift-sleep-schedule-for-nurses",
     "published": "2026-12-08",
     "modified": "2026-12-08",
     "date_human": "8 December 2026",
@@ -149,9 +149,9 @@ NIGHT_PAGE = {
     ),
     "sources": ["niosh_m9", "niosh_m7", "niosh_m9_light", "niosh_m6", "niosh_m3", "niosh_m6_env", "niosh_m2"],
     "related": [
-        ("/guides/night-shift-planning/", "Night shift checklist"),
-        ("/guides/how-many-hours-do-nurses-work-a-week/", "Nurse weekly hours"),
-        ("/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"),
+        ("/work/guides/night-shift-planning/", "Night shift checklist"),
+        ("/nurse/guides/how-many-hours-do-nurses-work-a-week/", "Nurse weekly hours"),
+        ("/nurse/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"),
     ],
     "author_note": "Based on the CDC/NIOSH training program for nurses on shift work and long work hours. General information, not medical advice.",
 }
@@ -224,7 +224,7 @@ def night_body(n: dict) -> str:
         <p>US national health goals recommend 7 or more hours of sleep a day for adults, and most adults need about 7 to 8 hours of good-quality sleep. About 32% of US healthcare workers report sleeping 6 hours or less a day.{cite("niosh_m2", n["niosh_m2"])} If you still feel very sleepy despite good habits, a sleep disorder may be the cause, and it is worth seeing a doctor.</p>
 
         <h2>Plan your nights ahead</h2>
-        <p>Seeing your night blocks early makes it easier to plan naps, rides home and days off. My Nurse Shift Planner shows day and night shifts clearly in a monthly calendar, sends reminders before each shift and keeps overtime and estimated pay next to your schedule. For the scheduling side, see the <a class="text-link" href="/guides/night-shift-planning/">night shift planning checklist</a>.</p>
+        <p>Seeing your night blocks early makes it easier to plan naps, rides home and days off. My Nurse Shift Planner shows day and night shifts clearly in a monthly calendar, sends reminders before each shift and keeps overtime and estimated pay next to your schedule. For the scheduling side, see the <a class="text-link" href="/work/guides/night-shift-planning/">night shift planning checklist</a>.</p>
 """
 
 
@@ -277,7 +277,7 @@ def hours_body(n: dict) -> str:
           <li><strong>Keep each employer separate</strong> if you work for more than one hospital or agency.</li>
           <li><strong>Compare your totals with your payslip</strong> each pay period.</li>
         </ul>
-        <p>My Nurse Shift Planner adds up your weekly and monthly hours and overtime across up to 10 workplaces and estimates your pay. For a quick one-off estimate, use the free <a class="text-link" href="/guides/shift-pay-calculator/">shift pay calculator</a>.</p>
+        <p>My Nurse Shift Planner adds up your weekly and monthly hours and overtime across up to 10 workplaces and estimates your pay. For a quick one-off estimate, use the free <a class="text-link" href="/work/guides/shift-pay-calculator/">shift pay calculator</a>.</p>
 """
 
 

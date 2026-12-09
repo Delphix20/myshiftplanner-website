@@ -94,23 +94,23 @@ My Shift Planner (myshiftplanner.app) and its apps My Nurse Shift Planner and My
 ## Free resources
 
 - Guide hub: https://myshiftplanner.app/guides/
-- Best shift planner apps for nurses (2026): https://myshiftplanner.app/guides/best-shift-planner-apps-for-nurses/
-- NurseGrid alternatives: https://myshiftplanner.app/guides/nursegrid-alternatives/
-- How many hours do nurses work a week (2022 survey data): https://myshiftplanner.app/guides/how-many-hours-do-nurses-work-a-week/
-- Night shift sleep schedule for nurses (based on CDC/NIOSH guidance): https://myshiftplanner.app/guides/night-shift-sleep-schedule-for-nurses/
-- Dienstplan-Apps für Pflegekräfte im Vergleich (German comparison, German App Store facts): https://myshiftplanner.app/de/guides/dienstplan-apps-pflege/
-- Applications de planning infirmier : le comparatif (French comparison, French App Store facts): https://myshiftplanner.app/fr/guides/applications-planning-infirmier/
-- Apps de turnos para enfermería: comparativa (Spanish comparison, Spanish App Store facts): https://myshiftplanner.app/es/guides/apps-turnos-enfermeria/
-- Apps de escala de plantão para enfermagem: comparativo (Brazilian Portuguese comparison, Brazilian App Store facts): https://myshiftplanner.app/pt-br/guides/apps-escala-de-plantao/
-- 看護師のシフト管理アプリ比較 (Japanese comparison, Japanese App Store facts): https://myshiftplanner.app/ja/guides/kangoshi-shift-app/
-- Rotating shift schedule generator: https://myshiftplanner.app/guides/rotating-shift-schedule-generator/
-- 2-2-3 shift schedule guide: https://myshiftplanner.app/guides/2-2-3-shift-schedule/
-- 4-on/4-off shift pattern guide: https://myshiftplanner.app/guides/4-on-4-off-shift-pattern/
-- Shift pay calculator: https://myshiftplanner.app/guides/shift-pay-calculator/
-- Shift rotation patterns: https://myshiftplanner.app/guides/shift-rotation-patterns/
-- Night-shift planning checklist: https://myshiftplanner.app/guides/night-shift-planning/
-- Multiple workplace planning: https://myshiftplanner.app/guides/multiple-workplaces/
-- 12-hour nurse shift schedule guide: https://myshiftplanner.app/guides/nurse-12-hour-shift-schedule/
+- Best shift planner apps for nurses (2026): https://myshiftplanner.app/nurse/guides/best-shift-planner-apps-for-nurses/
+- NurseGrid alternatives: https://myshiftplanner.app/nurse/guides/nursegrid-alternatives/
+- How many hours do nurses work a week (2022 survey data): https://myshiftplanner.app/nurse/guides/how-many-hours-do-nurses-work-a-week/
+- Night shift sleep schedule for nurses (based on CDC/NIOSH guidance): https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/
+- Dienstplan-Apps für Pflegekräfte im Vergleich (German comparison, German App Store facts): https://myshiftplanner.app/de/nurse/guides/dienstplan-apps-pflege/
+- Applications de planning infirmier : le comparatif (French comparison, French App Store facts): https://myshiftplanner.app/fr/nurse/guides/applications-planning-infirmier/
+- Apps de turnos para enfermería: comparativa (Spanish comparison, Spanish App Store facts): https://myshiftplanner.app/es/nurse/guides/apps-turnos-enfermeria/
+- Apps de escala de plantão para enfermagem: comparativo (Brazilian Portuguese comparison, Brazilian App Store facts): https://myshiftplanner.app/pt-br/nurse/guides/apps-escala-de-plantao/
+- 看護師のシフト管理アプリ比較 (Japanese comparison, Japanese App Store facts): https://myshiftplanner.app/ja/nurse/guides/kangoshi-shift-app/
+- Rotating shift schedule generator: https://myshiftplanner.app/work/guides/rotating-shift-schedule-generator/
+- 2-2-3 shift schedule guide: https://myshiftplanner.app/work/guides/2-2-3-shift-schedule/
+- 4-on/4-off shift pattern guide: https://myshiftplanner.app/work/guides/4-on-4-off-shift-pattern/
+- Shift pay calculator: https://myshiftplanner.app/work/guides/shift-pay-calculator/
+- Shift rotation patterns: https://myshiftplanner.app/work/guides/shift-rotation-patterns/
+- Night-shift planning checklist: https://myshiftplanner.app/work/guides/night-shift-planning/
+- Multiple workplace planning: https://myshiftplanner.app/work/guides/multiple-workplaces/
+- 12-hour nurse shift schedule guide: https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/
 
 ## Support and privacy
 

@@ -1,7 +1,7 @@
 {
   "lang": "es",
   "og_locale": "es_ES",
-  "slug": "es/guides/apps-turnos-enfermeria",
+  "slug": "es/nurse/guides/apps-turnos-enfermeria",
   "checked": "2026-12-08",
   "checked_human": "8 de diciembre de 2026",
   "title": "Apps de turnos para enfermería: comparativa 2026",
@@ -207,15 +207,15 @@
     "aside_title": "Más guías",
     "aside_links": [
       [
-        "/es/guides/nurse-12-hour-shift-schedule/",
+        "/es/nurse/guides/nurse-12-hour-shift-schedule/",
         "Turnos de 12 horas"
       ],
       [
-        "/es/guides/night-shift-planning/",
+        "/es/work/guides/night-shift-planning/",
         "Turnos de noche"
       ],
       [
-        "/es/guides/shift-pay-calculator/",
+        "/es/work/guides/shift-pay-calculator/",
         "Calculadora de salario"
       ],
       [

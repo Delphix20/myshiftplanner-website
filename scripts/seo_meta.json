@@ -21,20 +21,20 @@
   "de/guides/index.html": {
     "description": "Kostenlose Leitfäden und Tools für Schichtarbeit: Schichtmodelle vergleichen, Schichtlohn schätzen, Nachtdienste planen und 12-Stunden-Dienste organisieren."
   },
-  "de/guides/multiple-workplaces/index.html": {
+  "de/work/guides/multiple-workplaces/index.html": {
     "description": "Schichten an mehreren Arbeitsplätzen organisieren: getrennte Rollen, Standorte, Stundenlöhne, Erinnerungen und Exporte in einem übersichtlichen Kalender."
   },
-  "de/guides/night-shift-planning/index.html": {
+  "de/work/guides/night-shift-planning/index.html": {
     "description": "Checkliste für Nachtdienste: Schichten über Mitternacht, mehrere Nächte in Folge, Erinnerungen, Einsatzorte, Stunden und Nachtzuschläge richtig erfassen."
   },
-  "de/guides/nurse-12-hour-shift-schedule/index.html": {
+  "de/nurse/guides/nurse-12-hour-shift-schedule/index.html": {
     "description": "Praxisleitfaden für 12-Stunden-Dienste in der Pflege: Tag- und Nachtwechsel, Bereitschaft, Rufdienste, unbezahlte Pausen und mehrere Stationen planen."
   },
-  "de/guides/shift-pay-calculator/index.html": {
+  "de/work/guides/shift-pay-calculator/index.html": {
     "title": "Kostenloser Schichtlohnrechner: Stunden, Überstunden & Zuschläge",
     "description": "Bruttolohn pro Schicht schätzen: reguläre Stunden, Überstunden, Nacht- und Wochenendzuschläge sowie Prämien. Kostenlos, direkt im Browser."
   },
-  "de/guides/shift-rotation-patterns/index.html": {
+  "de/work/guides/shift-rotation-patterns/index.html": {
     "description": "Gängige Schichtmodelle im Vergleich: feste Schichten, 2-2-3, 4 Tage Arbeit/4 Tage frei und rotierende Tag-/Nachtpläne, mit praktischen Beispielen."
   },
   "es/index.html": {
@@ -55,20 +55,20 @@
   "es/guides/index.html": {
     "description": "Guías y herramientas gratuitas para el trabajo por turnos: compare rotaciones, calcule el salario por turno y organice noches y turnos de 12 horas."
   },
-  "es/guides/multiple-workplaces/index.html": {
+  "es/work/guides/multiple-workplaces/index.html": {
     "description": "Organice turnos en varios lugares de trabajo con roles, ubicaciones, tarifas, recordatorios y exportaciones separados, en un solo calendario."
   },
-  "es/guides/night-shift-planning/index.html": {
+  "es/work/guides/night-shift-planning/index.html": {
     "description": "Lista de comprobación para turnos de noche: registre turnos que pasan la medianoche, noches seguidas, recordatorios, lugares, horas y pluses."
   },
-  "es/guides/nurse-12-hour-shift-schedule/index.html": {
+  "es/nurse/guides/nurse-12-hour-shift-schedule/index.html": {
     "description": "Guía práctica para organizar turnos de enfermería de 12 horas: rotaciones de día y noche, guardias, avisos, descansos no remunerados y varias unidades."
   },
-  "es/guides/shift-pay-calculator/index.html": {
+  "es/work/guides/shift-pay-calculator/index.html": {
     "title": "Calculadora de salario por turnos: horas, horas extra y pluses",
     "description": "Calcule el salario bruto por turno con horas normales, horas extra, pluses de noche y fin de semana y bonificaciones. Gratis, en el navegador."
   },
-  "es/guides/shift-rotation-patterns/index.html": {
+  "es/work/guides/shift-rotation-patterns/index.html": {
     "title": "Turnos rotativos: 2-2-3, 4 días de trabajo y 4 de descanso",
     "description": "Compare patrones de turnos habituales: turnos fijos, 2-2-3, 4 días de trabajo y 4 de descanso y rotaciones de día y noche, con ejemplos prácticos."
   },
@@ -101,21 +101,21 @@
     "title": "Guides de planning, rotations et calculateur de paie",
     "description": "Guides et outils gratuits pour le travail posté : comparez les rotations, estimez la paie par poste, organisez les nuits et les gardes de 12 heures."
   },
-  "fr/guides/multiple-workplaces/index.html": {
+  "fr/work/guides/multiple-workplaces/index.html": {
     "title": "Organiser ses horaires sur plusieurs lieux de travail",
     "description": "Organisez vos horaires sur plusieurs lieux de travail avec rôles, adresses, taux horaires, rappels et exports séparés, dans un seul calendrier."
   },
-  "fr/guides/night-shift-planning/index.html": {
+  "fr/work/guides/night-shift-planning/index.html": {
     "description": "Checklist pour les gardes de nuit : enregistrez le travail après minuit, les nuits consécutives, les rappels, les lieux, les heures et les majorations."
   },
-  "fr/guides/nurse-12-hour-shift-schedule/index.html": {
+  "fr/nurse/guides/nurse-12-hour-shift-schedule/index.html": {
     "description": "Guide pratique pour organiser un planning infirmier en 12 heures : rotations jour/nuit, astreintes, rappels, pauses non payées et plusieurs services."
   },
-  "fr/guides/shift-pay-calculator/index.html": {
+  "fr/work/guides/shift-pay-calculator/index.html": {
     "title": "Calculateur de paie gratuit : heures, heures sup et majorations",
     "description": "Estimez la paie brute d'un poste à partir des heures normales, heures sup, majorations de nuit et de week-end et primes. Gratuit, dans le navigateur."
   },
-  "fr/guides/shift-rotation-patterns/index.html": {
+  "fr/work/guides/shift-rotation-patterns/index.html": {
     "title": "Rotations : 2-2-3, 4 jours travaillés/4 jours de repos et plus",
     "description": "Comparez les rotations courantes : postes fixes, 2-2-3, 4 jours travaillés/4 jours de repos et rotations jour/nuit, avec des exemples concrets."
   },
@@ -147,20 +147,20 @@
   "pt-br/guides/index.html": {
     "description": "Guias e ferramentas gratuitas para trabalho em turnos: compare escalas, estime o pagamento por turno e organize plantões noturnos e de 12 horas."
   },
-  "pt-br/guides/multiple-workplaces/index.html": {
+  "pt-br/work/guides/multiple-workplaces/index.html": {
     "description": "Organize turnos em vários locais de trabalho com funções, endereços, valores por hora, lembretes e exportações separados em um só calendário."
   },
-  "pt-br/guides/night-shift-planning/index.html": {
+  "pt-br/work/guides/night-shift-planning/index.html": {
     "description": "Checklist para plantões noturnos: registre turnos que passam da meia-noite, noites seguidas, lembretes, locais, horas e adicionais noturnos."
   },
-  "pt-br/guides/nurse-12-hour-shift-schedule/index.html": {
+  "pt-br/nurse/guides/nurse-12-hour-shift-schedule/index.html": {
     "description": "Guia prático para organizar plantões de enfermagem de 12 horas: rodízios de dia e noite, sobreaviso, chamadas, pausas não remuneradas e várias unidades."
   },
-  "pt-br/guides/shift-pay-calculator/index.html": {
+  "pt-br/work/guides/shift-pay-calculator/index.html": {
     "title": "Calculadora de ganhos por turno: horas, horas extras e adicionais",
     "description": "Estime o pagamento bruto por turno com horas normais, horas extras, adicionais noturnos e de fim de semana e bônus. Grátis, direto no navegador."
   },
-  "pt-br/guides/shift-rotation-patterns/index.html": {
+  "pt-br/work/guides/shift-rotation-patterns/index.html": {
     "description": "Compare escalas comuns: turnos fixos, 2-2-3, 4 dias de trabalho/4 de folga e rodízios diurnos/noturnos, com exemplos práticos de planejamento."
   },
   "pt-br/nurse/contact.html": {

@@ -1,7 +1,7 @@
 {
   "lang": "ja",
   "og_locale": "ja_JP",
-  "slug": "ja/guides/kangoshi-shift-app",
+  "slug": "ja/nurse/guides/kangoshi-shift-app",
   "checked": "2026-12-08",
   "checked_human": "2026年12月8日",
   "title": "看護師のシフト管理アプリ比較（2026年）",
@@ -204,15 +204,15 @@
     "aside_title": "ほかのガイド",
     "aside_links": [
       [
-        "/ja/guides/nurse-12-hour-shift-schedule/",
+        "/ja/nurse/guides/nurse-12-hour-shift-schedule/",
         "12時間勤務の計画"
       ],
       [
-        "/ja/guides/night-shift-planning/",
+        "/ja/work/guides/night-shift-planning/",
         "夜勤のチェックリスト"
       ],
       [
-        "/ja/guides/shift-pay-calculator/",
+        "/ja/work/guides/shift-pay-calculator/",
         "シフト給料計算"
       ],
       [

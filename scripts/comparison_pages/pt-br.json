@@ -1,7 +1,7 @@
 {
   "lang": "pt-BR",
   "og_locale": "pt_BR",
-  "slug": "pt-br/guides/apps-escala-de-plantao",
+  "slug": "pt-br/nurse/guides/apps-escala-de-plantao",
   "checked": "2026-12-08",
   "checked_human": "8 de dezembro de 2026",
   "title": "Apps de escala de plantão para enfermagem: comparativo 2026",
@@ -206,15 +206,15 @@
     "aside_title": "Mais guias",
     "aside_links": [
       [
-        "/pt-br/guides/nurse-12-hour-shift-schedule/",
+        "/pt-br/nurse/guides/nurse-12-hour-shift-schedule/",
         "Plantões de 12 horas"
       ],
       [
-        "/pt-br/guides/night-shift-planning/",
+        "/pt-br/work/guides/night-shift-planning/",
         "Plantões noturnos"
       ],
       [
-        "/pt-br/guides/shift-pay-calculator/",
+        "/pt-br/work/guides/shift-pay-calculator/",
         "Calculadora de ganhos"
       ],
       [

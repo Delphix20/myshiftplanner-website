@@ -1,7 +1,7 @@
 {
   "lang": "de",
   "og_locale": "de_DE",
-  "slug": "de/guides/dienstplan-apps-pflege",
+  "slug": "de/nurse/guides/dienstplan-apps-pflege",
   "checked": "2026-12-08",
   "checked_human": "8. Dezember 2026",
   "title": "Dienstplan-Apps für Pflegekräfte im Vergleich (2026)",
@@ -206,15 +206,15 @@
     "aside_title": "Weitere Ratgeber",
     "aside_links": [
       [
-        "/de/guides/nurse-12-hour-shift-schedule/",
+        "/de/nurse/guides/nurse-12-hour-shift-schedule/",
         "12-Stunden-Dienste planen"
       ],
       [
-        "/de/guides/night-shift-planning/",
+        "/de/work/guides/night-shift-planning/",
         "Nachtdienste planen"
       ],
       [
-        "/de/guides/shift-pay-calculator/",
+        "/de/work/guides/shift-pay-calculator/",
         "Schichtlohnrechner"
       ],
       [

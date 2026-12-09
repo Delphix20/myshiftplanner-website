@@ -43,22 +43,70 @@
     "h1": "Preguntas frecuentes",
     "intro": "Respuestas rápidas sobre turnos, rotaciones, perfiles de trabajo, sueldo estimado, recordatorios, exportaciones, suscripciones y privacidad en Mis Turnos de Trabajo.",
     "faq": [
-      ["¿Para qué sirve Mis Turnos de Trabajo?", "Es una app personal para planificar turnos, pensada para quien tiene un horario de trabajo que cambia. Reúne tus turnos, rotaciones, recordatorios, perfiles de trabajo, horas y sueldo estimado en un solo calendario, con exportaciones mensuales y anuales."],
-      ["¿Para quién está pensada la app?", "Para quien trabaja a turnos en comercio, hostelería, industria, logística, seguridad, transporte, servicios públicos y otros sectores, con días, tardes o noches que cambian. Si trabajas en enfermería o en el ámbito sanitario, Mis Turnos de Enfermería está hecha para eso."],
-      ["¿Puedo organizar más de un trabajo o centro de trabajo?", "Sí. Puedes crear hasta 10 perfiles de trabajo, uno por cada trabajo, centro o contrato, y ver todos tus turnos en un solo calendario."],
-      ["¿Qué tipos de turno puedo registrar?", "Día, tarde, noche, guardia, disponibilidad, horas extra, turno partido, turno doble, formación, reunión, vacaciones o días libres, baja por enfermedad, permiso sin sueldo y turnos cancelados."],
-      ["¿Puedo aplicar rotaciones que se repiten?", "Sí. Las rotaciones predefinidas, como 5/2, 4/3, 3/4, 4 días de trabajo y 4 de descanso, 2-2-3, DuPont y 6/2, solo fines de semana y fines de semana alternos, rellenan las próximas semanas a partir de una fecha de inicio. También puedes crear tu propio patrón semanal y seguir cambiando días sueltos después."],
-      ["¿Puedo añadir rápidamente el mismo turno en varios días?", "Sí. Con la opción de añadir varios días a la vez, defines un turno una sola vez y lo colocas en varias fechas de golpe."],
-      ["¿La app calcula el sueldo?", "Estima tu sueldo a partir de los ajustes que introduces, como la tarifa por hora, los pluses, el pago de fin de semana, las reglas de horas extra, los descansos no pagados y las bonificaciones, con totales semanales, mensuales y anuales. Son estimaciones para planificarte, no cálculos oficiales de nómina."],
-      ["¿Cómo funcionan los recordatorios de turno?", "Activa los recordatorios y permite las notificaciones en tu iPhone. La app programará entonces recordatorios locales antes de tus próximos turnos, con la antelación que elijas."],
-      ["¿Necesito una cuenta?", "No. La app funciona en tu iPhone o iPad sin cuenta, así que tu planificador se abre enseguida y tu horario se queda en tu dispositivo."],
-      ["¿La app se sincroniza con iCloud?", "Sí, si activas la sincronización con iCloud. Tus datos del planificador se sincronizan entonces de forma privada, a través de tu propia cuenta de Apple, con tus otros dispositivos compatibles."],
-      ["¿Puedo ver mis turnos en el Calendario de Apple?", "Sí, si activas esta opción. La app crea su propio calendario en el Calendario de Apple y mantiene ahí tus próximos turnos al día. Puedes desactivarla cuando quieras."],
-      ["¿Puedo exportar mis turnos?", "Sí. La app crea informes en CSV y PDF de un mes o de un año, que puedes guardar, imprimir o compartir."],
-      ["¿Las exportaciones y los resúmenes de sueldo son documentos oficiales?", "No. Sirven para tu planificación y revisión personal. Comprueba siempre los cuadrantes oficiales, las nóminas y los registros de tu trabajo en los sistemas de tu empresa."],
-      ["¿Qué pasa si viajo a otra zona horaria?", "Cada perfil de trabajo tiene su propia zona horaria, así que tus turnos se mantienen en las horas que introdujiste para ese lugar de trabajo."],
-      ["¿Cómo funcionan las suscripciones?", "La app se descarga gratis, y Premium es una suscripción mensual o anual con 7 días de prueba gratis. Apple gestiona el cobro, las renovaciones y la cancelación a través de tu cuenta del App Store, y puedes restaurar tus compras desde la app."],
-      ["¿Cómo me pongo en contacto con soporte?", "Escribe a hello@myshiftplanner.app con tu pregunta, una breve descripción del problema y, si puedes, una captura de pantalla."]
+      [
+        "¿Para qué sirve Mis Turnos de Trabajo?",
+        "Es una app personal para planificar turnos, pensada para quien tiene un horario de trabajo que cambia. Reúne tus turnos, rotaciones, recordatorios, perfiles de trabajo, horas y sueldo estimado en un solo calendario, con exportaciones mensuales y anuales."
+      ],
+      [
+        "¿Para quién está pensada la app?",
+        "Para quien trabaja a turnos en comercio, hostelería, industria, logística, seguridad, transporte, servicios públicos y otros sectores, con días, tardes o noches que cambian. Si trabajas en enfermería o en el ámbito sanitario, Mis Turnos de Enfermería está hecha para eso."
+      ],
+      [
+        "¿Puedo organizar más de un trabajo o centro de trabajo?",
+        "Sí. Puedes crear hasta 10 perfiles de trabajo, uno por cada trabajo, centro o contrato, y ver todos tus turnos en un solo calendario."
+      ],
+      [
+        "¿Qué tipos de turno puedo registrar?",
+        "Día, tarde, noche, guardia, disponibilidad, horas extra, turno partido, turno doble, formación, reunión, vacaciones o días libres, baja por enfermedad, permiso sin sueldo y turnos cancelados."
+      ],
+      [
+        "¿Puedo aplicar rotaciones que se repiten?",
+        "Sí. Las rotaciones predefinidas, como 5/2, 4/3, 3/4, 4 días de trabajo y 4 de descanso, 2-2-3, DuPont y 6/2, solo fines de semana y fines de semana alternos, rellenan las próximas semanas a partir de una fecha de inicio. También puedes crear tu propio patrón semanal y seguir cambiando días sueltos después."
+      ],
+      [
+        "¿Puedo añadir rápidamente el mismo turno en varios días?",
+        "Sí. Con la opción de añadir varios días a la vez, defines un turno una sola vez y lo colocas en varias fechas de golpe."
+      ],
+      [
+        "¿La app calcula el sueldo?",
+        "Estima tu sueldo a partir de los ajustes que introduces, como la tarifa por hora, los pluses, el pago de fin de semana, las reglas de horas extra, los descansos no pagados y las bonificaciones, con totales semanales, mensuales y anuales. Son estimaciones para planificarte, no cálculos oficiales de nómina."
+      ],
+      [
+        "¿Cómo funcionan los recordatorios de turno?",
+        "Activa los recordatorios y permite las notificaciones en tu iPhone. La app programará entonces recordatorios locales antes de tus próximos turnos, con la antelación que elijas."
+      ],
+      [
+        "¿Necesito una cuenta?",
+        "No. La app funciona en tu iPhone o iPad sin cuenta, así que tu planificador se abre enseguida y tu horario se queda en tu dispositivo."
+      ],
+      [
+        "¿La app se sincroniza con iCloud?",
+        "Sí, si activas la sincronización con iCloud. Tus datos del planificador se sincronizan entonces de forma privada, a través de tu propia cuenta de Apple, con tus otros dispositivos compatibles."
+      ],
+      [
+        "¿Puedo ver mis turnos en el Calendario de Apple?",
+        "Sí, si activas esta opción. La app crea su propio calendario en el Calendario de Apple y mantiene ahí tus próximos turnos al día. Puedes desactivarla cuando quieras."
+      ],
+      [
+        "¿Puedo exportar mis turnos?",
+        "Sí. La app crea informes en CSV y PDF de un mes o de un año, que puedes guardar, imprimir o compartir."
+      ],
+      [
+        "¿Las exportaciones y los resúmenes de sueldo son documentos oficiales?",
+        "No. Sirven para tu planificación y revisión personal. Comprueba siempre los cuadrantes oficiales, las nóminas y los registros de tu trabajo en los sistemas de tu empresa."
+      ],
+      [
+        "¿Qué pasa si viajo a otra zona horaria?",
+        "Cada perfil de trabajo tiene su propia zona horaria, así que tus turnos se mantienen en las horas que introdujiste para ese lugar de trabajo."
+      ],
+      [
+        "¿Cómo funcionan las suscripciones?",
+        "La app se descarga gratis, y Premium es una suscripción mensual o anual con 7 días de prueba gratis. Apple gestiona el cobro, las renovaciones y la cancelación a través de tu cuenta del App Store, y puedes restaurar tus compras desde la app."
+      ],
+      [
+        "¿Cómo me pongo en contacto con soporte?",
+        "Escribe a hello@myshiftplanner.app con tu pregunta, una breve descripción del problema y, si puedes, una captura de pantalla."
+      ]
     ]
   },
   "work_contact": {
@@ -76,10 +124,10 @@
   "app_guides": {
     "nurse": {
       "title": "Guías para enfermería | Mis Turnos de Enfermería",
-      "description": "Guías y herramientas gratuitas para enfermería: compara apps de turnos, planifica turnos de 12 horas y noches, revisa tus horas semanales y estima tu sueldo.",
+      "description": "Guías para enfermería: comparativa de apps de turnos y consejos para planificar turnos de 12 horas de día y de noche.",
       "eyebrow": "Guías para enfermería",
       "h1": "Guías para organizar turnos de enfermería",
-      "intro": "Compara apps de turnos para enfermería, planifica turnos de día y de noche de 12 horas y estima tu sueldo con herramientas gratuitas. El cuadrante y la nómina de tu empresa siguen siendo la referencia oficial.",
+      "intro": "Compara apps de turnos para enfermería y planifica tus turnos de 12 horas de día y de noche. El cuadrante y la nómina de tu empresa siguen siendo la referencia oficial.",
       "all_guides_text": "¿Buscas otra cosa? Consulta todas las guías y herramientas.",
       "cta_kicker": "¿Quieres crear tu calendario?",
       "cta_title": "Planifica tus turnos con Mis Turnos de Enfermería",

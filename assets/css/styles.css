@@ -3084,3 +3084,17 @@ a.deal-badge:hover {
   margin: 0;
   text-align: center;
 }
+
+/* Pages shared by both apps show both app icons */
+.brand-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.brand-icons img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}

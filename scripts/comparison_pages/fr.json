@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "og_locale": "fr_FR",
-  "slug": "fr/guides/applications-planning-infirmier",
+  "slug": "fr/nurse/guides/applications-planning-infirmier",
   "checked": "2026-12-08",
   "checked_human": "8 décembre 2026",
   "title": "Applications de planning infirmier : comparatif 2026",
@@ -209,15 +209,15 @@
     "aside_title": "Autres guides",
     "aside_links": [
       [
-        "/fr/guides/nurse-12-hour-shift-schedule/",
+        "/fr/nurse/guides/nurse-12-hour-shift-schedule/",
         "Gardes de 12 heures"
       ],
       [
-        "/fr/guides/night-shift-planning/",
+        "/fr/work/guides/night-shift-planning/",
         "Gardes de nuit"
       ],
       [
-        "/fr/guides/shift-pay-calculator/",
+        "/fr/work/guides/shift-pay-calculator/",
         "Calculateur de paie"
       ],
       [

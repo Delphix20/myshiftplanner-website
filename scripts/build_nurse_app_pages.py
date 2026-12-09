@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the nurse app comparison pages from one set of app facts:
 
-- /guides/best-shift-planner-apps-for-nurses/
-- /guides/nursegrid-alternatives/
+- /nurse/guides/best-shift-planner-apps-for-nurses/
+- /nurse/guides/nursegrid-alternatives/
 
 Facts about other apps come from their own US App Store listings (and Google Play / their website
 for Android), checked on CHECKED. Re-check every 4-8 weeks: prices, ratings and features change.
@@ -192,7 +192,7 @@ FAQ_NURSEGRID = [
 
 PAGES = [
     {
-        "slug": "guides/best-shift-planner-apps-for-nurses",
+        "slug": "nurse/guides/best-shift-planner-apps-for-nurses",
         "published": "2026-12-08",
         "crumb": "Best nurse shift apps",
         "eyebrow": "App comparison",
@@ -217,11 +217,11 @@ PAGES = [
             ("You don't want an account", "My Nurse Shift Planner and Supershift work without one."),
             ("You use Android", "NurseGrid, Supershift, MyDuty, Nursie or Spoke."),
         ],
-        "related": [("/guides/nursegrid-alternatives/", "NurseGrid alternatives"), ("/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"), ("/guides/shift-pay-calculator/", "Shift pay calculator")],
+        "related": [("/nurse/guides/nursegrid-alternatives/", "NurseGrid alternatives"), ("/nurse/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"), ("/work/guides/shift-pay-calculator/", "Shift pay calculator")],
         "faq": "FAQ_BEST",
     },
     {
-        "slug": "guides/nursegrid-alternatives",
+        "slug": "nurse/guides/nursegrid-alternatives",
         "published": "2026-12-08",
         "crumb": "NurseGrid alternatives",
         "eyebrow": "App alternatives",
@@ -264,7 +264,7 @@ PAGES = [
             ("Several hospitals or agencies", "My Nurse Shift Planner, with up to 10 work profiles."),
             ("Android", "Supershift, MyDuty, Nursie or Spoke."),
         ],
-        "related": [("/guides/best-shift-planner-apps-for-nurses/", "Best nurse shift apps"), ("/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"), ("/guides/shift-pay-calculator/", "Shift pay calculator")],
+        "related": [("/nurse/guides/best-shift-planner-apps-for-nurses/", "Best nurse shift apps"), ("/nurse/guides/nurse-12-hour-shift-schedule/", "12-hour nurse shifts"), ("/work/guides/shift-pay-calculator/", "Shift pay calculator")],
         "faq": "FAQ_NURSEGRID",
     },
 ]

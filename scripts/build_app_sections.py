@@ -2,16 +2,16 @@
 """Give every page the header and footer of the app it belongs to, and build the per-app pages.
 
 Each page belongs to one section:
-  nurse  /nurse/..., the nurse-only guides and the comparison pages: nurse icon, links stay in the nurse app
-  work   /work/...: work icon, links stay in the work app
-  site   the planner chooser, the shared Guides page, About and the general guides: neutral icon
+  nurse  /nurse/... (including the nurse guides in /nurse/guides/): nurse icon, links stay in the nurse app
+  work   /work/... (including the shift work guides in /work/guides/): work icon, links stay in the work app
+  site   the planner chooser, the common Guides page and About: both app icons
 
 Pages built here (in all six languages), from the texts in scripts/app_sections/<lang>/:
   nurse/privacy.html                  from nurse_privacy.part (copy of the official policy on paulcrp.com)
   work/privacy.html                   from work_privacy.part
   work/support.html, work/contact.html
-  nurse/guides/index.html, work/guides/index.html   app guide pages (noindex: they list guides that the
-                                      shared /guides/ page already lists, so only /guides/ is indexed)
+  nurse/guides/index.html, work/guides/index.html   each app's guide list, taken from the common
+                                      /guides/ page (rows that link into that app's /guides/ folder)
 
 Run after editing the texts or adding a page:  python3 scripts/build_app_sections.py
 When the official privacy policy on paulcrp.com changes, update scripts/app_sections/en/*_privacy.part,
@@ -50,19 +50,8 @@ APP_STORE = {
 ICON = {
     "nurse": ("/assets/images/optimized/nurse-icon-256.webp", 256),
     "work": ("/assets/images/optimized/work-icon-256.webp", 256),
-    "site": ("/assets/images/site-icon.svg", 512),
 }
 
-# Guides written for nurses (slug after /guides/); every other guide is shared.
-NURSE_GUIDES = {
-    "nurse-12-hour-shift-schedule", "best-shift-planner-apps-for-nurses", "nursegrid-alternatives",
-    "how-many-hours-do-nurses-work-a-week", "night-shift-sleep-schedule-for-nurses",
-    "dienstplan-apps-pflege", "applications-planning-infirmier", "apps-turnos-enfermeria",
-    "apps-escala-de-plantao", "kangoshi-shift-app",
-}
-# Which guides each app's guide page lists (by slug); comparison pages go to the nurse page.
-WORK_HUB_SKIP = NURSE_GUIDES
-NURSE_HUB_SKIP = {"2-2-3-shift-schedule", "4-on-4-off-shift-pattern", "rotating-shift-schedule-generator"}
 
 STRINGS = {lang: json.loads((DATA / lang / "strings.json").read_text()) for lang in LANGS
            if (DATA / lang / "strings.json").exists()}
@@ -88,9 +77,6 @@ def section_of(path: str) -> str:
         return "nurse"
     if path.startswith("work/"):
         return "work"
-    match = re.match(r"guides/([^/]+)/", path)
-    if match and match.group(1) in NURSE_GUIDES:
-        return "nurse"
     return "site"
 
 
@@ -102,12 +88,20 @@ def name_of(lang: str, section: str) -> str:
 
 def brand_html(lang: str, section: str) -> str:
     s = STRINGS[lang]
-    src, size = ICON[section]
     name = name_of(lang, section)
     href = f"{prefix(lang)}/{section}/" if section != "site" else f"{prefix(lang)}/"
-    alt = s["labels"]["site_icon_alt"] if section == "site" else s["labels"]["app_icon_alt"].format(name=name)
-    return (f'<a class="brand" href="{href}"><img src="{src}" width="{size}" height="{size}" alt="{esc(alt)}" decoding="async">'
+    return (f'<a class="brand" href="{href}">{icons_html(lang, section)}'
             f'<span class="brand-copy"><strong>{esc(name)}</strong><span>{esc(s["taglines"][section])}</span></span></a>')
+
+
+def icons_html(lang: str, section: str) -> str:
+    """The app's own icon, or both app icons on the pages shared by the two apps."""
+    alt = STRINGS[lang]["labels"]["app_icon_alt"]
+    if section == "site":
+        imgs = "".join(f'<img src="{ICON[a][0]}" width="{ICON[a][1]}" height="{ICON[a][1]}" alt="{esc(alt.format(name=APP_NAMES[lang][a]))}" decoding="async">'
+                       for a in ("nurse", "work"))
+        return f'<span class="brand-icons">{imgs}</span>'
+    return f'<img src="{ICON[section][0]}" width="{ICON[section][1]}" height="{ICON[section][1]}" alt="{esc(alt.format(name=APP_NAMES[lang][section]))}" decoding="async">'
 
 
 def nav_links(lang: str, section: str) -> list[tuple[str, str]]:
@@ -155,6 +149,27 @@ def footer_html(lang: str, section: str, current: str) -> str:
             f'<p class="footer-copyright">&copy; 2026 {esc(name)}</p></div></div></footer>')
 
 
+def app_guide_breadcrumbs(text: str, lang: str, app: str) -> str:
+    """A guide inside an app: App name / Guides / page, linking to the app and its guide list."""
+    L = STRINGS[lang]["labels"]
+    p = prefix(lang)
+    name = APP_NAMES[lang][app]
+
+    def crumb(m: re.Match) -> str:
+        last = re.search(r'<span>/</span><span>(.*?)</span></nav>$', m.group(0), re.S)
+        return (f'<nav class="breadcrumb" aria-label="{esc(L["breadcrumb_aria"])}"><a href="{p}/{app}/">{esc(name)}</a>'
+                f'<span>/</span><a href="{p}/{app}/guides/">{esc(L["guides"])}</a><span>/</span><span>{last.group(1)}</span></nav>')
+    text = re.sub(r'<nav class="breadcrumb".*?</nav>', crumb, text, count=1, flags=re.S)
+
+    def ld(m: re.Match) -> str:
+        items = json.loads("[" + m.group(1) + "]")
+        if len(items) >= 3:
+            items[0].update(name=name, item=f"{BASE}{p}/{app}/")
+            items[1].update(name=L["guides"], item=f"{BASE}{p}/{app}/guides/")
+        return '"itemListElement":' + json.dumps(items, ensure_ascii=False, separators=(",", ":"))
+    return re.sub(r'"itemListElement":\s*\[(\s*\{\s*"@type":\s*"ListItem".*?\})\s*\]', ld, text, count=1, flags=re.S)
+
+
 def current_url(path: str, lang: str) -> str:
     url = f"{prefix(lang)}/{path}"
     return url[: -len("index.html")] if url.endswith("index.html") else url
@@ -185,11 +200,18 @@ def apply_chrome(file: Path) -> bool:
                 block = block.replace("</nav>", f'<a href="{a}/support.html">{esc(L["support"])}</a></nav>')
             block = re.sub(r'<a href="support.html">', f'<a href="{a}/support.html">', block)
             text = text.replace(nav.group(0), block)
+            # Links to the common guide list from an app page go to that app's own guide list.
+            text = text.replace(f'href="{prefix(lang)}/guides/"', f'href="{a}/guides/"')
         else:
             nav_aria = esc(STRINGS[lang]["labels"]["nav_aria"])
             text = re.sub(r'<nav class="nav"[^>]*>.*?</nav>',
                           lambda m: f'<nav class="nav" aria-label="{nav_aria}">{links_html(nav_links(lang, section), current)}</nav>',
                           text, count=1, flags=re.S)
+    if re.fullmatch(r"(nurse|work)/guides/[^/]+/index\.html", path):
+        text = app_guide_breadcrumbs(text, lang, section)
+    if is_landing and "brand-icons" not in text:
+        text = re.sub(r'(<a class="brand" href="[^"]*">)(\s*<span class="brand-copy">)',
+                      lambda m: m.group(1) + icons_html(lang, "site") + m.group(2), text, count=1)
     if is_landing:
         text = re.sub(r'(<footer class="landing-footer">.*?<nav class="footer-links"[^>]*>).*?(</nav>)',
                       lambda m: m.group(1) + links_html(footer_links(lang, "site"), current) + m.group(2), text, count=1, flags=re.S)
@@ -385,18 +407,20 @@ def build_app_guides(lang: str, app: str) -> None:
     s = STRINGS[lang]["app_guides"][app]
     L = STRINGS[lang]["labels"]
     hub = (ROOT / (f"{lang}/" if lang != "en" else "") / "guides/index.html").read_text()
-    skip = NURSE_HUB_SKIP if app == "nurse" else WORK_HUB_SKIP
     groups = []
     for m in re.finditer(r'<section class="content-section content-section-tight guide-group".*?</section>', hub, re.S):
         block = m.group(0)
         rows = re.findall(r'<a class="guide-row" href="[^"]+">.*?</a>', block, re.S)
-        keep = [r for r in rows if re.search(r'/guides/([^/]+)/', r).group(1) not in skip]
+        keep = [r for r in rows if f"/{app}/guides/" in r]
         if not keep:
             continue
         nav = re.search(r'(<nav class="glass-card guide-list"[^>]*>).*?(</nav>)', block, re.S)
         rows_html = "\n".join("                " + r for r in keep)
         block = block.replace(nav.group(0), f"{nav.group(1)}\n{rows_html}\n            {nav.group(2)}")
         groups.append("        " + block)
+    if app == "nurse":
+        # The nurse page leads with the nurse group; the shared page puts it last.
+        groups.sort(key=lambda g: 'aria-labelledby="group-nurses"' not in g)
     p = prefix(lang)
     updated = re.search(r'<p class="guide-updated">.*?</p>', hub)
     main = f"""        <section class="guide-hero">
@@ -429,7 +453,7 @@ def build_app_guides(lang: str, app: str) -> None:
         </section>"""
     path = f"{app}/guides/index.html"
     write(lang, path, page_html(lang, path, app, s["title"], s["description"], main,
-                                [webpage_ld(lang, path, s["title"], s["description"])], noindex=True))
+                                [webpage_ld(lang, path, s["title"], s["description"])]))
 
 
 def write(lang: str, path: str, text: str) -> None:
