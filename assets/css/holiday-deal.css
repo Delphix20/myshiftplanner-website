@@ -218,21 +218,23 @@
   position: absolute;
   width: 62%;
   height: auto;
-  top: -24%;
+  top: -31%;
   pointer-events: none;
-  transform-origin: 50% 88%;
-  filter: drop-shadow(0 4px 5px rgba(120, 30, 40, 0.22));
+  filter: drop-shadow(0 4px 6px rgba(120, 30, 40, 0.24));
 }
 
-/* The fur brim sits level on the icon's top edge; the tip and pompom fall outward over the corner. */
+/* Worn on the corner: the icon's rounded corner goes up into the hat and the fur brim wraps across it,
+   just outside the icon's edges; the tip and pompom fall outward. */
 .landing-card-nurse .santa-hat {
-  left: -9%;
-  transform: rotate(-6deg) scaleX(-1);
+  left: -26%;
+  transform-origin: 54% 80%;
+  transform: rotate(-45deg) scaleX(-1);
 }
 
 .landing-card-work .santa-hat {
-  right: -9%;
-  transform: rotate(6deg);
+  right: -26%;
+  transform-origin: 46% 80%;
+  transform: rotate(45deg);
 }
 
 /* ------------------------------------------------------------------ the deal card (dialog) */
