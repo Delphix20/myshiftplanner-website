@@ -1,0 +1,584 @@
+/* Christmas / New Year 2026 deal on the home page (index.html + assets/js/holiday-deal.js).
+   Everything here is hidden until the script puts .deal-christmas or .deal-new-year on <html>,
+   which it only does while that deal is live. Remove this file and its link after 4 Jan 2027. */
+
+[data-holiday],
+.holiday-deal,
+.santa-hat,
+.holiday-sky {
+  display: none;
+}
+
+.deal-christmas [data-holiday~="christmas"],
+.deal-new-year [data-holiday~="new-year"] {
+  display: revert;
+}
+
+.deal-christmas .holiday-deal,
+.deal-new-year .holiday-deal {
+  display: flex;
+}
+
+.deal-christmas .santa-hat {
+  display: block;
+}
+
+.deal-christmas .holiday-sky,
+.deal-new-year .holiday-sky {
+  display: block;
+}
+
+/* ------------------------------------------------------------------ festive backdrop */
+
+.deal-christmas .landing-section,
+.deal-new-year .landing-section {
+  position: relative;
+  isolation: isolate;
+}
+
+.deal-christmas .landing-section::before,
+.deal-new-year .landing-section::before {
+  content: "";
+  position: absolute;
+  inset: -40px 0 auto;
+  height: 560px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.deal-christmas .landing-section::before {
+  background:
+    radial-gradient(26rem 16rem at 18% 18%, rgba(214, 40, 57, 0.10), transparent 70%),
+    radial-gradient(26rem 16rem at 82% 22%, rgba(31, 122, 76, 0.10), transparent 70%);
+}
+
+.deal-new-year .landing-section::before {
+  background:
+    radial-gradient(26rem 16rem at 20% 18%, rgba(217, 169, 59, 0.16), transparent 70%),
+    radial-gradient(26rem 16rem at 80% 22%, rgba(20, 22, 31, 0.07), transparent 70%);
+}
+
+.holiday-sky {
+  position: absolute;
+  inset: -40px 0 auto;
+  height: 620px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.holiday-flake {
+  position: absolute;
+  top: -24px;
+  color: #a7c6da;
+  text-shadow: 0 1px 2px rgba(80, 120, 140, 0.3);
+  animation: holiday-fall linear infinite;
+  will-change: transform;
+}
+
+.holiday-spark {
+  position: absolute;
+  color: #d9a93b;
+  text-shadow: 0 0 10px rgba(240, 200, 100, 0.7);
+  animation: holiday-twinkle ease-in-out infinite;
+}
+
+@keyframes holiday-fall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.95; }
+  85% { opacity: 0.9; }
+  100% { transform: translate3d(var(--drift, 20px), 640px, 0) rotate(200deg); opacity: 0; }
+}
+
+@keyframes holiday-twinkle {
+  0%, 100% { transform: scale(0.6); opacity: 0.25; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+/* ------------------------------------------------------------------ the badge */
+
+.holiday-deal {
+  justify-content: center;
+  margin: 0 0 26px;
+}
+
+.holiday-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  padding: 8px 9px 8px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 16px 34px rgba(150, 40, 50, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: var(--text-strong);
+  font: inherit;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  animation: holiday-glow 2.8s ease-in-out infinite;
+}
+
+.deal-new-year .holiday-badge {
+  box-shadow:
+    0 16px 34px rgba(160, 120, 30, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  animation-name: holiday-glow-gold;
+}
+
+.holiday-badge:hover {
+  transform: translateY(-2px) scale(1.01);
+}
+
+.holiday-badge:focus-visible {
+  outline: 3px solid #d62839;
+  outline-offset: 3px;
+}
+
+@keyframes holiday-glow {
+  0%, 100% { box-shadow: 0 16px 34px rgba(150, 40, 50, 0.16), inset 0 1px 0 rgba(255,255,255,0.95); }
+  50% { box-shadow: 0 16px 40px rgba(214, 40, 57, 0.34), 0 0 0 6px rgba(214, 40, 57, 0.08), inset 0 1px 0 rgba(255,255,255,0.95); }
+}
+
+@keyframes holiday-glow-gold {
+  0%, 100% { box-shadow: 0 16px 34px rgba(160, 120, 30, 0.2), inset 0 1px 0 rgba(255,255,255,0.95); }
+  50% { box-shadow: 0 16px 40px rgba(217, 169, 59, 0.42), 0 0 0 6px rgba(217, 169, 59, 0.12), inset 0 1px 0 rgba(255,255,255,0.95); }
+}
+
+.holiday-tag {
+  flex: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.deal-christmas .holiday-tag {
+  background: linear-gradient(180deg, #e03445, #b3132b);
+  color: #fff;
+}
+
+.deal-new-year .holiday-tag {
+  background: #14161f;
+  color: #e8c46b;
+}
+
+.holiday-badge-text {
+  text-align: left;
+}
+
+.holiday-badge-text strong {
+  font-weight: 800;
+}
+
+.holiday-badge-text > span {
+  white-space: nowrap;
+}
+
+.holiday-badge-more {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(23, 49, 59, 0.07);
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.landing-head .holiday-note {
+  margin: -14px auto 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+/* ------------------------------------------------------------------ Christmas hats on the app icons */
+
+.icon-wrap {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.santa-hat {
+  position: absolute;
+  width: 72%;
+  height: auto;
+  top: -31%;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 8px rgba(120, 30, 40, 0.22));
+}
+
+.landing-card-nurse .santa-hat {
+  left: -25%;
+  transform: rotate(-24deg) scaleX(-1);
+}
+
+.landing-card-work .santa-hat {
+  right: -25%;
+  transform: rotate(24deg);
+}
+
+/* ------------------------------------------------------------------ the deal card (dialog) */
+
+.holiday-dialog {
+  width: min(560px, calc(100vw - 28px));
+  max-height: calc(100dvh - 28px);
+  padding: 0;
+  border: 0;
+  border-radius: 28px;
+  background: #fff;
+  color: var(--text-strong);
+  box-shadow: 0 40px 90px rgba(20, 30, 40, 0.35);
+  overflow: auto;
+}
+
+.holiday-dialog::backdrop {
+  background: rgba(16, 28, 36, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.holiday-dialog-head {
+  position: relative;
+  padding: 30px 28px 24px;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+.deal-christmas .holiday-dialog-head {
+  background:
+    radial-gradient(18rem 10rem at 85% 0%, rgba(255, 255, 255, 0.18), transparent 70%),
+    linear-gradient(160deg, #d62839, #8f0f22);
+}
+
+.deal-new-year .holiday-dialog-head {
+  background:
+    radial-gradient(18rem 10rem at 85% 0%, rgba(232, 196, 107, 0.28), transparent 70%),
+    linear-gradient(160deg, #23262f, #0d0f15);
+  color: #f4e3b5;
+}
+
+.holiday-dialog-head .holiday-tag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  color: inherit;
+}
+
+.deal-new-year .holiday-dialog-head .holiday-tag {
+  background: rgba(232, 196, 107, 0.16);
+  color: #e8c46b;
+}
+
+.holiday-dialog-head h2 {
+  margin: 14px 0 6px;
+  color: inherit;
+  font-size: clamp(1.45rem, 4.6vw, 1.85rem);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.holiday-dialog-head p {
+  margin: 0 auto;
+  max-width: 38ch;
+  color: inherit;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.holiday-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  color: inherit;
+  font: inherit;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.holiday-dialog-body {
+  padding: 22px 26px 26px;
+}
+
+.holiday-dialog-body h3 {
+  margin: 0 0 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+
+.holiday-section + .holiday-section {
+  margin-top: 22px;
+}
+
+.holiday-dates {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.holiday-dates li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background: #f4f7f8;
+  font-weight: 700;
+}
+
+.holiday-dates li span {
+  white-space: nowrap;
+  color: var(--text-body);
+  font-weight: 600;
+  text-align: right;
+}
+
+.holiday-dates b {
+  font-weight: 800;
+}
+
+.holiday-now {
+  display: none;
+  font-style: normal;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #1f7a4c;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+
+.deal-christmas .holiday-dates [data-deal-row="christmas"],
+.deal-new-year .holiday-dates [data-deal-row="new-year"] {
+  background: #fff;
+  box-shadow: inset 0 0 0 2px #1f7a4c;
+}
+
+.deal-christmas [data-deal-row="christmas"] .holiday-now,
+.deal-new-year [data-deal-row="new-year"] .holiday-now {
+  display: inline-block;
+}
+
+.holiday-prices {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.holiday-prices th,
+.holiday-prices td {
+  padding: 9px 6px;
+  border-bottom: 1px solid #eef2f3;
+  text-align: right;
+}
+
+.holiday-prices th:first-child,
+.holiday-prices td:first-child {
+  text-align: left;
+}
+
+.holiday-prices thead th {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--text-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.holiday-app-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+.holiday-app-name img {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+
+.holiday-prices s {
+  margin-right: 6px;
+  color: var(--text-soft);
+  font-weight: 600;
+}
+
+.holiday-prices strong {
+  font-weight: 900;
+  color: #b3132b;
+}
+
+.deal-new-year .holiday-prices strong {
+  color: #9a6f12;
+}
+
+.holiday-small {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-soft);
+}
+
+.holiday-points {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.holiday-points li {
+  position: relative;
+  padding-left: 30px;
+  line-height: 1.5;
+  color: var(--text-body);
+}
+
+.holiday-points li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #1f7a4c;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 900;
+  line-height: 20px;
+  text-align: center;
+}
+
+.holiday-points strong {
+  color: var(--text-strong);
+}
+
+.holiday-apps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.holiday-app {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: #14161f;
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.holiday-app img {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+}
+
+.holiday-app small {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+@media (min-width: 721px) {
+  /* The title column is 620px wide; the badge may stick out a little so it stays on one line. */
+  .landing-head .holiday-deal {
+    margin-left: -90px;
+    margin-right: -90px;
+  }
+
+  .holiday-badge-text {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 720px) {
+  .holiday-badge {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 24px;
+    font-size: 0.9rem;
+  }
+
+  .holiday-badge-text {
+    text-align: center;
+  }
+
+  .holiday-apps {
+    grid-template-columns: 1fr;
+  }
+
+  .holiday-dialog-body {
+    padding: 20px 18px 22px;
+  }
+
+  .holiday-prices s {
+    display: block;
+    margin: 0 0 1px;
+    font-size: 0.78rem;
+  }
+
+  .holiday-app-name img {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-badge,
+  .holiday-flake,
+  .holiday-spark {
+    animation: none;
+  }
+}
+
+@media print {
+  .holiday-deal,
+  .holiday-note,
+  .holiday-sky,
+  .santa-hat,
+  .holiday-dialog {
+    display: none !important;
+  }
+}

@@ -209,9 +209,9 @@ def apply_chrome(file: Path) -> bool:
                           text, count=1, flags=re.S)
     if re.fullmatch(r"(nurse|work)/guides/[^/]+/index\.html", path):
         text = app_guide_breadcrumbs(text, lang, section)
-    if is_landing and "brand-icons" not in text:
-        text = re.sub(r'(<a class="brand" href="[^"]*">)(\s*<span class="brand-copy">)',
-                      lambda m: m.group(1) + icons_html(lang, "site") + m.group(2), text, count=1)
+    if is_landing and "brand-icons" in text:
+        # The home page shows both app icons in its cards right below, so its header shows the name only.
+        text = re.sub(r'<span class="brand-icons">.*?</span>', '', text, count=1, flags=re.S)
     if is_landing:
         text = re.sub(r'(<footer class="landing-footer">.*?<nav class="footer-links"[^>]*>).*?(</nav>)',
                       lambda m: m.group(1) + links_html(footer_links(lang, "site"), current) + m.group(2), text, count=1, flags=re.S)

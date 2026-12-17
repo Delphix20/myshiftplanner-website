@@ -56,12 +56,15 @@
       }
     </script>
     <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Christmas / New Year 2026 deal (shows itself only while a deal is live; remove after 4 Jan 2027) -->
+    <link rel="stylesheet" href="/assets/css/holiday-deal.css">
+    <script src="/assets/js/holiday-deal.js"></script>
   </head>
   <body class="landing-split-page">
     <div class="site-shell landing-shell">
       <header class="topbar">
         <div class="topbar-inner topbar-with-language">
-          <a class="brand" href="/"><span class="brand-icons"><img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="My Nurse Shift Planner app icon" decoding="async"><img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="My Work Shift Planner app icon" decoding="async"></span>
+          <a class="brand" href="/">
             <span class="brand-copy">
               <strong>My Shift Planner</strong>
               <span>Choose the planner that fits you</span>
@@ -76,6 +79,7 @@
 
       <main class="landing-main">
         <section class="landing-section">
+          <div class="holiday-sky" aria-hidden="true"></div>
           <div class="section-inner">
             <div class="landing-head">
 <!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
@@ -87,6 +91,14 @@
               <div class="deal-badge-note" data-deal-ends>No code needed. The discount is applied automatically in the app.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
               </template>
+              <div class="holiday-deal">
+                <button type="button" class="holiday-badge" data-holiday-open aria-haspopup="dialog">
+                  <span class="holiday-tag"><span data-holiday="christmas">Christmas sale</span><span data-holiday="new-year">New Year sale</span></span>
+                  <span class="holiday-badge-text"><strong>30% off Premium in both apps</strong> <span data-holiday="christmas">until Dec 27</span><span data-holiday="new-year">until Jan 4</span></span>
+                  <span class="holiday-badge-more">See the deal <span aria-hidden="true">›</span></span>
+                </button>
+              </div>
+              <p class="holiday-note" data-holiday="christmas new-year">No code needed. The sale price is already in the app.</p>
               <h1>Choose a shift planner for work or nursing</h1>
               <p>Choose the shift planner that fits your role,<br>your schedule &amp; the way you work.</p>
             </div>
@@ -94,7 +106,7 @@
             <div class="landing-grid">
               <article class="landing-card landing-card-live landing-card-nurse">
                 <a class="landing-card-media landing-card-media-link" href="nurse/" aria-label="Enter My Nurse Shift Planner">
-                  <img src="assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="My Nurse Shift Planner app icon" decoding="async">
+                  <span class="icon-wrap"><img src="assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="My Nurse Shift Planner app icon" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>My Nurse Shift Planner</h2>
@@ -105,7 +117,7 @@
 
               <article class="landing-card landing-card-live landing-card-work">
                 <a class="landing-card-media landing-card-media-link" href="work/" aria-label="Enter My Work Shift Planner">
-                  <img src="assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="My Work Shift Planner app icon" decoding="async">
+                  <span class="icon-wrap"><img src="assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="My Work Shift Planner app icon" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>My Work Shift Planner</h2>
@@ -282,5 +294,62 @@
         </div>
       </footer>
     </div>
+    <!-- Christmas / New Year 2026 deal: the hat drawing and the deal card opened by the badge -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="santa-hat-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f04a5c"/><stop offset="1" stop-color="#ad1229"/></linearGradient>
+        <radialGradient id="santa-hat-fur" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8ef"/></radialGradient>
+      </defs>
+      <symbol id="santa-hat" viewBox="0 0 150 116">
+        <path d="M18 88 C 22 52, 48 20, 88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 110 60, 114 74, 120 88 Z" fill="url(#santa-hat-red)"/>
+        <path d="M88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 100 34, 95 22, 88 14 Z" fill="#7a0a1b" opacity="0.28"/>
+        <path d="M34 70 C 40 50, 56 32, 76 24" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <rect x="8" y="78" width="122" height="30" rx="15" fill="url(#santa-hat-fur)"/>
+        <g fill="#ffffff"><circle cx="20" cy="80" r="5"/><circle cx="40" cy="78.5" r="5.5"/><circle cx="62" cy="78" r="5.5"/><circle cx="84" cy="78" r="5.5"/><circle cx="106" cy="78.5" r="5.5"/><circle cx="122" cy="80" r="5"/></g>
+        <circle cx="136" cy="56" r="13" fill="url(#santa-hat-fur)"/>
+      </symbol>
+    </svg>
+
+    <dialog class="holiday-dialog" aria-labelledby="holiday-dialog-title">
+      <div class="holiday-dialog-head">
+        <button type="button" class="holiday-close" data-holiday-close aria-label="Close">×</button>
+        <span class="holiday-tag"><span data-holiday="christmas">Christmas sale</span><span data-holiday="new-year">New Year sale</span></span>
+        <h2 id="holiday-dialog-title">30% off Premium in both apps</h2>
+        <p>My Nurse Shift Planner and My Work Shift Planner are 30% off on the monthly and yearly Premium plans.</p>
+      </div>
+      <div class="holiday-dialog-body">
+        <section class="holiday-section">
+          <h3>When</h3>
+          <ul class="holiday-dates">
+            <li data-deal-row="christmas"><b>Christmas sale<i class="holiday-now">Now on</i></b><span>Dec 17 to Dec 27</span></li>
+            <li data-deal-row="new-year"><b>New Year sale<i class="holiday-now">Now on</i></b><span>Dec 27 to Jan 4</span></li>
+          </ul>
+          <p class="holiday-small">This sale ends on <span data-holiday-ends><span data-holiday="christmas">December 27</span><span data-holiday="new-year">January 4</span></span> (your time).</p>
+        </section>
+        <section class="holiday-section">
+          <h3>Sale prices</h3>
+          <table class="holiday-prices">
+            <thead><tr><th>App</th><th>Yearly</th><th>Monthly</th></tr></thead>
+            <tbody>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy">Nurse</span></td><td><s>$29.99</s><strong>$20.99</strong></td><td><s>$5.99</s><strong>$4.19</strong></td></tr>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy">Work</span></td><td><s>$24.99</s><strong>$17.49</strong></td><td><s>$4.99</s><strong>$3.49</strong></td></tr>
+            </tbody>
+          </table>
+          <p class="holiday-small">US prices. The app shows the sale price for your country, in your currency.</p>
+        </section>
+        <section class="holiday-section">
+          <h3>How it works</h3>
+          <ul class="holiday-points">
+            <li><strong>No code needed.</strong> Open the app and the sale prices are already on the Premium screen.</li>
+            <li><strong>The price stays.</strong> You keep the sale price for as long as you keep your plan.</li>
+            <li><strong>Don't see it?</strong> Update the app to the latest version in the App Store.</li>
+          </ul>
+        </section>
+        <div class="holiday-apps">
+          <a class="holiday-app" href="https://apps.apple.com/app/apple-store/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Get on the App Store</small>My Nurse Shift Planner</span></a>
+          <a class="holiday-app" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Get on the App Store</small>My Work Shift Planner</span></a>
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>
