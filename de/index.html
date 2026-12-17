@@ -35,6 +35,9 @@
     <link rel="preload" href="/assets/fonts/nunito-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"My Shift Planner","url":"https://myshiftplanner.app/de/","description":"Private Schichtplaner-Apps für Pflegekräfte und allgemeine Arbeitspläne.","publisher":{"@type":"Organization","name":"My Shift Planner","url":"https://myshiftplanner.app/de/"}},{"@type":"ItemList","name":"My Shift Planner-Apps","itemListElement":[{"@type":"ListItem","position":1,"name":"Mein Pflege Dienstplan","url":"https://myshiftplanner.app/de/nurse/"},{"@type":"ListItem","position":2,"name":"Mein Schichtplan","url":"https://myshiftplanner.app/de/work/"}]}]}</script>
     <link rel="stylesheet" href="/assets/css/styles.css?v=20260819-6">
+    <!-- Christmas / New Year 2026 deal (shows itself only while a deal is live; remove after 4 Jan 2027) -->
+    <link rel="stylesheet" href="/assets/css/holiday-deal.css">
+    <script src="/assets/js/holiday-deal.js"></script>
   <meta property="og:locale" content="de_DE">
 </head>
   <body class="landing-split-page localized-parity">
@@ -55,6 +58,7 @@
 
       <main class="landing-main">
         <section class="landing-section">
+          <div class="holiday-sky" aria-hidden="true"></div>
           <div class="section-inner">
             <div class="landing-head">
 <!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
@@ -66,6 +70,14 @@
               <div class="deal-badge-note" data-deal-ends>Kein Code nötig. Der Rabatt wird in der App automatisch angewendet.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
               </template>
+              <div class="holiday-deal">
+                <button type="button" class="holiday-badge" data-holiday-open aria-haspopup="dialog">
+                  <span class="holiday-tag"><span data-holiday="christmas">Weihnachtsangebot</span><span data-holiday="new-year">Neujahrsangebot</span></span>
+                  <span class="holiday-badge-text"><strong>30 % Rabatt auf Premium in beiden Apps</strong> <span data-holiday="christmas">bis 27. Dez.</span><span data-holiday="new-year">bis 4. Jan.</span></span>
+                  <span class="holiday-badge-more">Zum Angebot <span aria-hidden="true">›</span></span>
+                </button>
+              </div>
+              <p class="holiday-note" data-holiday="christmas new-year">Kein Code nötig. Der Angebotspreis ist schon in der App.</p>
               <h1>Wählen Sie Ihren Dienstplan</h1>
               <p>Wählen Sie den Schichtplaner, der zu Ihrer Rolle passt,<br>Ihr Zeitplan und Ihre Arbeitsweise.</p>
             </div>
@@ -73,7 +85,7 @@
             <div class="landing-grid">
               <article class="landing-card landing-card-live landing-card-nurse">
                 <a class="landing-card-media landing-card-media-link" href="/de/nurse/" aria-label="Geben Sie Mein Pflege Dienstplan ein">
-                  <img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="App-Symbol von Mein Pflege Dienstplan" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="App-Symbol von Mein Pflege Dienstplan" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>Mein Pflege Dienstplan</h2>
@@ -84,7 +96,7 @@
 
               <article class="landing-card landing-card-live landing-card-work">
                 <a class="landing-card-media landing-card-media-link" href="/de/work/" aria-label="Geben Sie Mein Schichtplan ein">
-                  <img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Mein Schichtplan-App-Symbol" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Mein Schichtplan-App-Symbol" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>Mein Schichtplan</h2>
@@ -262,5 +274,62 @@
       </footer>
     </div>
   <script src="/assets/js/localized-nav.js?v=20260819-6" defer></script>
+    <!-- Christmas / New Year 2026 deal: the hat drawing and the deal card opened by the badge -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="santa-hat-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f04a5c"/><stop offset="1" stop-color="#ad1229"/></linearGradient>
+        <radialGradient id="santa-hat-fur" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8ef"/></radialGradient>
+      </defs>
+      <symbol id="santa-hat" viewBox="0 0 150 116">
+        <path d="M18 88 C 22 52, 48 20, 88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 110 60, 114 74, 120 88 Z" fill="url(#santa-hat-red)"/>
+        <path d="M88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 100 34, 95 22, 88 14 Z" fill="#7a0a1b" opacity="0.28"/>
+        <path d="M34 70 C 40 50, 56 32, 76 24" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <rect x="8" y="78" width="122" height="30" rx="15" fill="url(#santa-hat-fur)"/>
+        <g fill="#ffffff"><circle cx="20" cy="80" r="5"/><circle cx="40" cy="78.5" r="5.5"/><circle cx="62" cy="78" r="5.5"/><circle cx="84" cy="78" r="5.5"/><circle cx="106" cy="78.5" r="5.5"/><circle cx="122" cy="80" r="5"/></g>
+        <circle cx="136" cy="56" r="13" fill="url(#santa-hat-fur)"/>
+      </symbol>
+    </svg>
+
+    <dialog class="holiday-dialog" aria-labelledby="holiday-dialog-title">
+      <div class="holiday-dialog-head">
+        <button type="button" class="holiday-close" data-holiday-close aria-label="Schließen">×</button>
+        <span class="holiday-tag"><span data-holiday="christmas">Weihnachtsangebot</span><span data-holiday="new-year">Neujahrsangebot</span></span>
+        <h2 id="holiday-dialog-title">30 % Rabatt auf Premium in beiden Apps</h2>
+        <p>Bei Mein Pflege Dienstplan und Mein Schichtplan sind die monatlichen und jährlichen Premium-Abos 30 % günstiger.</p>
+      </div>
+      <div class="holiday-dialog-body">
+        <section class="holiday-section">
+          <h3>Wann</h3>
+          <ul class="holiday-dates">
+            <li data-deal-row="christmas"><b>Weihnachtsangebot<i class="holiday-now">Jetzt</i></b><span>17.–27. Dez.</span></li>
+            <li data-deal-row="new-year"><b>Neujahrsangebot<i class="holiday-now">Jetzt</i></b><span>27. Dez. – 4. Jan.</span></li>
+          </ul>
+          <p class="holiday-small">Dieses Angebot endet am <span data-holiday-ends><span data-holiday="christmas">27. Dezember</span><span data-holiday="new-year">4. Januar</span></span> (Ihre Ortszeit).</p>
+        </section>
+        <section class="holiday-section">
+          <h3>Angebotspreise</h3>
+          <table class="holiday-prices">
+            <thead><tr><th>App</th><th>Jährlich</th><th>Monatlich</th></tr></thead>
+            <tbody>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy">Pflege</span></td><td><s>29,99 €</s><strong>20,99 €</strong></td><td><s>6,99 €</s><strong>4,89 €</strong></td></tr>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy">Schicht</span></td><td><s>29,99 €</s><strong>20,99 €</strong></td><td><s>5,99 €</s><strong>4,19 €</strong></td></tr>
+            </tbody>
+          </table>
+          <p class="holiday-small">Preise in Deutschland. Die App zeigt den Preis für Ihr Land in Ihrer Währung.</p>
+        </section>
+        <section class="holiday-section">
+          <h3>So funktioniert's</h3>
+          <ul class="holiday-points">
+            <li><strong>Kein Code nötig.</strong> Öffnen Sie die App: Die Angebotspreise stehen schon auf dem Premium-Bildschirm.</li>
+            <li><strong>Der Preis bleibt.</strong> Sie behalten den Angebotspreis, solange Sie Ihr Abo behalten.</li>
+            <li><strong>Kein Angebot zu sehen?</strong> Aktualisieren Sie die App im App Store auf die neueste Version.</li>
+          </ul>
+        </section>
+        <div class="holiday-apps">
+          <a class="holiday-app" href="https://apps.apple.com/app/apple-store/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Laden im App Store</small>Mein Pflege Dienstplan</span></a>
+          <a class="holiday-app" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Laden im App Store</small>Mein Schichtplan</span></a>
+        </div>
+      </div>
+    </dialog>
 </body>
 </html>

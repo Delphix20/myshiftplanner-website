@@ -35,6 +35,9 @@
     <link rel="preload" href="/assets/fonts/nunito-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"My Shift Planner","url":"https://myshiftplanner.app/ja/","description":"看護師および一般的な勤務スケジュール用のプライベート シフト プランナー アプリ。","publisher":{"@type":"Organization","name":"My Shift Planner","url":"https://myshiftplanner.app/ja/"}},{"@type":"ItemList","name":"My Shift Planner アプリ","itemListElement":[{"@type":"ListItem","position":1,"name":"看護師シフト管理","url":"https://myshiftplanner.app/ja/nurse/"},{"@type":"ListItem","position":2,"name":"シフト管理・勤務表カレンダー","url":"https://myshiftplanner.app/ja/work/"}]}]}</script>
     <link rel="stylesheet" href="/assets/css/styles.css?v=20260819-6">
+    <!-- Christmas / New Year 2026 deal (shows itself only while a deal is live; remove after 4 Jan 2027) -->
+    <link rel="stylesheet" href="/assets/css/holiday-deal.css">
+    <script src="/assets/js/holiday-deal.js"></script>
   <meta property="og:locale" content="ja_JP">
 </head>
   <body class="landing-split-page localized-parity">
@@ -55,6 +58,7 @@
 
       <main class="landing-main">
         <section class="landing-section">
+          <div class="holiday-sky" aria-hidden="true"></div>
           <div class="section-inner">
             <div class="landing-head">
 <!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
@@ -66,6 +70,14 @@
               <div class="deal-badge-note" data-deal-ends>コードは不要です。割引はアプリ内で自動的に適用されます。</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
               </template>
+              <div class="holiday-deal">
+                <button type="button" class="holiday-badge" data-holiday-open aria-haspopup="dialog">
+                  <span class="holiday-tag"><span data-holiday="christmas">ホリデーセール</span><span data-holiday="new-year">新年セール</span></span>
+                  <span class="holiday-badge-text"><strong>2つのアプリのPremiumが30%オフ</strong> <span data-holiday="christmas">12月27日まで</span><span data-holiday="new-year">1月4日まで</span></span>
+                  <span class="holiday-badge-more">詳しく見る <span aria-hidden="true">›</span></span>
+                </button>
+              </div>
+              <p class="holiday-note" data-holiday="christmas new-year">コード不要。セール価格はアプリにすでに表示されています。</p>
               <h1>プランナーを選ぶ</h1>
               <p>あなたの役割に合ったシフトプランナーをお選びください。<br>あなたのスケジュールと働き方。</p>
             </div>
@@ -73,7 +85,7 @@
             <div class="landing-grid">
               <article class="landing-card landing-card-live landing-card-nurse">
                 <a class="landing-card-media landing-card-media-link" href="/ja/nurse/" aria-label="看護師シフト管理を入力してください">
-                  <img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="看護師シフト管理 アプリアイコン" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="看護師シフト管理 アプリアイコン" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>看護師シフト管理</h2>
@@ -84,7 +96,7 @@
 
               <article class="landing-card landing-card-live landing-card-work">
                 <a class="landing-card-media landing-card-media-link" href="/ja/work/" aria-label="シフト管理・勤務表カレンダーを入力してください">
-                  <img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="シフト管理・勤務表カレンダー アプリアイコン" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="シフト管理・勤務表カレンダー アプリアイコン" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>シフト管理・勤務表カレンダー</h2>
@@ -262,5 +274,62 @@
       </footer>
     </div>
   <script src="/assets/js/localized-nav.js?v=20260819-6" defer></script>
+    <!-- Christmas / New Year 2026 deal: the hat drawing and the deal card opened by the badge -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="santa-hat-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f04a5c"/><stop offset="1" stop-color="#ad1229"/></linearGradient>
+        <radialGradient id="santa-hat-fur" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8ef"/></radialGradient>
+      </defs>
+      <symbol id="santa-hat" viewBox="0 0 150 116">
+        <path d="M18 88 C 22 52, 48 20, 88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 110 60, 114 74, 120 88 Z" fill="url(#santa-hat-red)"/>
+        <path d="M88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 100 34, 95 22, 88 14 Z" fill="#7a0a1b" opacity="0.28"/>
+        <path d="M34 70 C 40 50, 56 32, 76 24" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <rect x="8" y="78" width="122" height="30" rx="15" fill="url(#santa-hat-fur)"/>
+        <g fill="#ffffff"><circle cx="20" cy="80" r="5"/><circle cx="40" cy="78.5" r="5.5"/><circle cx="62" cy="78" r="5.5"/><circle cx="84" cy="78" r="5.5"/><circle cx="106" cy="78.5" r="5.5"/><circle cx="122" cy="80" r="5"/></g>
+        <circle cx="136" cy="56" r="13" fill="url(#santa-hat-fur)"/>
+      </symbol>
+    </svg>
+
+    <dialog class="holiday-dialog" aria-labelledby="holiday-dialog-title">
+      <div class="holiday-dialog-head">
+        <button type="button" class="holiday-close" data-holiday-close aria-label="閉じる">×</button>
+        <span class="holiday-tag"><span data-holiday="christmas">ホリデーセール</span><span data-holiday="new-year">新年セール</span></span>
+        <h2 id="holiday-dialog-title">2つのアプリのPremiumが30%オフ</h2>
+        <p>看護師シフト管理とシフト管理・勤務表カレンダーの月額・年額Premiumプランが30%オフです。</p>
+      </div>
+      <div class="holiday-dialog-body">
+        <section class="holiday-section">
+          <h3>期間</h3>
+          <ul class="holiday-dates">
+            <li data-deal-row="christmas"><b>ホリデーセール<i class="holiday-now">開催中</i></b><span>12月17日〜12月27日</span></li>
+            <li data-deal-row="new-year"><b>新年セール<i class="holiday-now">開催中</i></b><span>12月27日〜1月4日</span></li>
+          </ul>
+          <p class="holiday-small">このセールは<span data-holiday-ends><span data-holiday="christmas">12月27日</span><span data-holiday="new-year">1月4日</span></span>（現地時間）に終了します。</p>
+        </section>
+        <section class="holiday-section">
+          <h3>セール価格</h3>
+          <table class="holiday-prices">
+            <thead><tr><th>アプリ</th><th>年額</th><th>月額</th></tr></thead>
+            <tbody>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy">看護師</span></td><td><s>¥3,900</s><strong>¥2,700</strong></td><td><s>¥800</s><strong>¥560</strong></td></tr>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy">勤務表</span></td><td><s>¥4,000</s><strong>¥2,800</strong></td><td><s>¥800</s><strong>¥560</strong></td></tr>
+            </tbody>
+          </table>
+          <p class="holiday-small">日本の価格です。アプリにはお住まいの国の価格が表示されます。</p>
+        </section>
+        <section class="holiday-section">
+          <h3>ご利用方法</h3>
+          <ul class="holiday-points">
+            <li><strong>コード不要。</strong> アプリを開くと、Premium画面にセール価格が表示されています。</li>
+            <li><strong>価格はそのまま。</strong> プランを続ける限り、セール価格のままご利用いただけます。</li>
+            <li><strong>表示されない場合は、</strong> App Storeでアプリを最新バージョンにアップデートしてください。</li>
+          </ul>
+        </section>
+        <div class="holiday-apps">
+          <a class="holiday-app" href="https://apps.apple.com/app/apple-store/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>App Storeでダウンロード</small>看護師シフト管理</span></a>
+          <a class="holiday-app" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>App Storeでダウンロード</small>シフト管理・勤務表カレンダー</span></a>
+        </div>
+      </div>
+    </dialog>
 </body>
 </html>

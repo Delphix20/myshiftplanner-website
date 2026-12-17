@@ -35,6 +35,9 @@
     <link rel="preload" href="/assets/fonts/nunito-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"My Shift Planner","url":"https://myshiftplanner.app/es/","description":"Aplicaciones privadas de planificación de turnos para enfermeras y horarios de trabajo generales.","publisher":{"@type":"Organization","name":"My Shift Planner","url":"https://myshiftplanner.app/es/"}},{"@type":"ItemList","name":"Aplicaciones My Shift Planner","itemListElement":[{"@type":"ListItem","position":1,"name":"Mis Turnos de Enfermería","url":"https://myshiftplanner.app/es/nurse/"},{"@type":"ListItem","position":2,"name":"Mis Turnos de Trabajo","url":"https://myshiftplanner.app/es/work/"}]}]}</script>
     <link rel="stylesheet" href="/assets/css/styles.css?v=20260819-6">
+    <!-- Christmas / New Year 2026 deal (shows itself only while a deal is live; remove after 4 Jan 2027) -->
+    <link rel="stylesheet" href="/assets/css/holiday-deal.css">
+    <script src="/assets/js/holiday-deal.js"></script>
   <meta property="og:locale" content="es_ES">
 </head>
   <body class="landing-split-page localized-parity">
@@ -55,6 +58,7 @@
 
       <main class="landing-main">
         <section class="landing-section">
+          <div class="holiday-sky" aria-hidden="true"></div>
           <div class="section-inner">
             <div class="landing-head">
 <!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
@@ -66,6 +70,14 @@
               <div class="deal-badge-note" data-deal-ends>Sin código. El descuento se aplica automáticamente en la app.</div>
               <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
               </template>
+              <div class="holiday-deal">
+                <button type="button" class="holiday-badge" data-holiday-open aria-haspopup="dialog">
+                  <span class="holiday-tag"><span data-holiday="christmas">Oferta de Navidad</span><span data-holiday="new-year">Oferta de Año Nuevo</span></span>
+                  <span class="holiday-badge-text"><strong>30 % de descuento en Premium en las dos apps</strong> <span data-holiday="christmas">hasta el 27 de dic.</span><span data-holiday="new-year">hasta el 4 de ene.</span></span>
+                  <span class="holiday-badge-more">Ver la oferta <span aria-hidden="true">›</span></span>
+                </button>
+              </div>
+              <p class="holiday-note" data-holiday="christmas new-year">Sin código. El precio de oferta ya está en la app.</p>
               <h1>Elige tu planificador</h1>
               <p>Elija el planificador de turnos que se adapte a su función,<br>tu horario y tu forma de trabajar.</p>
             </div>
@@ -73,7 +85,7 @@
             <div class="landing-grid">
               <article class="landing-card landing-card-live landing-card-nurse">
                 <a class="landing-card-media landing-card-media-link" href="/es/nurse/" aria-label="Introduzca Mis Turnos de Enfermería">
-                  <img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="Icono de la aplicación Mis Turnos de Enfermería" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/nurse-icon-256.webp" width="256" height="256" alt="Icono de la aplicación Mis Turnos de Enfermería" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>Mis Turnos de Enfermería</h2>
@@ -84,7 +96,7 @@
 
               <article class="landing-card landing-card-live landing-card-work">
                 <a class="landing-card-media landing-card-media-link" href="/es/work/" aria-label="Introduzca Mis Turnos de Trabajo">
-                  <img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Icono de la aplicación Mis Turnos de Trabajo" decoding="async">
+                  <span class="icon-wrap"><img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Icono de la aplicación Mis Turnos de Trabajo" decoding="async"><svg class="santa-hat" viewBox="0 0 150 116" aria-hidden="true" focusable="false"><use href="#santa-hat"/></svg></span>
                 </a>
                 <div class="landing-card-copy">
                   <h2>Mis Turnos de Trabajo</h2>
@@ -262,5 +274,62 @@
       </footer>
     </div>
   <script src="/assets/js/localized-nav.js?v=20260819-6" defer></script>
+    <!-- Christmas / New Year 2026 deal: the hat drawing and the deal card opened by the badge -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="santa-hat-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f04a5c"/><stop offset="1" stop-color="#ad1229"/></linearGradient>
+        <radialGradient id="santa-hat-fur" cx="0.38" cy="0.3" r="0.85"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8ef"/></radialGradient>
+      </defs>
+      <symbol id="santa-hat" viewBox="0 0 150 116">
+        <path d="M18 88 C 22 52, 48 20, 88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 110 60, 114 74, 120 88 Z" fill="url(#santa-hat-red)"/>
+        <path d="M88 14 C 114 10, 134 24, 138 52 C 128 42, 114 38, 104 46 C 100 34, 95 22, 88 14 Z" fill="#7a0a1b" opacity="0.28"/>
+        <path d="M34 70 C 40 50, 56 32, 76 24" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <rect x="8" y="78" width="122" height="30" rx="15" fill="url(#santa-hat-fur)"/>
+        <g fill="#ffffff"><circle cx="20" cy="80" r="5"/><circle cx="40" cy="78.5" r="5.5"/><circle cx="62" cy="78" r="5.5"/><circle cx="84" cy="78" r="5.5"/><circle cx="106" cy="78.5" r="5.5"/><circle cx="122" cy="80" r="5"/></g>
+        <circle cx="136" cy="56" r="13" fill="url(#santa-hat-fur)"/>
+      </symbol>
+    </svg>
+
+    <dialog class="holiday-dialog" aria-labelledby="holiday-dialog-title">
+      <div class="holiday-dialog-head">
+        <button type="button" class="holiday-close" data-holiday-close aria-label="Cerrar">×</button>
+        <span class="holiday-tag"><span data-holiday="christmas">Oferta de Navidad</span><span data-holiday="new-year">Oferta de Año Nuevo</span></span>
+        <h2 id="holiday-dialog-title">30 % de descuento en Premium en las dos apps</h2>
+        <p>Mis Turnos de Enfermería y Mis Turnos de Trabajo tienen un 30 % de descuento en los planes Premium mensual y anual.</p>
+      </div>
+      <div class="holiday-dialog-body">
+        <section class="holiday-section">
+          <h3>Cuándo</h3>
+          <ul class="holiday-dates">
+            <li data-deal-row="christmas"><b>Oferta de Navidad<i class="holiday-now">Ahora</i></b><span>17 – 27 de dic.</span></li>
+            <li data-deal-row="new-year"><b>Oferta de Año Nuevo<i class="holiday-now">Ahora</i></b><span>27 de dic. – 4 de ene.</span></li>
+          </ul>
+          <p class="holiday-small">Esta oferta termina el <span data-holiday-ends><span data-holiday="christmas">27 de diciembre</span><span data-holiday="new-year">4 de enero</span></span> (hora local).</p>
+        </section>
+        <section class="holiday-section">
+          <h3>Precios de oferta</h3>
+          <table class="holiday-prices">
+            <thead><tr><th>App</th><th>Anual</th><th>Mensual</th></tr></thead>
+            <tbody>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy">Enfermería</span></td><td><s>25,99 €</s><strong>17,99 €</strong></td><td><s>4,99 €</s><strong>3,49 €</strong></td></tr>
+              <tr><td><span class="holiday-app-name"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy">Trabajo</span></td><td><s>29,99 €</s><strong>20,99 €</strong></td><td><s>5,99 €</s><strong>4,19 €</strong></td></tr>
+            </tbody>
+          </table>
+          <p class="holiday-small">Precios de España. La app muestra el precio de tu país, en tu moneda.</p>
+        </section>
+        <section class="holiday-section">
+          <h3>Cómo funciona</h3>
+          <ul class="holiday-points">
+            <li><strong>Sin código.</strong> Abre la app y los precios de oferta ya aparecen en la pantalla Premium.</li>
+            <li><strong>El precio se mantiene.</strong> Conservas el precio de oferta mientras mantengas tu plan.</li>
+            <li><strong>¿No la ves?</strong> Actualiza la app a la última versión en el App Store.</li>
+          </ul>
+        </section>
+        <div class="holiday-apps">
+          <a class="holiday-app" href="https://apps.apple.com/app/apple-store/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/nurse-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Descargar en el App Store</small>Mis Turnos de Enfermería</span></a>
+          <a class="holiday-app" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" data-app-store-placement="holiday_deal_card"><img src="/assets/images/optimized/work-icon-128.webp" width="128" height="128" alt="" loading="lazy"><span><small>Descargar en el App Store</small>Mis Turnos de Trabajo</span></a>
+        </div>
+      </div>
+    </dialog>
 </body>
 </html>
