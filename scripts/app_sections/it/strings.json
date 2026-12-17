@@ -1,0 +1,150 @@
+{
+  "labels": {
+    "home": "Home",
+    "features": "Funzioni",
+    "guides": "Guide",
+    "support": "Assistenza",
+    "contact": "Contatti",
+    "privacy": "Privacy",
+    "discounts": "Sconti",
+    "about": "Chi siamo",
+    "nurse_planner": "Turni Infermieri",
+    "work_planner": "Turni di Lavoro",
+    "all_planners": "Tutte le app",
+    "all_guides": "Tutte le guide",
+    "nurse_support": "Assistenza Turni Infermieri",
+    "work_support": "Assistenza Turni di Lavoro",
+    "nurse_privacy": "Privacy Turni Infermieri",
+    "work_privacy": "Privacy Turni di Lavoro",
+    "nav_aria": "Navigazione principale",
+    "footer_aria": "Piè di pagina",
+    "breadcrumb_aria": "Percorso di navigazione",
+    "open_menu": "Apri il menu",
+    "app_icon_alt": "Icona dell'app {name}",
+    "site_icon_alt": "Icona di My Shift Planner"
+  },
+  "taglines": {
+    "nurse": "Calendario dei turni e stima della paga per infermieri",
+    "work": "Calendario dei turni e stima della paga per chi lavora a turni",
+    "site": "Organizzazione privata dei turni per chi lavora a turni"
+  },
+  "privacy": {
+    "title": "{name}: informativa sulla privacy e condizioni d'uso",
+    "description": "Come {name} gestisce i tuoi dati: cosa resta sul dispositivo, sincronizzazione iCloud facoltativa, statistiche, abbonamenti e condizioni d'uso.",
+    "h1": "Informativa sulla privacy e condizioni d'uso",
+    "last_updated": "Ultimo aggiornamento:",
+    "nurse_date": "15 ottobre 2026",
+    "work_date": "16 ottobre 2026",
+    "translation_note": "Questa è una traduzione: fa fede la versione inglese."
+  },
+  "work_support": {
+    "title": "I Miei Turni di Lavoro: assistenza e domande frequenti",
+    "description": "Risposte su turni, turnazioni, profili di lavoro, stima della paga, promemoria, esportazioni, sincronizzazione iCloud e abbonamenti dell'app.",
+    "h1": "Domande frequenti",
+    "intro": "Risposte rapide su turni, turnazioni, profili di lavoro, stima della paga, promemoria, esportazioni, abbonamenti e privacy nell'app I Miei Turni di Lavoro.",
+    "faq": [
+      [
+        "A cosa serve l'app I Miei Turni di Lavoro?",
+        "È un'app personale per organizzare i turni, pensata per chi ha orari di lavoro che cambiano. Riunisce in un unico calendario turni, turnazioni, promemoria, profili di lavoro, ore e retribuzione stimata, con esportazioni mensili e annuali."
+      ],
+      [
+        "A chi è rivolta l'app?",
+        "A chi lavora a turni nel commercio, nella ristorazione e negli hotel, nell'industria, nella logistica, nella vigilanza, nei trasporti, nei servizi pubblici e in tutti i lavori in cui giorni, sere e notti cambiano. Se lavori come infermiere o in ambito sanitario, c'è l'app I Miei Turni Infermieri, pensata proprio per te."
+      ],
+      [
+        "Posso gestire più lavori o luoghi di lavoro?",
+        "Sì. Puoi creare fino a 10 profili di lavoro, uno per ogni lavoro, sede o contratto, e vedere tutti i tuoi turni in un unico calendario."
+      ],
+      [
+        "Quali tipi di turno posso registrare?",
+        "Diurno, serale, notturno, reperibilità, disponibilità, straordinario, turno spezzato, doppio turno, formazione, riunione, ferie, malattia, permesso non retribuito e turno annullato."
+      ],
+      [
+        "Posso applicare turnazioni che si ripetono?",
+        "Sì. Gli schemi di turnazione predefiniti, come 5/2, 4/3, 3/4, 4-on/4-off (4 giorni sì e 4 no), 2-2-3, DuPont e 6/2, solo weekend e weekend alterni, riempiono le settimane successive a partire da una data di inizio. Puoi anche creare il tuo schema settimanale e poi modificare comunque i singoli giorni."
+      ],
+      [
+        "Posso aggiungere velocemente lo stesso turno in più giorni?",
+        "Sì. Con l'inserimento rapido su più giorni imposti un turno una sola volta e lo aggiungi a più date in un colpo solo."
+      ],
+      [
+        "L'app calcola la paga?",
+        "Stima la tua paga in base alle impostazioni che inserisci, come tariffa oraria, maggiorazioni, maggiorazioni del weekend, regole per gli straordinari, pause non retribuite e bonus, con totali settimanali, mensili e annuali. Sono stime per organizzarti, non calcoli ufficiali della busta paga."
+      ],
+      [
+        "Come funzionano i promemoria dei turni?",
+        "Attiva i promemoria e consenti le notifiche sul tuo iPhone. L'app programma così dei promemoria locali prima dei turni in arrivo, con l'anticipo che scegli tu."
+      ],
+      [
+        "Serve un account?",
+        "No. L'app funziona sul tuo iPhone o iPad senza account: il calendario si apre subito e i tuoi turni restano sul tuo dispositivo."
+      ],
+      [
+        "L'app si sincronizza con iCloud?",
+        "Sì, se attivi la sincronizzazione iCloud. I dati del tuo calendario vengono sincronizzati in modo privato, tramite il tuo account Apple, sugli altri tuoi dispositivi compatibili."
+      ],
+      [
+        "Posso vedere i miei turni nel Calendario di Apple?",
+        "Sì, se attivi l'opzione. L'app crea un proprio calendario nell'app Calendario di Apple e ci tiene aggiornati i tuoi prossimi turni. Puoi disattivarla in qualsiasi momento."
+      ],
+      [
+        "Posso esportare i miei turni?",
+        "Sì. L'app crea report CSV e PDF per un mese o per un anno, che puoi salvare, stampare o condividere."
+      ],
+      [
+        "Le esportazioni e i riepiloghi della paga sono documenti ufficiali?",
+        "No. Servono per organizzarti e per tenere traccia dei turni per conto tuo. Controlla sempre i turni ufficiali, le buste paga e le registrazioni del tuo datore di lavoro nei suoi sistemi."
+      ],
+      [
+        "Cosa succede se viaggio in un altro fuso orario?",
+        "Ogni profilo di lavoro ha il proprio fuso orario, quindi i tuoi turni restano legati agli orari che hai inserito per quel luogo di lavoro."
+      ],
+      [
+        "Come funzionano gli abbonamenti?",
+        "L'app si scarica gratis e Premium è un abbonamento mensile o annuale con 7 giorni di prova gratuita. Apple gestisce pagamenti, rinnovi e disdette tramite il tuo account App Store, e puoi ripristinare gli acquisti direttamente nell'app."
+      ],
+      [
+        "Come posso contattare l'assistenza?",
+        "Scrivi a hello@myshiftplanner.app con la tua domanda, una breve descrizione del problema e, se possibile, uno screenshot."
+      ]
+    ]
+  },
+  "work_contact": {
+    "title": "Contatta I Miei Turni di Lavoro",
+    "description": "Contatta I Miei Turni di Lavoro per assistenza, domande sull'app, sconti per la tua azienda o collaborazioni. Scrivi a hello@myshiftplanner.app.",
+    "eyebrow": "Contatti",
+    "h1": "Scrivici",
+    "intro": "Per assistenza, domande sulle funzioni, richieste di sconti per il tuo luogo di lavoro o collaborazioni, scrivi all'indirizzo qui sotto.",
+    "email_title": "Email",
+    "email_text": "Il contatto principale per assistenza, domande sull'app e richieste delle aziende.",
+    "store_title": "Scheda sull'App Store",
+    "store_text": "Scopri l'app, i suoi screenshot e i dettagli dell'abbonamento sull'App Store.",
+    "store_link": "Apri l'App Store"
+  },
+  "app_guides": {
+    "nurse": {
+      "title": "Guide per infermieri | I Miei Turni Infermieri",
+      "description": "Guide per infermieri: confronto tra le app per i turni, come organizzare i turni da 12 ore di giorno e di notte e come dormire meglio con le notti.",
+      "eyebrow": "Guide per infermieri",
+      "h1": "Guide sui turni degli infermieri",
+      "intro": "Confronta le app per i turni degli infermieri, organizza i turni da 12 ore di giorno e di notte e scopri come dormire meglio quando fai le notti. Per i dati ufficiali fanno fede il piano turni e la busta paga del tuo datore di lavoro.",
+      "all_guides_text": "Cerchi altro? Guarda tutte le guide e gli strumenti.",
+      "cta_kicker": "Vuoi creare il tuo calendario?",
+      "cta_title": "Organizza i tuoi turni con I Miei Turni Infermieri",
+      "cta_text": "Turni, turnazioni, ore e retribuzione stimata per infermieri in un calendario privato su iPhone e iPad.",
+      "cta_button": "Scopri l'app"
+    },
+    "work": {
+      "title": "Guide sul lavoro a turni | I Miei Turni di Lavoro",
+      "description": "Guide e strumenti gratuiti per il lavoro a turni: turnazioni 2-2-3 e 4-on/4-off, turni di notte, più lavori e un calcolatore gratuito della paga.",
+      "eyebrow": "Guide sul lavoro a turni",
+      "h1": "Guide per organizzare il lavoro a turni",
+      "intro": "Scopri come funzionano le turnazioni più comuni, gestisci più lavori nello stesso mese e usa gli strumenti gratuiti per vedere in anteprima un piano turni o stimare la tua paga. Per i dati ufficiali fanno fede il piano turni e la busta paga del tuo datore di lavoro.",
+      "all_guides_text": "Cerchi altro? Guarda tutte le guide e gli strumenti.",
+      "cta_kicker": "Vuoi creare il tuo calendario?",
+      "cta_title": "Organizza i tuoi turni con I Miei Turni di Lavoro",
+      "cta_text": "Turni, turnazioni, ore e retribuzione stimata per qualsiasi lavoro a turni in un calendario privato su iPhone e iPad.",
+      "cta_button": "Scopri l'app"
+    }
+  }
+}

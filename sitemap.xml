@@ -2,11 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://myshiftplanner.app/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -18,17 +19,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -40,6 +43,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
@@ -51,6 +55,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
@@ -62,6 +67,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -73,44 +79,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/nurse/guides/dienstplan-apps-pflege/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/dienstplan-apps-pflege/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -122,17 +132,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -144,6 +156,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
@@ -155,105 +168,115 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/de/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -265,6 +288,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
@@ -276,6 +300,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
@@ -287,6 +312,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -298,44 +324,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/nurse/guides/apps-turnos-enfermeria/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/apps-turnos-enfermeria/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -347,17 +377,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -369,6 +401,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
@@ -380,105 +413,115 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/es/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -490,6 +533,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
@@ -501,6 +545,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
@@ -512,6 +557,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -523,44 +569,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/nurse/guides/applications-planning-infirmier/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/applications-planning-infirmier/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -572,17 +622,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -594,6 +646,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
@@ -605,94 +658,103 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/fr/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
@@ -704,17 +766,259 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
   </url>
   <url>
-    <loc>https://myshiftplanner.app/ja/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://myshiftplanner.app/it/</loc>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/about/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/guides/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/contact.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/nurse/support.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/contact.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/guides/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/guides/multiple-workplaces/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/guides/night-shift-planning/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/guides/shift-pay-calculator/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/it/work/support.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
+  </url>
+  <url>
+    <loc>https://myshiftplanner.app/ja/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -726,6 +1030,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
@@ -737,6 +1042,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
@@ -748,6 +1054,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -759,44 +1066,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/nurse/guides/kangoshi-shift-app/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/kangoshi-shift-app/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -808,17 +1119,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -830,6 +1143,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
@@ -841,94 +1155,103 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/ja/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
@@ -940,6 +1263,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -951,17 +1275,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
@@ -983,17 +1309,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -1010,17 +1338,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -1032,17 +1362,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/" />
@@ -1054,6 +1386,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/about/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/about/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/about/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/about/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/about/" />
@@ -1065,6 +1398,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/guides/" />
@@ -1076,6 +1410,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/" />
@@ -1087,44 +1422,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/nurse/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/nurse/guides/apps-escala-de-plantao/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/apps-escala-de-plantao/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/night-shift-sleep-schedule-for-nurses/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/guides/nurse-12-hour-shift-schedule/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/guides/nurse-12-hour-shift-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/guides/nurse-12-hour-shift-schedule/" />
@@ -1136,17 +1475,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/healthcarestaffdiscount/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/healthcarestaffdiscount/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/healthcarestaffdiscount/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/nurse/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/privacy.html" />
@@ -1158,6 +1499,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/nurse/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/nurse/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/nurse/support.html" />
@@ -1169,94 +1511,103 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/pt-br/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />
@@ -1268,109 +1619,118 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/contact.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/contact.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/2-2-3-shift-schedule/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/2-2-3-shift-schedule/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/4-on-4-off-shift-pattern/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/4-on-4-off-shift-pattern/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/multiple-workplaces/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/multiple-workplaces/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/multiple-workplaces/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/multiple-workplaces/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/night-shift-planning/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/night-shift-planning/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/night-shift-planning/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/night-shift-planning/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/rotating-shift-schedule-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/rotating-shift-schedule-generator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/shift-pay-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-pay-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-pay-calculator/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-pay-calculator/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/guides/shift-rotation-patterns/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/guides/shift-rotation-patterns/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/guides/shift-rotation-patterns/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/guides/shift-rotation-patterns/" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/privacy.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/privacy.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/privacy.html" />
   </url>
   <url>
     <loc>https://myshiftplanner.app/work/support.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/support.html" />
     <xhtml:link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/support.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/support.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/support.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/support.html" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/support.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/support.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/support.html" />

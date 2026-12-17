@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/assets/js/attribution.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-work-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-work-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-work-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon-work.png">
+    <title>App per i turni di lavoro: turni, ore e stipendio</title>
+    <meta name="description" content="App per i turni su iPhone e iPad: pianifica turnazioni, conta ore e straordinari e stima lo stipendio per uno o più lavori. Nessun account necessario.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://myshiftplanner.app/it/work/">
+    <link rel="alternate" hreflang="en" href="https://myshiftplanner.app/work/">
+<link rel="alternate" hreflang="es" href="https://myshiftplanner.app/es/work/">
+<link rel="alternate" hreflang="fr" href="https://myshiftplanner.app/fr/work/">
+<link rel="alternate" hreflang="de" href="https://myshiftplanner.app/de/work/">
+<link rel="alternate" hreflang="pt-BR" href="https://myshiftplanner.app/pt-br/work/">
+<link rel="alternate" hreflang="ja" href="https://myshiftplanner.app/ja/work/">
+<link rel="alternate" hreflang="it" href="https://myshiftplanner.app/it/work/">
+<link rel="alternate" hreflang="x-default" href="https://myshiftplanner.app/work/">
+<meta property="og:type" content="website">
+    <meta property="og:site_name" content="My Shift Planner">
+    <meta property="og:title" content="I Miei Turni di Lavoro">
+    <meta property="og:description" content="Calendario dei turni privato, registro delle ore e stima della paga per orari che cambiano e più luoghi di lavoro.">
+    <meta property="og:url" content="https://myshiftplanner.app/it/work/">
+    <meta property="og:image" content="https://myshiftplanner.app/assets/images/social/my-work-shift-planner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="My Work Shift Planner calendar and app icon">
+    <meta name="twitter:image" content="https://myshiftplanner.app/assets/images/social/my-work-shift-planner.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" type="application/atom+xml" title="My Shift Planner Guides" href="https://myshiftplanner.app/feed.xml">
+    <meta name="apple-itunes-app" content="app-id=6769349635">
+    <link rel="preload" href="/assets/fonts/nunito-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "I Miei Turni di Lavoro",
+    "url": "https://myshiftplanner.app/it/work/",
+    "description": "Un'app per i turni di lavoro su iPhone e iPad: calendario dei turni personale, conteggio delle ore e stima dello stipendio per chi ha orari che cambiano o più lavori.",
+    "image": "https://myshiftplanner.app/assets/images/workapp-icon.png",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Productivity",
+    "operatingSystem": "iOS 18.0 or later, iPadOS 18.0 or later",
+    "downloadUrl": "https://apps.apple.com/it/app/id6769349635",
+    "installUrl": "https://apps.apple.com/it/app/id6769349635",
+    "sameAs": [
+      "https://apps.apple.com/it/app/id6769349635"
+    ],
+    "featureList": [
+      "Calendario mensile dei turni",
+      "Mattina, pomeriggio, notte, straordinari, disponibilità, reperibilità, turni spezzati, doppi turni, formazione e ferie",
+      "Turnazioni predefinite e inserimento rapido su più giorni",
+      "Ore, straordinari e stipendio stimato con maggiorazioni e bonus",
+      "Fino a 10 profili di lavoro per impieghi, sedi o contratti",
+      "Promemoria prima dei turni e widget per la schermata Home",
+      "Esportazione in CSV e PDF",
+      "Nessun account necessario; sincronizzazione iCloud facoltativa"
+    ],
+    "isAccessibleForFree": true,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Download gratuito",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "name": "Premium mensile",
+        "price": "5.99",
+        "priceCurrency": "EUR",
+        "eligibleRegion": {
+          "@type": "Country",
+          "name": "IT"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "5.99",
+          "priceCurrency": "EUR",
+          "billingDuration": 1,
+          "unitCode": "MON"
+        },
+        "description": "Abbonamento con rinnovo automatico e 7 giorni di prova gratuita."
+      },
+      {
+        "@type": "Offer",
+        "name": "Premium annuale",
+        "price": "29.99",
+        "priceCurrency": "EUR",
+        "eligibleRegion": {
+          "@type": "Country",
+          "name": "IT"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "29.99",
+          "priceCurrency": "EUR",
+          "billingDuration": 1,
+          "unitCode": "ANN"
+        },
+        "description": "Abbonamento con rinnovo automatico e 7 giorni di prova gratuita."
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "My Shift Planner",
+      "url": "https://myshiftplanner.app/about/"
+    },
+    "inLanguage": "it"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qual è la migliore app per chi lavora su turni?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dipende da chi prepara i turni. Se la tua azienda li pubblica in un'app di squadra, usa quella per gli scambi e le approvazioni. Se invece vuoi un calendario personale per i tuoi turni, le tue ore e il tuo stipendio su iPhone o iPad, I Miei Turni di Lavoro è fatta apposta: turnazioni, tanti tipi di turno, più lavori, promemoria ed esportazione in PDF o CSV, senza creare un account."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto costa I Miei Turni di Lavoro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il download è gratuito. In Italia Premium costa 5,99 € al mese o 29,99 € all'anno, con 7 giorni di prova gratuita per entrambi i piani. Negli altri Paesi il prezzo è diverso."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso inserire turnazioni come il 2-2-3?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì. Le turnazioni predefinite riempiono le settimane successive a partire da una data di inizio, e puoi sempre modificare i singoli giorni."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso tenere il conto di ore e stipendio per più lavori?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì. Puoi creare fino a 10 profili di lavoro, per esempio uno per impiego, sede o contratto, e vedere tutti i turni in un unico calendario. Partendo da tariffa oraria, maggiorazioni, regole per gli straordinari, pause non retribuite e bonus, l'app stima le ore e lo stipendio del mese. È una stima per organizzarti, non una busta paga."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Serve un account? Dove vengono salvati i miei dati?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, non serve un account. I tuoi turni vengono salvati sul tuo iPhone o iPad. Se vuoi, puoi attivare la sincronizzazione iCloud per ritrovarli anche sugli altri dispositivi Apple."
+        }
+      }
+    ]
+  }
+]
+    </script>
+    <link rel="stylesheet" href="/assets/css/styles.css?v=20260819-6">
+    <style>
+      :root {
+        --bg-primary: #f2f7ff;
+        --bg-secondary: #eef4ff;
+        --bg-tint: #dfe9ff;
+        --text-strong: #10324c;
+        --text-body: #54607d;
+        --text-soft: #7d88a4;
+        --line-soft: rgba(255, 255, 255, 0.76);
+        --line-strong: #d3def4;
+        --line-deep: #c2d2ef;
+        --glass-fill: rgba(255, 255, 255, 0.56);
+        --glass-fill-strong: rgba(255, 255, 255, 0.76);
+        --glass-shadow: rgba(54, 93, 155, 0.14);
+        --teal: #7d95f6;
+        --sky: #b5cbff;
+        --apricot: #a8bdf0;
+        --lilac: #ced8ff;
+        --sage: #dbe8ff;
+        --coral: #8ca4e0;
+        --indigo: #5b7fd1;
+        --amber: #d5e1ff;
+        --rose: #aab9eb;
+      }
+
+      body.work-theme,
+      body.work-theme button,
+      body.work-theme input,
+      body.work-theme textarea,
+      body.work-theme select {
+        font-family: "Avenir Next", "Avenir Next LT Pro", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      .work-theme h1,
+      .work-theme h2,
+      .work-theme h3,
+      .work-theme strong,
+      .work-theme .brand-copy strong,
+      .work-theme .app-store-stat-number,
+      .work-theme .app-store-stat-label {
+        font-family: "Avenir Next", "Avenir Next LT Pro", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 700;
+      }
+
+      body.work-theme {
+        background:
+          radial-gradient(26rem 24rem at 14% 12%, rgba(255, 255, 255, 0.62), transparent 56%),
+          radial-gradient(24rem 22rem at 84% 24%, rgba(209, 226, 255, 0.72), transparent 54%),
+          radial-gradient(26rem 24rem at 68% 82%, rgba(242, 247, 255, 0.84), transparent 58%),
+          linear-gradient(180deg, #d1e2ff 0%, #e2ecff 46%, #f2f7ff 100%);
+      }
+
+      body.work-theme::before {
+        background:
+          radial-gradient(18rem 18rem at 18% 18%, rgba(255, 255, 255, 0.28), transparent 58%),
+          radial-gradient(24rem 24rem at 82% 26%, rgba(255, 255, 255, 0.2), transparent 60%),
+          radial-gradient(20rem 20rem at 48% 86%, rgba(255, 255, 255, 0.18), transparent 58%);
+      }
+
+      .work-theme .topbar {
+        background: rgba(242, 247, 255, 0.74);
+      }
+
+      .work-theme .brand img {
+        box-shadow: 0 12px 28px rgba(91, 127, 209, 0.18);
+      }
+
+      .work-theme .hero-points span {
+        font-weight: 500;
+      }
+
+      .work-theme .hero-preview .preview-frame img {
+        object-fit: contain;
+        padding: 2rem;
+      }
+
+      .work-theme .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.76), rgba(233,241,255,0.58));
+      }
+
+      .work-theme .icon-badge img {
+        filter: saturate(0.92);
+      }
+
+      .work-theme #pain-points .info-card:nth-child(1) .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(166,206,235,0.92));
+      }
+
+      .work-theme #pain-points .info-card:nth-child(2) .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(193,209,244,0.92));
+      }
+
+      .work-theme #pain-points .info-card:nth-child(3) .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(255,205,184,0.9));
+      }
+
+      .work-theme #pain-points .info-card:nth-child(4) .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(189,210,244,0.92));
+      }
+
+      .work-theme #pain-points .info-card:nth-child(5) .icon-badge {
+        background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(201,222,241,0.92));
+      }
+
+      .work-theme #pain-points .info-card .icon-badge img {
+        filter: brightness(0) saturate(100%) invert(14%) sepia(39%) saturate(1044%) hue-rotate(165deg) brightness(92%) contrast(93%);
+      }
+
+      .work-theme .icon-badge .badge-glyph {
+        width: 22px;
+        height: 22px;
+        color: var(--text-strong);
+        display: block;
+      }
+
+      .work-theme .section-head h2,
+      .work-theme .hero-copy h1,
+      .work-theme .banner-card h3 {
+        letter-spacing: -0.03em;
+      }
+
+      .work-theme .button {
+        font-family: "Avenir Next", "Avenir Next LT Pro", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 600;
+      }
+
+      .work-theme .feature-list .feature-row:nth-child(1) .check {
+        background: linear-gradient(135deg, #58a6ff, #8ec6ff);
+      }
+
+      .work-theme .feature-list .feature-row:nth-child(2) .check {
+        background: linear-gradient(135deg, #7f8cff, #a8b0ff);
+      }
+
+      .work-theme .feature-list .feature-row:nth-child(3) .check {
+        background: linear-gradient(135deg, #4f63d8, #798cf0);
+      }
+
+      .work-theme .feature-list .feature-row:nth-child(4) .check {
+        background: linear-gradient(135deg, #f38a5c, #ffb08d);
+      }
+
+      .work-theme .feature-list .feature-row:nth-child(5) .check {
+        background: linear-gradient(135deg, #49b8a8, #7ad5c8);
+      }
+    </style>
+  <meta property="og:locale" content="it_IT">
+</head>
+  <body class="localized-parity work-theme">
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="topbar-inner topbar-with-language">
+          <a class="brand" href="/it/work/"><img src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Icona dell&#x27;app I Miei Turni di Lavoro" decoding="async"><span class="brand-copy"><strong>I Miei Turni di Lavoro</strong><span>Calendario dei turni e stima della paga per chi lavora a turni</span></span></a>
+          <button class="nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <nav class="nav" aria-label="Principale">
+            <a href="/it/work/">Home</a>
+            <a href="#features">Funzionalità</a>
+            <a href="#teams">Per i team</a>
+            <a href="#about">Chi siamo</a>
+            <a href="#contact">Contatti</a>
+            <a href="/it/work/guides/">Guide</a>
+          <a href="/it/work/support.html">Assistenza</a></nav>
+          <details class="language-menu"><summary aria-label="Italiano">IT</summary><div class="language-menu-panel">
+<a href="/work/" lang="en">English</a><a href="/es/work/" lang="es">Español</a><a href="/fr/work/" lang="fr">Français</a><a href="/de/work/" lang="de">Deutsch</a><a href="/it/work/" lang="it" aria-current="page">Italiano</a><a href="/pt-br/work/" lang="pt-BR">Português (Brasil)</a><a href="/ja/work/" lang="ja">日本語</a>
+</div></details>
+</div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="section-inner hero-grid">
+            <div class="hero-copy">
+<!-- Deal badge, switched off (last used: Black Week 2026). To show it again: remove the <template> wrapper, update the texts and the end date in the script, and keep the styles in assets/css/styles.css. -->
+              <template data-deal-badge>
+              <a class="deal-badge" data-deal-ends href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Black Week: Premium scontato del 50% fino al 30 novembre. Apri l'App Store" data-app-store-placement="black_week_badge">
+                <span class="deal-badge-tag">Black Week</span>
+                <span class="deal-badge-text"><strong>Premium scontato del 50%</strong> fino al 30 nov.</span>
+                <span class="deal-badge-arrow" aria-hidden="true">›</span>
+              </a>
+              <div class="deal-badge-note" data-deal-ends>Non serve nessun codice. Lo sconto si applica automaticamente nell'app.</div>
+              <script>if(Date.now()>=Date.parse("2026-12-01T11:00:00Z"))document.querySelectorAll("[data-deal-ends]").forEach(function(e){e.remove()})</script>
+              </template>
+              <h1 class="hero-sequence hero-sequence-title">Pensata per un lavoro<br>che cambia.</h1>
+              <p class="lead hero-sequence hero-sequence-subtitle">I Miei Turni di Lavoro è un'app calendario per il lavoro a turni su iPhone e iPad. Pianifica turni a rotazione e orari che cambiano, registra ore e straordinari e stima la tua paga per uno o più lavori, tutto in un calendario privato.</p>
+
+              <div class="hero-points">
+                <span class="hero-sequence hero-sequence-chip-1">Calendario mensile<br>dei turni</span>
+                <span class="hero-sequence hero-sequence-chip-2">Turnazioni<br>predefinite</span>
+                <span class="hero-sequence hero-sequence-chip-3">Giorno, sera<br>e notte</span>
+                <span class="hero-sequence hero-sequence-chip-4">Straordinari<br>sotto controllo</span>
+                <span class="hero-sequence hero-sequence-chip-5">Retribuzione<br>stimata</span>
+                <span class="hero-sequence hero-sequence-chip-6">Profili<br>di lavoro</span>
+                <span class="hero-sequence hero-sequence-chip-7">Promemoria<br>dei turni</span>
+                <span class="hero-sequence hero-sequence-chip-8">Esportazione<br>CSV e PDF</span>
+              </div>
+
+              <div class="cta-row">
+                <a class="hero-sequence hero-sequence-cta" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Scarica I Miei Turni di Lavoro dall'App Store" data-app-store-placement="hero">
+                  <img class="store-badge" src="/assets/images/app-store/it-it.svg" width="119.66407" height="40" alt="Scarica su App Store" decoding="async">
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-preview hero-sequence hero-sequence-image">
+              <div class="preview-frame">
+                <img src="/assets/images/localized/it/work-hero-480.webp" srcset="/assets/images/localized/it/work-hero-480.webp 480w, /assets/images/localized/it/work-hero-800.webp 800w" sizes="(max-width: 720px) 56vw, 38vw" width="800" height="1732" alt="Calendario mensile dei turni in I Miei Turni di Lavoro" fetchpriority="high" decoding="async">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- app-facts:start (generated by scripts/app_page_facts.py) -->
+        <section class="section" id="at-a-glance" aria-labelledby="at-a-glance-title">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2 id="at-a-glance-title">In breve</h2>
+              <p>Le informazioni principali su I Miei Turni di Lavoro, verificate il 17 dicembre 2026.</p>
+            </div>
+            <div class="grid grid-3">
+              <article class="glass-card info-card">
+                <h3>Cos'è</h3>
+                <p>Un calendario dei turni personale, con conteggio delle ore e stima dello stipendio, per chi lavora con orari che cambiano.</p>
+              </article>
+              <article class="glass-card info-card">
+                <h3>Per chi</h3>
+                <p>Chi lavora su turni nel commercio, nella ristorazione, nell'industria, nella logistica, nella vigilanza, nei trasporti, nei servizi pubblici e in tanti altri settori.</p>
+              </article>
+              <article class="glass-card info-card">
+                <h3>Dispositivi</h3>
+                <p>iPhone e iPad con iOS o iPadOS 18 o successivi. Non esiste una versione per Android.</p>
+              </article>
+              <article class="glass-card info-card">
+                <h3>Prezzo</h3>
+                <p>Download gratuito. In Italia Premium costa 5,99 € al mese o 29,99 € all'anno, con 7 giorni di prova gratuita per entrambi i piani. I prezzi variano da Paese a Paese e possono scendere durante le promozioni.</p>
+              </article>
+              <article class="glass-card info-card">
+                <h3>Privacy</h3>
+                <p>Non serve un account. I tuoi turni restano sul tuo dispositivo, con sincronizzazione iCloud facoltativa tramite il tuo Apple Account.</p>
+              </article>
+              <article class="glass-card info-card">
+                <h3>Lingue</h3>
+                <p>18 lingue, tra cui italiano, inglese, francese, tedesco, spagnolo e portoghese.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <!-- app-facts:end -->
+
+        <section class="section" id="pain-points">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2>Pensata per chi lavora davvero a turni</h2>
+              <p>L'app è pensata per un lavoro che non resta mai uguale: giorni, sere e notti che cambiano, straordinari, più luoghi di lavoro e il bisogno di capire tutto il mese a colpo d'occhio, senza appunti sparsi.</p>
+            </div>
+            <div class="grid grid-5">
+              <article class="glass-card info-card">
+                <div class="icon-badge">
+                  <img src="/assets/images/clock.arrow.trianglehead.2.counterclockwise.rotate.90.svg" width="22" height="22" alt="" aria-hidden="true">
+                </div>
+                <h3>Turni a rotazione</h3>
+                <p>Tieni sempre in vista gli schemi di lavoro ricorrenti senza doverli ricreare a mano ogni mese.</p>
+              </article>
+              <article class="glass-card info-card">
+                <div class="icon-badge">
+                  <img src="/assets/images/calendar.badge.clock.svg" width="22" height="22" alt="" aria-hidden="true">
+                </div>
+                <h3>Giorni di lavoro che cambiano</h3>
+                <p>Vedi subito cosa ti aspetta quando i turni cambiano di settimana in settimana.</p>
+              </article>
+              <article class="glass-card info-card">
+                <div class="icon-badge">
+                  <img src="/assets/images/plus.circle.fill.svg" width="22" height="22" alt="" aria-hidden="true">
+                </div>
+                <h3>Straordinari sotto controllo</h3>
+                <p>Tieni traccia delle ore in più in modo chiaro e capisci quanto pesano sulla paga del mese.</p>
+              </article>
+              <article class="glass-card info-card">
+                <div class="icon-badge">
+                  <img src="/assets/images/moon.stars.fill.svg" width="22" height="22" alt="" aria-hidden="true">
+                </div>
+                <h3>Turni serali e notturni</h3>
+                <p>I turni serali e notturni restano ben visibili, così il mese è leggibile anche nei periodi più pesanti.</p>
+              </article>
+              <article class="glass-card info-card">
+                <div class="icon-badge">
+                  <svg class="badge-glyph" viewbox="0 0 24 24" aria-hidden="true">
+                    <rect x="4.5" y="7" width="10" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"></rect>
+                    <rect x="9.5" y="4" width="10" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"></rect>
+                  </svg>
+                </div>
+                <h3>Più luoghi di lavoro</h3>
+                <p>Usa profili di lavoro separati e mantieni comunque un'unica vista chiara del calendario.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="features">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2>Funzioni principali</h2>
+              <p>Semplice, curata e pratica. I Miei Turni di Lavoro si concentra sugli strumenti che servono davvero per pianificare i turni, seguire le ore e restare organizzati.</p>
+            </div>
+            <div class="features-layout">
+              <div class="features-visual">
+                <img src="/assets/images/localized/it/work-earnings-480.webp" srcset="/assets/images/localized/it/work-earnings-480.webp 480w, /assets/images/localized/it/work-earnings-800.webp 800w" sizes="(max-width: 720px) 75vw, 38vw" width="800" height="1732" alt="Stima mensile dei guadagni in I Miei Turni di Lavoro" loading="lazy" decoding="async">
+              </div>
+              <div class="feature-list">
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Calendario dei turni</strong>
+                    <span>Visualizza tutto il mese in modo chiaro, con i simboli dei turni, i dettagli del giorno selezionato e i prossimi turni sempre in vista.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Aggiunta rapida su più giorni</strong>
+                    <span>Imposta un turno una volta sola e inseriscilo più in fretta su più giorni mentre prepari il mese.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Turnazioni predefinite</strong>
+                    <span>Applica più in fretta gli schemi di lavoro ricorrenti e tieni in ordine i mesi futuri con meno modifiche a mano.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Tipi di turno</strong>
+                    <span>Pianifica turni di giorno, sera e notte, straordinari, disponibilità, reperibilità, turni spezzati e doppi, formazione, riunioni, ferie e altro ancora.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Dettaglio del giorno</strong>
+                    <span>Apri un giorno qualsiasi per vedere turni, orari, note, dettagli del luogo di lavoro ed etichette.</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="features-layout features-layout-reverse">
+              <div class="feature-list">
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Retribuzione stimata</strong>
+                    <span>Controlla la stima mensile della paga in base a tariffa oraria, maggiorazioni, regole sugli straordinari e bonus che imposti tu.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Profili di lavoro</strong>
+                    <span>Gestisci più luoghi di lavoro o contratti in un solo calendario e assegna ogni turno al profilo giusto.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Promemoria dei turni</strong>
+                    <span>Ricevi promemoria sul dispositivo prima di andare al lavoro, così è più difficile dimenticare un turno importante.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Esportazione in CSV e PDF</strong>
+                    <span>Esporta i dati mensili e annuali in formati ordinati, facili da salvare, controllare o condividere.</span>
+                  </div>
+                </article>
+                <article class="glass-card feature-row">
+                  <div class="check" aria-hidden="true"></div>
+                  <div>
+                    <strong>Privacy al primo posto</strong>
+                    <span>Archiviazione locale veloce per impostazione predefinita, con sincronizzazione iCloud privata se decidi di attivarla.</span>
+                  </div>
+                </article>
+              </div>
+              <div class="features-visual">
+                <img src="/assets/images/localized/it/work-profiles-480.webp" srcset="/assets/images/localized/it/work-profiles-480.webp 480w, /assets/images/localized/it/work-profiles-800.webp 800w" sizes="(max-width: 720px) 75vw, 38vw" width="800" height="1732" alt="Profili di lavoro in I Miei Turni di Lavoro" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="teams">
+          <div class="section-inner">
+            <article class="glass-card banner-card">
+              <div>
+                <h3>Sconto per aziende</h3>
+                <div class="card-divider" aria-hidden="true"></div>
+                <p class="banner-subtitle">Per aziende, team e programmi di formazione.</p>
+                <p>Sono disponibili codici sconto per aziende, team operativi, agenzie per il lavoro, programmi di formazione e organizzazioni che vogliono offrire l'app al proprio personale.</p>
+              </div>
+              <a class="button button-ghost" href="mailto:hello@myshiftplanner.app?subject=My%20Work%20Shift%20Planner%20Discount%20Inquiry">Richiedi lo sconto per aziende</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- app-faq:start (generated by scripts/app_page_facts.py) -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2 id="faq-title">Domande frequenti</h2>
+            </div>
+            <div class="faq-card">
+              <details class="glass-card faq-item">
+                <summary>Qual è la migliore app per chi lavora su turni?</summary>
+                <div class="faq-answer"><p>Dipende da chi prepara i turni. Se la tua azienda li pubblica in un'app di squadra, usa quella per gli scambi e le approvazioni. Se invece vuoi un calendario personale per i tuoi turni, le tue ore e il tuo stipendio su iPhone o iPad, I Miei Turni di Lavoro è fatta apposta: turnazioni, tanti tipi di turno, più lavori, promemoria ed esportazione in PDF o CSV, senza creare un account.</p></div>
+              </details>
+              <details class="glass-card faq-item">
+                <summary>Quanto costa I Miei Turni di Lavoro?</summary>
+                <div class="faq-answer"><p>Il download è gratuito. In Italia Premium costa 5,99 € al mese o 29,99 € all'anno, con 7 giorni di prova gratuita per entrambi i piani. Negli altri Paesi il prezzo è diverso.</p></div>
+              </details>
+              <details class="glass-card faq-item">
+                <summary>Posso inserire turnazioni come il 2-2-3?</summary>
+                <div class="faq-answer"><p>Sì. Le turnazioni predefinite riempiono le settimane successive a partire da una data di inizio, e puoi sempre modificare i singoli giorni.</p></div>
+              </details>
+              <details class="glass-card faq-item">
+                <summary>Posso tenere il conto di ore e stipendio per più lavori?</summary>
+                <div class="faq-answer"><p>Sì. Puoi creare fino a 10 profili di lavoro, per esempio uno per impiego, sede o contratto, e vedere tutti i turni in un unico calendario. Partendo da tariffa oraria, maggiorazioni, regole per gli straordinari, pause non retribuite e bonus, l'app stima le ore e lo stipendio del mese. È una stima per organizzarti, non una busta paga.</p></div>
+              </details>
+              <details class="glass-card faq-item">
+                <summary>Serve un account? Dove vengono salvati i miei dati?</summary>
+                <div class="faq-answer"><p>No, non serve un account. I tuoi turni vengono salvati sul tuo iPhone o iPad. Se vuoi, puoi attivare la sincronizzazione iCloud per ritrovarli anche sugli altri dispositivi Apple.</p></div>
+              </details>
+            </div>
+          </div>
+        </section>
+        <!-- app-faq:end -->
+
+        <section class="section" id="about">
+          <div class="section-inner grid grid-2">
+            <article class="glass-card note-card">
+              <div class="section-head">
+                <h2>Il progetto</h2>
+              </div>
+              <p><strong>I Miei Turni di Lavoro</strong> è un'app sviluppata in modo indipendente da un team specializzato in app mobili pratiche e attente alla privacy. L'obiettivo è semplice: creare strumenti per organizzarsi che restino ordinati, utili e affidabili nel lavoro di tutti i giorni.</p>
+              <div class="note-card-actions">
+                <a class="button button-ghost" href="https://paulcrp.com" target="_blank" rel="noopener noreferrer">Scopri i nostri progetti</a>
+              </div>
+            </article>
+            <article class="glass-card note-card">
+              <div class="section-head">
+                <h2>Disponibile sull'App Store</h2>
+              </div>
+              <div class="app-store-stat">
+                <div class="app-store-stat-line">
+                  <span class="app-store-stat-label">pensata per i</span>
+                  <span class="app-store-stat-number">turni</span>
+                  <span class="app-store-stat-label">di lavoro</span>
+                </div>
+                <div class="app-store-stat-subcopy">Pensata per orari di lavoro di ogni tipo, su più luoghi di lavoro, team e turnazioni che cambiano.</div>
+              </div>
+              <p>L'app è pensata per chi ha bisogno di una visione mensile più chiara, di turni meglio organizzati e di un modo più pratico per tenere traccia di ore e paga.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="contact">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2>Contatti</h2>
+              <p>Per collaborazioni con aziende, assistenza, suggerimenti sull'app o domande generali, usa i contatti qui sotto.</p>
+            </div>
+            <div class="contact-list contact-list-plain">
+              <article class="contact-item-plain">
+                <div class="contact-item-copy">
+                  <span class="contact-marker" aria-hidden="true"></span>
+                  <div>
+                    <strong>Contattaci</strong>
+                    <span>Per collaborazioni con aziende, assistenza, domande sull'app o altre informazioni.</span>
+                  </div>
+                </div>
+                <div class="contact-action">
+                  <a class="button button-ghost" href="mailto:hello@myshiftplanner.app">Contattaci</a>
+                </div>
+              </article>
+              <article class="contact-item-plain">
+                <div class="contact-item-copy">
+                  <span class="contact-marker" aria-hidden="true"></span>
+                  <div>
+                    <strong>Vai alla pagina dell'App Store</strong>
+                    <span>Scopri la scheda dell'app, gli screenshot e i dettagli dell'abbonamento.</span>
+                  </div>
+                </div>
+                <div class="contact-action">
+                  <a class="button button-ghost" href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer">Apri l'App Store</a>
+                </div>
+              </article>
+              <article class="contact-item-plain">
+                <div class="contact-item-copy">
+                  <span class="contact-marker" aria-hidden="true"></span>
+                  <div>
+                    <strong>Confronta le app</strong>
+                    <span>Torna alla pagina principale di My Shift Planner per scegliere tra le due app.</span>
+                  </div>
+                </div>
+                <div class="contact-action">
+                  <a class="button button-ghost" href="/it/">Torna alla scelta dell'app</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="work-resources-title">
+          <div class="section-inner">
+            <div class="section-head">
+              <h2 id="work-resources-title">Risorse gratuite per chi ha orari di lavoro che cambiano</h2>
+              <p>Confronta le turnazioni più comuni, organizza più luoghi di lavoro e stima la paga lorda prima di impostare il tuo calendario.</p>
+            </div>
+            <div class="guide-card-grid">
+              <a class="glass-card guide-card" href="/it/work/guides/shift-rotation-patterns/">
+                <span class="guide-label">Guida alle turnazioni</span>
+                <h3>Confronta gli schemi di turno</h3>
+                <p>Scopri orari fissi, schemi 2-2-3, turnazioni 4-on/4-off e rotazioni tra giorno e notte.</p>
+                <span class="text-link">Confronta gli schemi</span>
+              </a>
+              <a class="glass-card guide-card" href="/it/work/guides/multiple-workplaces/">
+                <span class="guide-label">Organizzazione</span>
+                <h3>Gestisci più luoghi di lavoro</h3>
+                <p>Tieni separati ruoli, tariffe, sedi e orari, con un unico calendario davvero utile.</p>
+                <span class="text-link">Leggi la guida</span>
+              </a>
+              <a class="glass-card guide-card" href="/it/work/guides/shift-pay-calculator/">
+                <span class="guide-label">Strumento gratuito</span>
+                <h3>Stima la paga lorda dei turni</h3>
+                <p>Somma ore ordinarie, straordinari, maggiorazioni e bonus con un rapido calcolo nel browser.</p>
+                <span class="text-link">Apri il calcolatore</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-inner">
+            <div class="closing-cta">
+              <img class="closing-icon" src="/assets/images/optimized/work-icon-256.webp" width="256" height="256" alt="Icona dell'app I Miei Turni di Lavoro" loading="lazy" decoding="async">
+              <a href="https://apps.apple.com/app/my-work-shift-planner/id6769349635?pt=127823620&amp;ct=website_work&amp;mt=8" target="_blank" rel="noopener noreferrer" aria-label="Scarica I Miei Turni di Lavoro dall'App Store" data-app-store-placement="closing">
+                <img class="store-badge" src="/assets/images/app-store/it-it.svg" width="119.66407" height="40" alt="Scarica su App Store" loading="lazy" decoding="async">
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer"><div class="footer-inner"><div class="glass-card footer-card"><div class="footer-brand"><span><strong>I Miei Turni di Lavoro</strong><span>Calendario dei turni e stima della paga per chi lavora a turni</span></span></div><nav class="footer-links" aria-label="Piè di pagina"><a href="/it/work/" aria-current="page">Turni di Lavoro</a><a href="/it/work/guides/">Guide</a><a href="/it/work/support.html">Assistenza</a><a href="/it/work/contact.html">Contatti</a><a href="/it/work/privacy.html">Privacy</a><a href="/it/about/">Chi siamo</a><a href="/it/">Tutte le app</a></nav><p class="footer-copyright">&copy; 2026 I Miei Turni di Lavoro</p></div></div></footer>
+    </div>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.nav');
+        if (toggle && nav) {
+          toggle.addEventListener('click', () => {
+            const isOpen = nav.classList.toggle('is-open');
+            toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          });
+        }
+
+        document.querySelectorAll(
+          '#pain-points .section-head, ' +
+          '#features .section-head, ' +
+          '#teams .section-inner, ' +
+          '#about .note-card, ' +
+          '#contact .section-head, ' +
+          '#contact .contact-item-plain, ' +
+          '.closing-cta'
+        ).forEach((el) => {
+          el.classList.add('scroll-reveal-card');
+        });
+
+        document.querySelectorAll(
+          '#pain-points .info-card, ' +
+          '#features .feature-row'
+        ).forEach((el) => {
+          el.classList.add('scroll-reveal-card');
+        });
+
+        document.querySelectorAll(
+          '#features .features-visual'
+        ).forEach((el) => {
+          el.classList.add('scroll-reveal-icon');
+        });
+
+        const revealElements = document.querySelectorAll('.scroll-reveal-card, .scroll-reveal-icon');
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          });
+        }, {
+          threshold: 0.18,
+          rootMargin: '0px 0px -6% 0px'
+        });
+
+        revealElements.forEach((el) => observer.observe(el));
+      });
+    </script>
+  <script src="/assets/js/localized-nav.js?v=20260819-6" defer></script>
+</body>
+</html>

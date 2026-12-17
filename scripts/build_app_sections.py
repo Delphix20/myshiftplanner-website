@@ -28,10 +28,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "scripts" / "app_sections"
 BASE = "https://myshiftplanner.app"
-LANGS = ["en", "es", "fr", "de", "pt-br", "ja"]
-HREFLANG = {"en": "en", "es": "es", "fr": "fr", "de": "de", "pt-br": "pt-BR", "ja": "ja"}
-OG_LOCALE = {"es": "es_ES", "fr": "fr_FR", "de": "de_DE", "pt-br": "pt_BR", "ja": "ja_JP"}
-LANG_NAMES = [("en", "English"), ("es", "Español"), ("fr", "Français"), ("de", "Deutsch"),
+LANGS = ["en", "es", "fr", "de", "it", "pt-br", "ja"]
+HREFLANG = {"en": "en", "es": "es", "fr": "fr", "de": "de", "it": "it", "pt-br": "pt-BR", "ja": "ja"}
+OG_LOCALE = {"es": "es_ES", "fr": "fr_FR", "de": "de_DE", "it": "it_IT", "pt-br": "pt_BR", "ja": "ja_JP"}
+LANG_NAMES = [("en", "English"), ("es", "Español"), ("fr", "Français"), ("de", "Deutsch"), ("it", "Italiano"),
               ("pt-br", "Português (Brasil)"), ("ja", "日本語")]
 CSS = "/assets/css/styles.css?v=20260819-6"
 
@@ -42,6 +42,7 @@ APP_NAMES = {
     "es": {"nurse": "Mis Turnos de Enfermería", "work": "Mis Turnos de Trabajo"},
     "pt-br": {"nurse": "Meus Plantões de Enfermagem", "work": "Meus Turnos de Trabalho"},
     "ja": {"nurse": "看護師シフト管理", "work": "シフト管理・勤務表カレンダー"},
+    "it": {"nurse": "I Miei Turni Infermieri", "work": "I Miei Turni di Lavoro"},
 }
 APP_STORE = {
     "nurse": "https://apps.apple.com/app/my-nurse-shift-planner/id6764406102?pt=127823620&amp;ct=website_nurse&amp;mt=8",

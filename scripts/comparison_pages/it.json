@@ -1,0 +1,265 @@
+{
+  "lang": "it",
+  "og_locale": "it_IT",
+  "slug": "it/nurse/guides/app-turni-infermieri",
+  "checked": "2026-12-17",
+  "checked_human": "17 dicembre 2026",
+  "title": "App per i turni degli infermieri: confronto 2026",
+  "description": "Sette app per i turni infermieristici a confronto: Supershift, Shifter, Tabella Turni Facile, MYDUTY, Shift2Cal, Florence e la nostra. Prezzi e funzioni.",
+  "h1": "App per i turni degli infermieri: il confronto",
+  "lead": "La migliore app per i turni infermieristici dipende da cosa vuoi tenere sotto controllo. Per il tuo calendario personale le opzioni più solide sono Supershift (la più valutata sull'App Store italiano, senza account, con guadagni e maggiorazioni), Calendario di Lavoro per turni (Shifter, con statistiche di ore e guadagni) e I Miei Turni Infermieri (ore e retribuzione stimata su fino a 10 luoghi di lavoro, pensata per infermieri). Se ricevi la turnazione su carta o in PDF, Shift2Cal la legge da una foto. Se la tua azienda usa un'app propria per i turni, tienila per i cambi turno.",
+  "apps": [
+    {
+      "name": "I Miei Turni Infermieri",
+      "url": "https://myshiftplanner.app/it/nurse/",
+      "store": "https://apps.apple.com/it/app/id6764406102",
+      "best_for": "Tenere traccia di ore, straordinari e retribuzione stimata su fino a 10 luoghi di lavoro, in privato e senza account",
+      "price": "Download gratuito; Premium 5,99 € al mese o 26,99 € all'anno, 7 giorni di prova gratuita",
+      "platforms": "iPhone, iPad",
+      "rating": "ancora nessuna valutazione",
+      "summary": "Un calendario dei turni personale per infermieri e infermiere, costruito attorno a ore e paga. Aggiungi turni diurni, serali, notturni e da 12 ore, reperibilità, richiami, straordinari, ferie, malattia e formazione, applichi uno schema di turnazione e l'app stima la tua retribuzione lorda in base a tariffa oraria, maggiorazioni notturne, festive e del weekend, straordinari e bonus.",
+      "good": [
+        "Fino a 10 profili di lavoro per ospedali, reparti, cliniche o agenzie",
+        "Stima della paga mensile con maggiorazioni, festivi, straordinari e bonus",
+        "Nessun account; dati sul dispositivo e sincronizzazione iCloud facoltativa",
+        "Widget, promemoria prima dei turni, esportazione PDF e CSV"
+      ],
+      "consider": [
+        "Solo per iPhone e iPad, niente versione Android",
+        "Niente scambi di turno né vista di squadra: l'app organizza i tuoi turni",
+        "Nuova sull'App Store, quindi ancora senza valutazioni in Italia"
+      ],
+      "ours": true
+    },
+    {
+      "name": "Supershift",
+      "store": "https://apps.apple.com/it/app/id1104165041",
+      "best_for": "Un calendario veloce senza account, con sveglie per tipo di turno e controllo di guadagni e maggiorazioni",
+      "price": "Download gratuito; Pro 3,99 € al mese, 9,99 € all'anno o 39,99 € a vita",
+      "platforms": "iPhone, iPad, Apple Watch, Android",
+      "rating": "4,8 (10.926 valutazioni)",
+      "summary": "Un calendario dei turni per infermieri, medici, paramedici, polizia, vigili del fuoco e tanti altri turnisti. Secondo la scheda funziona senza account e offline, gestisce più turni al giorno, rotazioni fino a 2 anni in anticipo e sveglie automatiche per tipo di turno, e tiene traccia di guadagni, maggiorazioni, ore, straordinari e giorni di ferie, malattia o formazione.",
+      "good": [
+        "Nessun account, funziona offline",
+        "Più turni al giorno e rotazioni fino a 2 anni in anticipo",
+        "Guadagni, maggiorazioni, ore e straordinari, utili per controllare la busta paga",
+        "Apple Watch, widget e calendario condiviso con famiglia e colleghi"
+      ],
+      "consider": [
+        "Pensata per tutti i turnisti, non solo per il personale sanitario",
+        "Esportazione PDF e verso il calendario dell'iPhone solo con Supershift Pro",
+        "La scheda dell'App Store indica che contiene pubblicità"
+      ]
+    },
+    {
+      "name": "Calendario di Lavoro per turni (Shifter)",
+      "store": "https://apps.apple.com/it/app/id1523513035",
+      "best_for": "Un calendario molto completo, con statistiche di ore e guadagni e fino a dieci calendari",
+      "price": "Download gratuito; versione PRO 5,99 €",
+      "platforms": "iPhone, iPad, Android",
+      "rating": "4,7 (9.696 valutazioni)",
+      "summary": "Un calendario per il lavoro a turni con turni completamente configurabili, turno spezzato e pause. Registri entrate, straordinari e uscite anticipate, e la sezione Statistiche mostra ore di lavoro e guadagni per intervallo di date. Ha sveglie per turno, fino a due turni al giorno, note con promemoria, widget, vista annuale, esportazione su Google Calendar e fino a dieci calendari.",
+      "good": [
+        "Statistiche di ore lavorate e guadagni",
+        "Sveglie per turno, turno spezzato e fino a due turni al giorno",
+        "Fino a dieci calendari, anche da confrontare tra loro",
+        "Disponibile anche per Android"
+      ],
+      "consider": [
+        "Ultimo aggiornamento a maggio 2024",
+        "Non è pensata in modo specifico per il personale sanitario"
+      ]
+    },
+    {
+      "name": "Tabella Turni Facile",
+      "store": "https://apps.apple.com/it/app/id476294253",
+      "best_for": "Una tabella turni semplice che funziona offline, con gli orari degli amici",
+      "price": "Download gratuito; versione completa 2,99 €",
+      "platforms": "iPhone, iPad, Apple Watch",
+      "rating": "4,6 (7.019 valutazioni)",
+      "summary": "Una tabella turni che si impara in un minuto, con tutti i turni salvati offline sul telefono. Puoi inserire anche gli orari dei tuoi amici per trovare un giorno libero in comune e condividere la tua tabella con amici e famiglia. La versione completa aggiunge la ripetizione dello schema di turni per un periodo, le note e la sincronizzazione con il calendario dell'iPhone.",
+      "good": [
+        "Si impara in pochi minuti",
+        "Orari degli amici e tabella condivisa",
+        "Funziona offline"
+      ],
+      "consider": [
+        "Ultima versione pubblicata a giugno 2023",
+        "Ripetere lo schema di turni richiede la versione completa",
+        "La scheda non parla di calcolo della paga"
+      ]
+    },
+    {
+      "name": "MYDUTY",
+      "store": "https://apps.apple.com/it/app/id990247742",
+      "best_for": "Condividere il calendario dei turni in gruppo con i colleghi",
+      "price": "Download gratuito con pubblicità; Premium 3,99 € o 29,99 €, rimozione della pubblicità da 0,99 €",
+      "platforms": "iPhone, iPad, Apple Watch, Android",
+      "rating": "4,7 (1.295 valutazioni)",
+      "summary": "Un calendario pensato per gli infermieri e centrato sulla condivisione: crei un gruppo, inviti amici o colleghi, vedi i turni di tutti e scrivi nei messaggi di gruppo. Include un widget, la gestione delle ferie e il tuo calendario personale.",
+      "good": [
+        "Gruppi con i turni di tutti a colpo d'occhio",
+        "Messaggi di gruppo",
+        "Gestione delle ferie e widget",
+        "Disponibile anche per Android"
+      ],
+      "consider": [
+        "Pubblicità finché non paghi",
+        "La scheda non parla di ore né di calcolo della paga"
+      ]
+    },
+    {
+      "name": "Shift2Cal",
+      "store": "https://apps.apple.com/it/app/id6755889602",
+      "best_for": "Trasformare la foto o il PDF della turnazione di reparto in turni sul calendario, con l'intelligenza artificiale",
+      "price": "Download gratuito; Pro 3,99 € al mese o 21,99 € all'anno, anche settimanale a 0,79 €",
+      "platforms": "iPhone, iPad, Android",
+      "rating": "4,8 (112 valutazioni)",
+      "summary": "Un'app di uno sviluppatore italiano (LOUD S.r.l. di Brescia) per chi riceve la turnazione su carta, in PDF o nel gruppo WhatsApp: fotografi lo schema e l'intelligenza artificiale riconosce giorni, orari e tipi di turno e li inserisce nel calendario che usi già, come Apple Calendar, Google Calendar o Outlook. Puoi anche importare i turni da un file CSV, impostare rotazioni ricorrenti e tenere il conto di ore totali, notti, festivi lavorati e straordinari.",
+      "good": [
+        "Lettura della turnazione da foto e PDF",
+        "Sincronizzazione con Apple Calendar, Google Calendar, Outlook e altri",
+        "Importazione da Excel tramite CSV",
+        "Ore, notti, festivi e straordinari per controllare la busta paga"
+      ],
+      "consider": [
+        "La scheda non dice quali funzioni sono gratuite e quali richiedono Pro",
+        "Arrivata sull'App Store a dicembre 2025, quindi ancora con poche valutazioni"
+      ]
+    },
+    {
+      "name": "Florence",
+      "store": "https://apps.apple.com/it/app/id1661230868",
+      "best_for": "Infermieri e OSS che cercano un cambio compensativo e vogliono condividere i turni con un codice",
+      "price": "Download gratuito con pubblicità",
+      "platforms": "iPhone, iPad, Apple Watch",
+      "rating": "4,3 (9 valutazioni)",
+      "summary": "Un assistente turni pensato per infermieri e OSS: pianifichi mattina, pomeriggio, notte, riposi e turni personalizzati, condividi il calendario con colleghi, amici e famiglia tramite un codice numerico e pubblichi un annuncio per trovare un cambio compensativo, con una notifica quando qualcuno propone un turno compatibile. Secondo le note di versione ci sono anche statistiche, strumenti clinici, backup ed esportazione in PDF e .ics.",
+      "good": [
+        "Ricerca del cambio compensativo con notifiche",
+        "Calendari condivisi tramite codice numerico",
+        "Apple Watch e widget"
+      ],
+      "consider": [
+        "Ancora pochissime valutazioni",
+        "La scheda indica che contiene pubblicità",
+        "Tra le lingue la scheda indica solo l'inglese, anche se la descrizione è in italiano"
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Quale app per i turni infermieristici è gratis?",
+      "Supershift, Calendario di Lavoro per turni (Shifter), Tabella Turni Facile, MYDUTY, Shift2Cal e Florence si scaricano gratis e sbloccano le funzioni extra con acquisti in-app, tranne Florence, che non ne ha. Le schede di Supershift, MYDUTY e Florence indicano che contengono pubblicità. Anche I Miei Turni Infermieri si scarica gratis, con 7 giorni di prova gratuita di Premium."
+    ],
+    [
+      "Quale app calcola lo stipendio da infermiere?",
+      "I Miei Turni Infermieri stima la retribuzione lorda in base a tariffa oraria, maggiorazioni notturne, festive e del weekend, straordinari e bonus, su fino a 10 profili di lavoro. Supershift tiene traccia di guadagni, maggiorazioni e straordinari, Calendario di Lavoro per turni (Shifter) mostra le statistiche dei guadagni e Shift2Cal conta ore, notti, festivi e straordinari. Sono stime, non buste paga."
+    ],
+    [
+      "Esiste un'app per i turni senza abbonamento?",
+      "Sì. Supershift Pro si può acquistare a vita a 39,99 €, la versione completa di Tabella Turni Facile costa 2,99 € e la versione PRO di Calendario di Lavoro per turni (Shifter) 5,99 €. Florence è gratuita, con pubblicità."
+    ],
+    [
+      "Posso inserire la turnazione del reparto con una foto?",
+      "Sì, con Shift2Cal: fotografi la turnazione o carichi il PDF, l'intelligenza artificiale riconosce giorni, orari e tipi di turno e tu controlli i dettagli prima di salvarli nel calendario."
+    ],
+    [
+      "Quali app per i turni ci sono anche per Android?",
+      "Supershift, Calendario di Lavoro per turni (Shifter), MYDUTY e Shift2Cal hanno anche una versione per Android. I Miei Turni Infermieri è solo per iPhone e iPad."
+    ],
+    [
+      "Devo creare un account?",
+      "Non sempre. I Miei Turni Infermieri e Supershift funzionano senza account e salvano il calendario sul dispositivo; anche Tabella Turni Facile conserva i turni offline sul telefono."
+    ]
+  ],
+  "choose": [
+    [
+      "La tua azienda pubblica i turni in un'app propria",
+      "usala per i cambi turno e le approvazioni; un'app di questa pagina può affiancarla per la tua vista personale."
+    ],
+    [
+      "Vuoi tenere sotto controllo ore e paga",
+      "I Miei Turni Infermieri, Supershift o Calendario di Lavoro per turni (Shifter); Shift2Cal conta ore, notti, festivi e straordinari."
+    ],
+    [
+      "Lavori in più strutture o con agenzie",
+      "I Miei Turni Infermieri, con fino a 10 profili di lavoro, o Shifter, con fino a dieci calendari."
+    ],
+    [
+      "Ricevi la turnazione su carta, in PDF o su WhatsApp",
+      "Shift2Cal, che la legge da una foto."
+    ],
+    [
+      "Vuoi condividere i turni o cercare un cambio",
+      "MYDUTY, Florence o Supershift."
+    ],
+    [
+      "Usi Android",
+      "Supershift, Calendario di Lavoro per turni (Shifter), MYDUTY o Shift2Cal."
+    ]
+  ],
+  "nbsp_before": [
+    " €"
+  ],
+  "ui": {
+    "our_app_link": "<a class=\"text-link\" href=\"/it/nurse/\">I Miei Turni Infermieri</a> (la nostra app)",
+    "store_link": "{name} sull'App Store",
+    "best_for": "Ideale per",
+    "price": "Prezzo",
+    "platforms": "Dispositivi",
+    "rating": "Valutazione (App Store Italia)",
+    "good": "Punti di forza",
+    "consider": "Da sapere",
+    "table_caption": "App per i turni infermieristici, App Store Italia, verificato il {date}",
+    "th_app": "App",
+    "th_best": "Ideale per",
+    "th_price": "Prezzo (Italia)",
+    "th_platforms": "Dispositivi",
+    "th_rating": "Valutazione",
+    "list_name": "App per i turni degli infermieri",
+    "crumb_home": "Home",
+    "crumb_guides": "Guide",
+    "crumb_page": "Confronto tra app",
+    "eyebrow": "Confronto tra app",
+    "published": "Pubblicato e verificato il {date}",
+    "author": "Scritto da <a class=\"text-link\" href=\"/it/about/\">My Shift Planner</a>, il team di I Miei Turni Infermieri",
+    "author_note": "La nostra app è citata per prima. I dati sulle altre app vengono dalle loro schede sull'App Store italiano, verificate il {date}.",
+    "method_title": "Come abbiamo confrontato le app",
+    "method": "Abbiamo confrontato app per il calendario dei turni personale che infermieri e infermiere possono scaricare oggi, non software di pianificazione per un'intera struttura. Prezzi e valutazioni vengono dall'App Store italiano e sono aggiornati al {date}: possono cambiare.",
+    "quick": "Confronto rapido",
+    "choose_title": "Come scegliere",
+    "faq_title": "Domande frequenti",
+    "cta_kicker": "La nostra app",
+    "cta_title": "Pianifica turni, ore e retribuzione stimata in privato",
+    "cta_text": "I Miei Turni Infermieri si scarica gratis su iPhone e iPad, con 7 giorni di prova gratuita di Premium.",
+    "cta_button": "Scopri I Miei Turni Infermieri",
+    "aside_title": "Altre guide",
+    "aside_links": [
+      [
+        "/it/nurse/guides/nurse-12-hour-shift-schedule/",
+        "Turni da 12 ore"
+      ],
+      [
+        "/it/work/guides/night-shift-planning/",
+        "Turni di notte"
+      ],
+      [
+        "/it/work/guides/shift-pay-calculator/",
+        "Calcolo della paga"
+      ],
+      [
+        "/it/guides/",
+        "Tutte le guide"
+      ]
+    ],
+    "og_image_alt": "Calendario e icona dell'app I Miei Turni Infermieri",
+    "header": "<header class=\"topbar\"><div class=\"topbar-inner\"><a class=\"brand\" href=\"/it/nurse/\"><img src=\"/assets/images/optimized/nurse-icon-256.webp\" width=\"256\" height=\"256\" alt=\"Icona I Miei Turni Infermieri\"><span class=\"brand-copy\"><strong>I Miei Turni Infermieri</strong><span>Guide per i turni infermieristici</span></span></a><button class=\"nav-toggle\" type=\"button\" aria-label=\"Apri il menu\" aria-expanded=\"false\"><span></span><span></span><span></span></button><nav class=\"nav\" aria-label=\"Navigazione principale\"><a href=\"/it/\">Home</a><a href=\"/it/guides/\">Tutte le guide</a><a href=\"/it/nurse/\">Turni Infermieri</a><a href=\"/it/work/\">Turni di Lavoro</a></nav></div></header>",
+    "breadcrumb_label": "Percorso di navigazione",
+    "footer": "<footer class=\"footer\"><div class=\"footer-inner\"><div class=\"glass-card footer-card\"><div class=\"footer-brand\"><span><strong>My Shift Planner</strong><span>Pianificazione privata per chi lavora a turni</span></span></div><nav class=\"footer-links\" aria-label=\"Piè di pagina\"><a href=\"/it/\">Home</a><a href=\"/it/guides/\">Guide</a><a href=\"/it/nurse/\">Turni Infermieri</a><a href=\"/it/work/\">Turni di Lavoro</a><a href=\"/it/nurse/privacy.html\">Privacy</a></nav><p class=\"footer-copyright\">&copy; 2026 My Shift Planner</p></div></div></footer>",
+    "home_url": "/it/",
+    "guides_url": "/it/guides/",
+    "about_url": "/it/about/",
+    "nurse_url": "/it/nurse/"
+  }
+}

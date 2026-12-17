@@ -123,6 +123,8 @@ APPS = {
 # Localized app pages: facts box, FAQ and structured data in the page's language, with local
 # prices (App Store Connect, checked on CHECKED). Title and description live in seo_meta.json and the
 # rewritten hero text in copy_rewrites.json, so they are not touched here.
+LABELS_IT = {"at_a_glance": "In breve", "key_facts": "Le informazioni principali su {name}, verificate il {date}.", "faq_title": "Domande frequenti", "trial_note": "Abbonamento con rinnovo automatico e 7 giorni di prova gratuita.", "free_download": "Download gratuito", "monthly": "Premium mensile", "yearly": "Premium annuale"}
+
 LOCALIZED_APPS = {
     "de/work/index.html": {
         "name": "Mein Schichtplan",
@@ -492,6 +494,72 @@ LOCALIZED_APPS = {
              "Ja. Sie können bis zu 10 Arbeitsprofile anlegen, zum Beispiel für Krankenhaus, Station, Praxis oder Zeitarbeit, und sehen alle Dienste in einem Kalender."),
             ("Brauche ich ein Konto, und wo werden meine Daten gespeichert?",
              "Nein, ein Konto ist nicht nötig. Ihr Dienstplan wird auf Ihrem iPhone oder iPad gespeichert. Auf Wunsch synchronisieren Sie ihn über iCloud mit Ihren anderen Apple-Geräten."),
+        ],
+    },
+    "it/work/index.html": {
+        "name": "I Miei Turni di Lavoro",
+        "url": f"{BASE}/it/work/",
+        "app_store": "https://apps.apple.com/it/app/id6769349635",
+        "image": f"{BASE}/assets/images/workapp-icon.png",
+        "screenshot": None,
+        "monthly": "5.99",
+        "yearly": "29.99",
+        "currency": "EUR",
+        "region": "IT",
+        "in_language": "it",
+        "checked_human": "17 dicembre 2026",
+        "labels": LABELS_IT,
+        "schema_description": "Un'app per i turni di lavoro su iPhone e iPad: calendario dei turni personale, conteggio delle ore e stima dello stipendio per chi ha orari che cambiano o più lavori.",
+        "features": ["Calendario mensile dei turni", "Mattina, pomeriggio, notte, straordinari, disponibilità, reperibilità, turni spezzati, doppi turni, formazione e ferie", "Turnazioni predefinite e inserimento rapido su più giorni", "Ore, straordinari e stipendio stimato con maggiorazioni e bonus", "Fino a 10 profili di lavoro per impieghi, sedi o contratti", "Promemoria prima dei turni e widget per la schermata Home", "Esportazione in CSV e PDF", "Nessun account necessario; sincronizzazione iCloud facoltativa"],
+        "facts": [("Cos'è", "Un calendario dei turni personale, con conteggio delle ore e stima dello stipendio, per chi lavora con orari che cambiano."), ("Per chi", "Chi lavora su turni nel commercio, nella ristorazione, nell'industria, nella logistica, nella vigilanza, nei trasporti, nei servizi pubblici e in tanti altri settori."), ("Dispositivi", "iPhone e iPad con iOS o iPadOS 18 o successivi. Non esiste una versione per Android."), ("Prezzo", "Download gratuito. In Italia Premium costa 5,99\u00a0€ al mese o 29,99\u00a0€ all'anno, con 7 giorni di prova gratuita per entrambi i piani. I prezzi variano da Paese a Paese e possono scendere durante le promozioni."), ("Privacy", "Non serve un account. I tuoi turni restano sul tuo dispositivo, con sincronizzazione iCloud facoltativa tramite il tuo Apple Account."), ("Lingue", "18 lingue, tra cui italiano, inglese, francese, tedesco, spagnolo e portoghese.")],
+        "faq": [("Qual è la migliore app per chi lavora su turni?", "Dipende da chi prepara i turni. Se la tua azienda li pubblica in un'app di squadra, usa quella per gli scambi e le approvazioni. Se invece vuoi un calendario personale per i tuoi turni, le tue ore e il tuo stipendio su iPhone o iPad, I Miei Turni di Lavoro è fatta apposta: turnazioni, tanti tipi di turno, più lavori, promemoria ed esportazione in PDF o CSV, senza creare un account."), ("Quanto costa I Miei Turni di Lavoro?", "Il download è gratuito. In Italia Premium costa 5,99\u00a0€ al mese o 29,99\u00a0€ all'anno, con 7 giorni di prova gratuita per entrambi i piani. Negli altri Paesi il prezzo è diverso."), ("Posso inserire turnazioni come il 2-2-3?", "Sì. Le turnazioni predefinite riempiono le settimane successive a partire da una data di inizio, e puoi sempre modificare i singoli giorni."), ("Posso tenere il conto di ore e stipendio per più lavori?", "Sì. Puoi creare fino a 10 profili di lavoro, per esempio uno per impiego, sede o contratto, e vedere tutti i turni in un unico calendario. Partendo da tariffa oraria, maggiorazioni, regole per gli straordinari, pause non retribuite e bonus, l'app stima le ore e lo stipendio del mese. È una stima per organizzarti, non una busta paga."), ("Serve un account? Dove vengono salvati i miei dati?", "No, non serve un account. I tuoi turni vengono salvati sul tuo iPhone o iPad. Se vuoi, puoi attivare la sincronizzazione iCloud per ritrovarli anche sugli altri dispositivi Apple.")],
+    },
+    "it/nurse/index.html": {
+        "name": "I Miei Turni Infermieri",
+        "url": f"{BASE}/it/nurse/",
+        "app_store": "https://apps.apple.com/it/app/id6764406102",
+        "image": f"{BASE}/assets/images/app-icon.png",
+        "screenshot": None,
+        "monthly": "5.99",
+        "yearly": "26.99",
+        "currency": "EUR",
+        "region": "IT",
+        "in_language": "it",
+        "checked_human": "17 dicembre 2026",
+        "labels": LABELS_IT,
+        "schema_description": "Un'app per i turni degli infermieri su iPhone e iPad: calendario dei turni personale, conteggio delle ore e stima dello stipendio per infermieri e personale sanitario.",
+        "features": [
+            "Calendario mensile dei turni pensato per gli infermieri",
+            "Turni diurni, notturni, da 12 ore e di reperibilità, richiami, straordinari, ferie, malattia e formazione",
+            "Turnazioni predefinite e inserimento rapido su più giorni",
+            "Ore, straordinari e stipendio lordo stimato con maggiorazioni e bonus",
+            "Fino a 10 profili di lavoro per ospedali, reparti, ambulatori o agenzie interinali",
+            "Promemoria prima dei turni e widget per la schermata Home",
+            "Esportazione in CSV e PDF",
+            "Nessun account necessario; sincronizzazione iCloud facoltativa",
+        ],
+        "facts": [
+            ("Cos'è", "Un calendario dei turni personale, con conteggio delle ore e stima dello stipendio, per infermieri e personale sanitario."),
+            ("Dispositivi", "iPhone e iPad con iOS o iPadOS 18 o successivi. Non esiste una versione per Android."),
+            ("Prezzo", "Download gratuito. In Italia Premium costa 5,99\u00a0€ al mese o 26,99\u00a0€ all'anno, con 7 giorni di prova gratuita per entrambi i piani. I prezzi variano da Paese a Paese e possono scendere durante le promozioni."),
+            ("Privacy", "Non serve un account. I tuoi turni restano sul tuo dispositivo, con sincronizzazione iCloud facoltativa tramite il tuo Apple Account."),
+            ("Lingue", "14 lingue, tra cui italiano, inglese, francese, tedesco, spagnolo e portoghese."),
+            ("Non è pensata per", "Organizzare i turni di un intero ospedale o gestire gli scambi di turno in squadra. L'app serve a pianificare i tuoi turni."),
+        ],
+        "faq": [
+            ("Qual è la migliore app per i turni degli infermieri?",
+             "Dipende da cosa ti serve. Se il tuo ospedale pubblica i turni in una sua app, usa quella per gli scambi e per avere il quadro del reparto. "
+             "Se invece vuoi un calendario personale per i tuoi turni, le tue ore e lo stipendio previsto su iPhone o iPad, I Miei Turni Infermieri è fatta apposta: turni da 12 ore e notti, turnazioni predefinite, straordinari, più datori di lavoro, promemoria ed esportazione in PDF e CSV, senza creare un account."),
+            ("Quanto costa I Miei Turni Infermieri?",
+             "Il download è gratuito. In Italia Premium costa 5,99\u00a0€ al mese o 26,99\u00a0€ all'anno, con 7 giorni di prova gratuita per entrambi i piani. Negli altri Paesi il prezzo è diverso."),
+            ("L'app va bene per i turni da 12 ore e le notti?",
+             "Sì. Puoi inserire turni diurni, notturni, da 12 ore e di reperibilità, richiami, straordinari, ferie, malattia e formazione, con i tuoi orari di inizio e fine, e riempire le settimane successive con una turnazione."),
+            ("Posso tenere il conto delle ore e stimare lo stipendio?",
+             "Sì. L'app somma le ore e gli straordinari del mese e stima lo stipendio lordo a partire da tariffa oraria, maggiorazioni notturne, festive e del weekend, straordinari e bonus. È una stima per organizzarti, non una busta paga."),
+            ("Posso gestire più datori di lavoro o reparti?",
+             "Sì. Puoi creare fino a 10 profili di lavoro, per esempio per l'ospedale, il reparto, un ambulatorio o un'agenzia interinale, e vedere tutti i turni in un unico calendario."),
+            ("Serve un account? Dove vengono salvati i miei dati?",
+             "No, non serve un account. I tuoi turni vengono salvati sul tuo iPhone o iPad. Se vuoi, puoi attivare la sincronizzazione iCloud per ritrovarli anche sugli altri dispositivi Apple."),
         ],
     },
 }

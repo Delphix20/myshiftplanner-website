@@ -1,0 +1,13 @@
+{
+  "card": {
+    "label": "Turno di notte",
+    "h3": "Dormire con i turni di notte",
+    "p": "Un esempio di piano del sonno secondo CDC/NIOSH: riposino prima della notte, luce, caffeina, rientro a casa e giorni liberi.",
+    "link": "Leggi la guida"
+  },
+  "row": {
+    "title": "Piano del sonno per infermieri con turni di notte",
+    "desc": "Esempio di piano secondo CDC/NIOSH: riposino prima della notte, luce, caffeina e giorni liberi."
+  },
+  "nurses_group_p": "Il confronto tra le app per i turni degli infermieri, una guida ai turni da 12 ore e un piano del sonno per chi fa le notti."
+}

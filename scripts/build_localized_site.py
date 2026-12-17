@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import html as html_module
 import json
+import os
 import re
 import time
 import urllib.parse
@@ -101,6 +102,19 @@ LOCALES = {
         "work_short": "勤務シフトプランナー",
         "store_badge": "ja-jp.svg",
     },
+    "it": {
+        "target": "it",
+        "html_lang": "it",
+        "hreflang": "it",
+        "og_locale": "it_IT",
+        "code": "IT",
+        "name": "Italiano",
+        "nurse_app": "I Miei Turni Infermieri",
+        "work_app": "I Miei Turni di Lavoro",
+        "nurse_short": "Turni Infermieri",
+        "work_short": "Turni di Lavoro",
+        "store_badge": "it-it.svg",
+    },
 }
 
 LANGUAGE_LINKS = [
@@ -108,6 +122,7 @@ LANGUAGE_LINKS = [
     ("es", "Español", "es"),
     ("fr", "Français", "fr"),
     ("de", "Deutsch", "de"),
+    ("it", "Italiano", "it"),
     ("pt-BR", "Português (Brasil)", "pt-br"),
     ("ja", "日本語", "ja"),
 ]
@@ -173,7 +188,22 @@ IMAGE_ALTS = {
             "profiles": "シフト管理・勤務表カレンダーの勤務先プロフィール",
         },
     },
+    "it": {
+        "nurse": {
+            "hero": "Calendario mensile dei turni in I Miei Turni Infermieri",
+            "earnings": "Stima mensile dei guadagni in I Miei Turni Infermieri",
+            "profiles": "Profili di lavoro in I Miei Turni Infermieri",
+        },
+        "work": {
+            "hero": "Calendario mensile dei turni in I Miei Turni di Lavoro",
+            "earnings": "Stima mensile dei guadagni in I Miei Turni di Lavoro",
+            "profiles": "Profili di lavoro in I Miei Turni di Lavoro",
+        },
+    },
 }
+
+# Languages whose texts are all written by hand in the cache: the build stops instead of machine-translating.
+HAND_TRANSLATED = {"it"}
 
 TOKENS = {
     "My Nurse Shift Planner": "MNSPBRANDTOKEN",
@@ -741,6 +771,8 @@ def refine(text: str, locale: str) -> str:
             "シフトリマインダー": "シフト前の通知",
             "回転プリセット": "ローテーションプリセット",
         },
+        # Italian is written by hand in localized_translation_cache.json (no machine translation), so nothing to fix.
+        "it": {},
     }
     result = text
     for old, new in substitutions[locale].items():
@@ -785,6 +817,8 @@ def translate_values(values: set[str], locale: str, cache: dict) -> dict[str, st
     target = LOCALES[locale]["target"]
     locale_cache = cache.setdefault(locale, {})
     pending = [value for value in sorted(values) if value not in locale_cache]
+    if locale in HAND_TRANSLATED and pending:
+        raise SystemExit(f"{locale}: {len(pending)} texts have no hand-written translation yet, e.g. {pending[:5]}")
     marker = "<<<SPLIT_9F3A>>>"
 
     batches: list[list[str]] = []
@@ -1113,7 +1147,10 @@ def main() -> None:
     values = collect_values()
     cache = json.loads(CACHE_PATH.read_text()) if CACHE_PATH.exists() else {}
     print(f"Collected {len(values)} source strings")
+    only = [code for code in os.environ.get("ONLY_LOCALES", "").split(",") if code]
     for locale in LOCALES:
+        if only and locale not in only:
+            continue
         translations = translate_values(values, locale, cache)
         translations["__locale__"] = locale
         for source in SOURCE_PAGES:

@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://myshiftplanner.app"
-LOCALES = ("es", "fr", "de", "pt-br", "ja")
+LOCALES = ("es", "fr", "de", "it", "pt-br", "ja")
 
 
 def canonical_url(path: Path) -> str | None:

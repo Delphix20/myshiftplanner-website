@@ -179,5 +179,48 @@
   "ja/work/index.html": {
     "title": "シフト管理アプリ｜勤務表・給料計算・掛け持ち対応（iPhone）",
     "description": "シフト勤務の人のためのシフト管理アプリ。変わるシフトの勤務表づくり、勤務時間と残業の記録、掛け持ちを含めた給料の見込み計算を iPhone と iPad で。7日間の無料トライアルあり。"
+  },
+  "it/index.html": {
+    "title": "App per i turni di infermieri e lavoratori | My Shift Planner",
+    "description": "Due app per i turni su iPhone e iPad: una per infermieri, una per chi lavora su turni. Pianifica i turni, conta le ore e stima lo stipendio. Senza account."
+  },
+  "it/nurse/index.html": {
+    "title": "App turni infermieri: turni, ore e stipendio su iPhone",
+    "description": "App per i turni degli infermieri su iPhone e iPad: turni da 12 ore, notti e reperibilità, ore e straordinari, stima dello stipendio. Senza account."
+  },
+  "it/work/index.html": {
+    "title": "App per i turni di lavoro: turni, ore e stipendio",
+    "description": "App per i turni su iPhone e iPad: pianifica turnazioni, conta ore e straordinari e stima lo stipendio per uno o più lavori. Nessun account necessario."
+  },
+  "it/about/index.html": {
+    "description": "Perché esistono le app di My Shift Planner, come verifichiamo le informazioni sui prodotti e quali sono i loro limiti. Sviluppo indipendente."
+  },
+  "it/guides/index.html": {
+    "description": "Guide e strumenti gratuiti per chi lavora su turni: confronta le turnazioni, stima la paga per turno e organizza notti e turni da 12 ore."
+  },
+  "it/work/guides/multiple-workplaces/index.html": {
+    "description": "Organizza i turni su più luoghi di lavoro: ruoli, sedi, tariffe orarie, promemoria ed esportazioni separati, tutto in un unico calendario."
+  },
+  "it/work/guides/night-shift-planning/index.html": {
+    "description": "Checklist per i turni di notte: turni a cavallo della mezzanotte, più notti di fila, promemoria, sedi, ore e maggiorazioni notturne."
+  },
+  "it/nurse/guides/nurse-12-hour-shift-schedule/index.html": {
+    "description": "Guida pratica ai turni da 12 ore per infermieri: alternanza giorno e notte, reperibilità, richiami, pause non retribuite e più reparti."
+  },
+  "it/work/guides/shift-pay-calculator/index.html": {
+    "title": "Calcolatore paga per turno: ore, straordinari e maggiorazioni",
+    "description": "Stima la paga lorda di un turno con ore ordinarie, straordinari, maggiorazioni notturne e del weekend e bonus. Gratis, direttamente nel browser."
+  },
+  "it/work/guides/shift-rotation-patterns/index.html": {
+    "description": "Confronta le turnazioni più comuni: turni fissi, 2-2-3, 4 giorni sì e 4 no e rotazioni giorno/notte, con esempi pratici di pianificazione."
+  },
+  "it/nurse/contact.html": {
+    "description": "Contatta I Miei Turni Infermieri per assistenza, domande sull'app, collaborazioni, ospedali e sconti per il personale sanitario."
+  },
+  "it/nurse/healthcarestaffdiscount/index.html": {
+    "description": "Sconti di I Miei Turni Infermieri per il personale sanitario, gli ospedali, i recruiter e i corsi di infermieristica. Apri o scarica il volantino."
+  },
+  "it/nurse/support.html": {
+    "description": "Risposte su I Miei Turni Infermieri: pianificazione dei turni, profili di lavoro, promemoria, widget, esportazioni, iCloud, abbonamenti e privacy."
   }
 }
