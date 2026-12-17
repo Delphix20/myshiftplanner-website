@@ -228,13 +228,13 @@
 .landing-card-nurse .santa-hat {
   left: -26%;
   transform-origin: 54% 80%;
-  transform: rotate(-45deg) scaleX(-1);
+  transform: rotate(-30deg) scaleX(-1);
 }
 
 .landing-card-work .santa-hat {
   right: -26%;
   transform-origin: 46% 80%;
-  transform: rotate(45deg);
+  transform: rotate(30deg);
 }
 
 /* ------------------------------------------------------------------ the deal card (dialog) */
