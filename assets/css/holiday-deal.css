@@ -5,6 +5,7 @@
 [data-holiday],
 .holiday-deal,
 .santa-hat,
+.party-hat,
 .holiday-sky {
   display: none;
 }
@@ -19,7 +20,8 @@
   display: flex;
 }
 
-.deal-christmas .santa-hat {
+.deal-christmas .santa-hat,
+.deal-new-year .party-hat {
   display: block;
 }
 
@@ -235,6 +237,32 @@
   right: -24%;
   transform-origin: 46% 80%;
   transform: rotate(30deg);
+}
+
+/* New Year: a black and gold party hat on the same corners, leaning outward. The cards clip what sticks
+   out of them, so the icons move down a little to make room for the taller hats. */
+.deal-new-year .landing-card-media {
+  margin-top: 30px;
+}
+
+.party-hat {
+  position: absolute;
+  width: 50%;
+  height: auto;
+  top: -45%;
+  pointer-events: none;
+  transform-origin: 50% 88%;
+  filter: drop-shadow(0 4px 6px rgba(20, 22, 31, 0.28));
+}
+
+.landing-card-nurse .party-hat {
+  left: -15%;
+  transform: rotate(-28deg);
+}
+
+.landing-card-work .party-hat {
+  right: -15%;
+  transform: rotate(28deg);
 }
 
 /* ------------------------------------------------------------------ the deal card (dialog) */
