@@ -218,7 +218,7 @@
   position: absolute;
   width: 62%;
   height: auto;
-  top: -31%;
+  top: -29%;
   pointer-events: none;
   filter: drop-shadow(0 4px 6px rgba(120, 30, 40, 0.24));
 }
@@ -226,13 +226,13 @@
 /* Worn on the corner: the icon's rounded corner goes up into the hat and the fur brim wraps across it,
    just outside the icon's edges; the tip and pompom fall outward. */
 .landing-card-nurse .santa-hat {
-  left: -26%;
+  left: -24%;
   transform-origin: 54% 80%;
   transform: rotate(-30deg) scaleX(-1);
 }
 
 .landing-card-work .santa-hat {
-  right: -26%;
+  right: -24%;
   transform-origin: 46% 80%;
   transform: rotate(30deg);
 }
